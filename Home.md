@@ -8,7 +8,7 @@
 
 ## Acta de constitución del proyecto
 
-[Acta](https://uniandes-my.sharepoint.com/:w:/g/personal/c_ricos_uniandes_edu_co/IQA9y4f8LS8SS7e5Q5aWGOq2AagN_3aGWlA2NCw6qFORaJo?e=fSKCpo)
+[Acta](https://uniandes-my.sharepoint.com/:w:/g/personal/c_ricos_uniandes_edu_co/IQA9y4f8LS8SS7e5Q5aWGOq2AagN_3aGWlA2NCw6qFORaJo?e=5HWgpI)
 
 ## Tableros del proyecto
 
