@@ -4,7 +4,7 @@
 
 ## Acuerdos de equipo
 
-[Acuerdos de equipo](https://uniandes-my.sharepoint.com/:w:/r/personal/c_ricos_uniandes_edu_co/Documents/Proyecto%20Final/Contrato%20integrantes.docx?d=w7f8e17509d6d45abb650c431e9fdaa4c&csf=1&web=1&e=rx9UE3)
+[Acuerdos de equipo](https://uniandes-my.sharepoint.com/:f:/g/personal/c_ricos_uniandes_edu_co/IgDHOXjmmLyDTbegoZYXEoWzAcASOIgFuy3uqxUEFXTp9zw?e=wwPSIX)
 
 ## Backlog
 
