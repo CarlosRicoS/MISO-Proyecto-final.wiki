@@ -12,4 +12,4 @@
 
 ## Tablero del proyecto
 
-[Board](https://proyecto-final-g3.atlassian.net/jira/software/projects/SCRUM/boards/1)
+[Board](https://proyecto-final-g3.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
