@@ -4,7 +4,7 @@
 
 ## Epicas y features
 
-[Epicas y features](https://proyecto-final-g3.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
+[Epicas y features](https://proyecto-final-g3.atlassian.net/jira/software/projects/PFG3/list?jql=project%20%3D%20PFG3%20ORDER%20BY%20created%20DESC)
 
 ## Acta de constitución del proyecto
 
