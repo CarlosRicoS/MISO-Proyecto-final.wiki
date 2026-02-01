@@ -118,3 +118,163 @@
         └── 1.8.1.4 Reunión semanal para definir y distribuir las tareas a realizar
 
 ```
+
+# EDT - Proyecto 2
+
+## Formato Árbol
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/b3c69d22-cffb-417f-be88-d74bdf58bed8" />
+
+[EDT - Formato Árbol](https://drive.google.com/file/d/1BXIkp2t2602wTPw9ciohZPZPO3Er-2hI/view?usp=sharing)
+
+## Formato Tabular
+```
+1. TravelHub – Implementación
+│
+├── 1.1 Portal Web – Viajeros (Backend + Frontend)
+│   │
+│   ├── 1.1.1 Búsqueda de Hospedaje
+│   │   ├── 1.1.1.1 Búsqueda por ciudad
+│   │   ├── 1.1.1.2 Filtro por fechas (check-in / check-out)
+│   │   ├── 1.1.1.3 Filtro por capacidad de huéspedes
+│   │   ├── 1.1.1.4 Validación de disponibilidad
+│   │   └── 1.1.1.5 Manejo de errores y estados de carga
+│   │
+│   ├── 1.1.2 Detalle de Propiedad
+│   │   ├── 1.1.2.1 Visualización de imágenes
+│   │   ├── 1.1.2.2 Descripción del hospedaje
+│   │   ├── 1.1.2.3 Amenidades
+│   │   ├── 1.1.2.4 Reseñas
+│   │   └── 1.1.2.5 Precio calculado dinámicamente
+│   │
+│   ├── 1.1.3 Creación de Reserva
+│   │   ├── 1.1.3.1 Selección de habitación/tarifa
+│   │   ├── 1.1.3.2 Cálculo automático de tarifa
+│   │   ├── 1.1.3.3 Validación de reglas de negocio
+│   │   └── 1.1.3.4 Reserva provisional
+│   │
+│   ├── 1.1.4 Pagos y Confirmación
+│   │   ├── 1.1.4.1 Integración con proveedor de pago
+│   │   ├── 1.1.4.2 Manejo de estados de pago
+│   │   ├── 1.1.4.3 Confirmación de reserva
+│   │   └── 1.1.4.4 Manejo de fallos
+│   │
+│   ├── 1.1.5 Gestión de Reservas del Usuario
+│   │   ├── 1.1.5.1 Autenticación
+│   │   ├── 1.1.5.2 Consulta de reservas
+│   │   ├── 1.1.5.3 Detalle de reserva
+│   │   ├── 1.1.5.4 Cancelación
+│   │   └── 1.1.5.5 Reembolso automático
+│   │
+│   └── 1.1.6 Notificaciones
+│       ├── 1.1.6.1 Email de confirmación
+│       └── 1.1.6.2 Email de cancelación
+│
+├── 1.2 Portal de Hoteles (Backend + Frontend)
+│   │
+│   ├── 1.2.1 Autenticación
+│   │   ├── 1.2.1.1 Login
+│   │   └── 1.2.1.2 Gestión de sesión
+│   │
+│   ├── 1.2.2 Dashboard de Reservas
+│   │   ├── 1.2.2.1 Listado de reservas
+│   │   └── 1.2.2.2 Filtros y búsqueda
+│   │
+│   ├── 1.2.3 Gestión de Reservas
+│   │   ├── 1.2.3.1 Detalle de reserva
+│   │   ├── 1.2.3.2 Confirmar reserva
+│   │   └── 1.2.3.3 Rechazar reserva
+│   │
+│   ├── 1.2.4 Reportes
+│   │   ├── 1.2.4.1 Reporte mensual de ingresos
+│   │   ├── 1.2.4.2 Visualización gráfica
+│   │   └── 1.2.4.3 Tabla exportable
+│   │
+│   └── 1.2.5 Gestión de Tarifas
+│       ├── 1.2.5.1 Crear tarifa
+│       ├── 1.2.5.2 Editar tarifa
+│       └── 1.2.5.3 Aplicar descuentos
+│
+├── 1.3 Aplicación Móvil
+│   │
+│   ├── 1.3.1 Búsqueda y Reserva
+│   │   ├── 1.3.1.1 Búsqueda
+│   │   ├── 1.3.1.2 Detalle
+│   │   └── 1.3.1.3 Reserva
+│   │
+│   ├── 1.3.2 Gestión de Reservas
+│   │   ├── 1.3.2.1 Visualizar reservas
+│   │   ├── 1.3.2.2 Detalle
+│   │   └── 1.3.2.3 Cancelación
+│   │
+│   ├── 1.3.3 Notificaciones
+│   │   ├── 1.3.3.1 Push confirmación
+│   │   └── 1.3.3.2 Push cambios de estado
+│   │
+│   └── 1.3.4 Check-in Digital
+│       ├── 1.3.4.1 Generación de QR
+│       └── 1.3.4.2 Visualización de QR
+│
+├── 1.4 Servicios Backend Transversales
+│   ├── 1.4.1 API de búsqueda
+│   ├── 1.4.2 API de reservas
+│   ├── 1.4.3 API de pagos
+│   ├── 1.4.4 API de usuarios
+│   ├── 1.4.5 Seguridad básica
+│   └── 1.4.6 Observabilidad mínima
+│
+├── 1.5 Pruebas y Aseguramiento de Calidad
+│   │
+│   ├── 1.5.1 Pruebas Unitarias
+│   │   ├── 1.5.1.1 Servicios de búsqueda
+│   │   ├── 1.5.1.2 Lógica de reservas
+│   │   ├── 1.5.1.3 Cálculo de tarifas
+│   │   ├── 1.5.1.4 Validaciones
+│   │   └── 1.5.1.5 Cobertura
+│   │
+│   ├── 1.5.2 Pruebas de Integración
+│   │   ├── 1.5.2.1 Búsqueda–Inventario
+│   │   ├── 1.5.2.2 Reservas–Pagos
+│   │   ├── 1.5.2.3 Backend–Web
+│   │   └── 1.5.2.4 Backend–Mobile
+│   │
+│   └── 1.5.3 Pruebas de Desempeño
+│       ├── 1.5.3.1 Carga de búsquedas
+│       ├── 1.5.3.2 Concurrencia de reservas
+│       ├── 1.5.3.3 Latencia de pagos
+│       └── 1.5.3.4 Validación de SLAs
+│
+├── 1.6 CI/CD e Infrastructure as Code
+│   │
+│   ├── 1.6.1 Integración Continua (CI)
+│   │   ├── 1.6.1.1 Build automático
+│   │   ├── 1.6.1.2 Ejecución de pruebas
+│   │   ├── 1.6.1.3 Análisis estático
+│   │   └── 1.6.1.4 Publicación de artefactos
+│   │
+│   ├── 1.6.2 Despliegue Continuo (CD)
+│   │   ├── 1.6.2.1 Deploy a testing
+│   │   ├── 1.6.2.2 Deploy a staging
+│   │   ├── 1.6.2.3 Blue/Green o Canary
+│   │   └── 1.6.2.4 Rollback automático
+│   │
+│   └── 1.6.3 Infrastructure as Code
+│       ├── 1.6.3.1 Infraestructura base
+│       ├── 1.6.3.2 Bases de datos
+│       ├── 1.6.3.3 Balanceadores
+│       ├── 1.6.3.4 Secretos y variables
+│       └── 1.6.3.5 Versionamiento IaC
+│
+└── 1.7 Gerencia de Proyectos
+    │
+    ├── 1.7.1 Seguimiento y Control
+    │   ├── 1.7.1.1 Seguimiento por sprint
+    │   ├── 1.7.1.2 Control de cambios
+    │   ├── 1.7.1.3 Gestión de dependencias
+    │   └── 1.7.1.4 Métricas
+    │
+    └── 1.7.2 Cierre
+        ├── 1.7.2.1 Validación de objetivos
+        ├── 1.7.2.2 Documentación final
+        ├── 1.7.2.3 Lecciones aprendidas
+        └── 1.7.2.4 Demo final
+```
