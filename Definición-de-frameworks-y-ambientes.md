@@ -20,6 +20,7 @@
 * AWS
 * Elastic Container Service (ECS)
 * Simple Queue Service (SQS)
+* Elastic Load Balancer (ELB)
 * PostgreSQL (RDS)
 
 ### Desarrollo
