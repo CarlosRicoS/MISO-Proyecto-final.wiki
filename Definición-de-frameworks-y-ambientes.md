@@ -4,6 +4,7 @@
 * JUnit
 * Grafana K6
 * Postman
+* Pytest
 
 ### Framework para Web
 * Ionic - Angular
@@ -15,14 +16,19 @@
 ### Ambiente Cloud
 * AWS
 * Elastic Container Service (ECS)
+* Simple Queue Service (SQS)
 * Docker
 * PostgreSQL
 
 ### Desarrollo
 * Java (backend)
+* Python (backend)
 * Typescript (web/móvil)
 * Git
-* Github Actions (CI/CD)
+
+### CI/CD
+* Github Actions
+* Terraform
 
 ### Accesibilidad
 * i18n
