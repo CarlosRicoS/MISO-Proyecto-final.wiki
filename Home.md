@@ -9,7 +9,7 @@
 
 * [Alcance del Proyecto](wiki/alcance-del-proyecto)
 * [Hoja de trabajo con objetivos, restricciones, requisitos de calidad e historias de arquitectura en la plataforma escogida](docs/semana_2/hoja_trabajo.pdf)
-* [Tablero del proyecto ](https://github.com/users/CarlosRicoS/projects/5)
-* [Documento de estrategia de pruebas](wiki/alcance-del-proyecto)
-* [Visión de arquitectura](wiki/alcance-del-proyecto)
+* [Tablero del proyecto](https://github.com/users/CarlosRicoS/projects/5)
+* [Documento de estrategia de pruebas](docs/semana_2/estrategia_pruebas.pdf)
+* [Visión de arquitectura](docs/semana_2/vision_arquitectura.pdf)
 * [Diagramas de Arquitectura y EDT](https://drive.google.com/file/d/1BXIkp2t2602wTPw9ciohZPZPO3Er-2hI/view?usp=sharing)
