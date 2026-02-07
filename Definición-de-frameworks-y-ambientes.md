@@ -20,18 +20,19 @@
 * AWS
 * Elastic Container Service (ECS)
 * Simple Queue Service (SQS)
-* Docker
-* PostgreSQL
+* PostgreSQL (RDS)
 
 ### Desarrollo
 * Java (backend)
 * Python (backend)
 * Typescript (web/móvil)
-* Git
 
-### CI/CD
+### DevOps
+* Github
 * Github Actions
 * Terraform
+* Git
+* Docker
 
 ### Accesibilidad
 * i18n
