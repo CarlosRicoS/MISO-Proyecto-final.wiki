@@ -13,3 +13,5 @@
 * [Documento de estrategia de pruebas](docs/semana_2/estrategia_pruebas.pdf)
 * [Visión de arquitectura](docs/semana_2/vision_arquitectura.pdf)
 * [Diagramas de Arquitectura y EDT](https://drive.google.com/file/d/1BXIkp2t2602wTPw9ciohZPZPO3Er-2hI/view?usp=sharing)
+
+## Semana 3
