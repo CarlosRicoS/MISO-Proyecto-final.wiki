@@ -35,6 +35,11 @@
 * Git
 * Docker
 
+### Observability
+* Grafana
+* Prometheus
+* CAdvisor
+
 ### Accesibilidad
 * i18n
 * axe DevTools
