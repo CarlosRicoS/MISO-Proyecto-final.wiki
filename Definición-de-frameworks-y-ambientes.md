@@ -1,7 +1,7 @@
 ### Framework/Herramientas para Pruebas
 * Playwright
 * Jest
-* Jazmin
+* Jasmine
 * JUnit
 * Mockito
 * Wiremock server
