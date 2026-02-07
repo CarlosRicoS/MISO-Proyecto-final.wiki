@@ -1,7 +1,10 @@
 ### Framework/Herramientas para Pruebas
 * Playwright
 * Jest
+* Jazmin
 * JUnit
+* Mockito
+* Wiremock server
 * Grafana K6
 * Postman
 * Pytest
