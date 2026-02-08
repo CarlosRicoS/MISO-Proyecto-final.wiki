@@ -16,6 +16,8 @@
 * [Diagramas de Arquitectura y EDT](https://drive.google.com/file/d/1BXIkp2t2602wTPw9ciohZPZPO3Er-2hI/view?usp=sharing)
 
 ## Semana 3
+* [Hoja de trabajo - Escenarios de calidad](https://proyecto-final-g3.atlassian.net/jira/software/projects/PFG3/list?jql=project%20%3D%20%22PFG3%22%20AND%20(summary%20~%20%22RC-*%22%20OR%20summary%20~%20%22EC-*%22)%20ORDER%20BY%20summary%20DESC)
+* [Historias de usuario](https://proyecto-final-g3.atlassian.net/jira/software/projects/PFG3/list?jql=project%20%3D%20%22PFG3%22%20AND%20labels%20%3D%20us-asr%20ORDER%20BY%20created%20DESC)
 * [Capacidad del grupo](wiki/Capacidad-del-Grupo)
 * [Documento de estrategia de pruebas](docs/semana_3/estrategia_pruebas.pdf)
 * [Definición de frameworks y ambientes](wiki/Definición-de-frameworks-y-ambientes)
