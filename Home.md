@@ -25,6 +25,7 @@
 
 ## Semana 4
 * [Hoja de trabajo - Modelos de arquitectura, patrones detallados](docs/semana_4/arquitectura.pdf)
+* [Diagramas de Arquitectura](https://drive.google.com/file/d/1BXIkp2t2602wTPw9ciohZPZPO3Er-2hI/view?usp=sharing)
 * [Hoja de trabajo - Experimentos de arquitectura](docs/semana_4/experimentos.pdf)
 * [Documento de estrategia de pruebas](docs/semana_4/estrategia_pruebas.pdf)
 * [Tablero del proyecto](https://github.com/users/CarlosRicoS/projects/5)
