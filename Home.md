@@ -22,3 +22,9 @@
 * [Documento de estrategia de pruebas](docs/semana_3/estrategia_pruebas.pdf)
 * [Definición de frameworks y ambientes](wiki/Definición-de-frameworks-y-ambientes)
 * [Tablero del proyecto](https://github.com/users/CarlosRicoS/projects/5)
+
+## Semana 4
+* [Hoja de trabajo - Modelos de arquitectura, patrones detallados](docs/semana_4/arquitectura.pdf)
+* [Hoja de trabajo - Experimentos de arquitectura](docs/semana_4/experimentos.pdf)
+* [Documento de estrategia de pruebas](docs/semana_4/estrategia_pruebas.pdf)
+* [Tablero del proyecto](https://github.com/users/CarlosRicoS/projects/5)
