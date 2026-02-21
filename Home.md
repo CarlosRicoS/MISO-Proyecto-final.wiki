@@ -29,3 +29,10 @@
 * [Hoja de trabajo - Experimentos de arquitectura](docs/semana_4/experimentos.pdf)
 * [Documento de estrategia de pruebas](docs/semana_4/estrategia_pruebas.pdf)
 * [Tablero del proyecto](https://github.com/users/CarlosRicoS/projects/5)
+
+## Semana 5
+* [Documento de arquitectura refinado y detallado](docs/semana_5/arquitectura.pdf)
+* [Diagramas de Arquitectura](https://drive.google.com/file/d/1BXIkp2t2602wTPw9ciohZPZPO3Er-2hI/view?usp=sharing)
+* [Diseño final de los experimentos de arquitectura](docs/semana_5/experimentos.pdf)
+* [Documento de estrategia de pruebas](docs/semana_5/estrategia_pruebas.pdf)
+* [Tablero del proyecto](https://github.com/users/CarlosRicoS/projects/5)
