@@ -36,3 +36,10 @@
 * [Diseño final de los experimentos de arquitectura](docs/semana_5/experimentos.pdf)
 * [Documento de estrategia de pruebas](docs/semana_5/estrategia_pruebas.pdf)
 * [Tablero del proyecto](https://github.com/users/CarlosRicoS/projects/5)
+
+## Semana 6
+* [Avance de la ejecución de los experimentos de arquitectura](docs/semana_6/experimentos.pdf)
+* [Prototipos web/móvil](https://www.figma.com/design/aiZz5Fw4SG7TISpxRbyRJn/Proyecto-Final?node-id=0-1&t=SXllAGQaSvI92YPO-1)
+* [Diagramas de Arquitectura](https://drive.google.com/file/d/1BXIkp2t2602wTPw9ciohZPZPO3Er-2hI/view?usp=sharing)
+* [Documento de estrategia de pruebas](docs/semana_6/estrategia_pruebas.pdf)
+* [Tablero del proyecto](https://github.com/users/CarlosRicoS/projects/5)
