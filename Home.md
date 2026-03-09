@@ -47,6 +47,7 @@
 ## Semana 7
 * [Prototipos web/móvil](https://www.figma.com/design/aiZz5Fw4SG7TISpxRbyRJn/Proyecto-Final?node-id=0-1&t=SXllAGQaSvI92YPO-1)
 * [Design System - Accesibilidad](https://www.figma.com/design/Z0f87HZ5Ozcs36rYDZQeNM/Design-System?node-id=0-1&t=qZdFFyYTgou0vE8j-1)
+* [Accesibilidad, Localización e Internacionalización](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Accesibilidad) 
 * [Resultados finales de experimentación de arquitectura](docs/semana_7/experimentos.pdf)
 * [Diagramas de Arquitectura](https://drive.google.com/file/d/1BXIkp2t2602wTPw9ciohZPZPO3Er-2hI/view?usp=sharing)
 * [Plan de trabajo](https://proyecto-final-g3.atlassian.net/jira/software/projects/PFG3/boards/1/backlog?epics=visible)
