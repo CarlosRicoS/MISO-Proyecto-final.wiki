@@ -1,6 +1,8 @@
 # Accesibilidad, Localización e Internacionalización
 ## Prototipos de TravelHub — Proyecto Final MISO
 https://www.figma.com/design/aiZz5Fw4SG7TISpxRbyRJn/Proyecto-Final?node-id=38-2&t=bigcbyAl1flJUx8T-0
+## Sistema de diseño
+https://www.figma.com/design/Z0f87HZ5Ozcs36rYDZQeNM/Design-System?node-id=0-1&t=P2W5fP7kKm5Fn4pP-0
 
 
 ### Internacionalización (i18n) — Preparación para múltiples idiomas
