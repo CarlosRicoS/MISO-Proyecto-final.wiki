@@ -37,7 +37,7 @@ https://www.figma.com/design/Z0f87HZ5Ozcs36rYDZQeNM/Design-System?node-id=0-1&t=
 
 ## 3. Evidencia desde Figma: Página Web
 
-A partir de las imágenes del proyecto se observan las pantallas web: Login, Búsqueda de hoteles, Detalle de hotel, Habitaciones disponibles, Completar reserva, Método de pago y Reserva confirmada.
+En las imágenes del proyecto se observan las pantallas web: Login, Búsqueda de hoteles, Detalle de hotel, Habitaciones disponibles, Completar reserva, Método de pago y Reserva confirmada.
 
 ### 3.1 Internacionalización (i18n)
 
