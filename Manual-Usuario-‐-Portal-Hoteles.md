@@ -4,12 +4,9 @@
 
 ---
 
-| Dato | Detalle |
+|  | Detalle |
 |------|---------|
 | **Aplicación** | TravelHub — Portal de Hoteles (Backoffice) |
-| **Versión** | 2.0.0 |
-| **Proyecto** | MISW-4501 / MISW-4502 — Proyecto Final |
-| **Universidad** | Universidad de los Andes — Maestría en Ingeniería de Software |
 | **Fecha** | 2026 |
 
 ---
