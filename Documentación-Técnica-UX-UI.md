@@ -1,8 +1,5 @@
-# Documentación Técnica UX/UI — TravelHub v2.0
+# Documentación Técnica UX/UI — TravelHub
 
-**Proyecto:** Transformación Digital de la Plataforma de Reservas Hoteleras  
-**Versión del documento:** 3.0 (Actualizada con los 3 diseños Figma)  
-**Fecha:** Marzo 2026  
 **Fuente de diseño:** [Figma – Proyecto Final](https://www.figma.com/design/aiZz5Fw4SG7TISpxRbyRJn/Proyecto-Final)  
 **Audiencia:** Equipo completo (Diseño + Desarrollo + Stakeholders)  
 **Stack:** Angular (Web/Portal Hoteles) + Ionic (Móvil)
