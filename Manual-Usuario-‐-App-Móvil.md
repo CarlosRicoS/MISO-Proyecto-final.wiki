@@ -14,7 +14,7 @@
 
 ## Tabla de Contenidos
 
-1. [Introducción](#Introducción)
+1. [Introducción](#1-introducción)
 2. [Requisitos Previos e Instalación]
 3. [Cómo Navegar por la App]
 4. [Cómo Iniciar Sesión o Registrarte]
