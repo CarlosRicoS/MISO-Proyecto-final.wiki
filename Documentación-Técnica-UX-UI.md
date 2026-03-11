@@ -268,13 +268,13 @@ Componente lateral fijo en la pantalla de detalle (web). Contiene:
 | W02 | Login | Inicio de sesión | ![W02](https://github.com/user-attachments/assets/b66f00ee-b678-4a57-8b46-49be2b0dfeb2) |
 | W03 | Register | Registro | ![W03](https://github.com/user-attachments/assets/081df4e0-8044-4727-a7f8-0c8396109a20)|
 | W04 | Home | Página principal | ![W04](https://github.com/user-attachments/assets/a819f728-6e31-461d-a7b0-2e38573be224) |
-| W05 | Home + DatePicker | ![W05](https://github.com/user-attachments/assets/403e86dd-8926-4233-a8f2-7ff7b01ea816) |
-| W06 | Search Results | Resultados | Navbar con filtros (Filter, Sort). Grid de 6 HotelCards (3×2) con rating, ubicación, precio "From $X/night", "View Details". Título: "127 hotels found in Paris". |
-| W07 | Property Detail | Detalle de hotel | Layout 2 columnas. Izquierda: ImageGallery + nombre + dirección + rating "9.2 Exceptional" + saves/share + Amenities grid (9) + "About This Hotel" + Guest Reviews (ratings por categoría + ReviewCards). Derecha: Booking Sidebar ($299/night, fechas, guests, room type, desglose, "Book Now", cancellation policy). |
-| W08 | Property Detail + Notifications | Detalle + panel notificaciones | Misma pantalla con slideout de notificaciones a la derecha (Today, Yesterday, This Week). |
-| W09 | My Bookings | Mis reservaciones | Tabs: All, Upcoming, Completed, Cancelled. Lista de HotelCards con StatusBadge + rating + fechas + duración + precio total + "View Details". |
-| W10 | Booking Detail | Detalle de reserva | Similar a Property Detail pero sidebar muestra estado "Upcoming" + fechas + desglose + botón "Cancel" (destructivo). Policy de cancelación flexible. |
-| W11 | Booking Cancel | Modal cancelación | Overlay sobre Booking Detail: "Cancel booking — No refund after cancellation. Would you continue?" + botones "ACCEPT" / "CANCEL". |
+| W05 | Home + DatePicker | Home con calendario | ![W05](https://github.com/user-attachments/assets/403e86dd-8926-4233-a8f2-7ff7b01ea816) |
+| W06 | Search Results | Resultados | ![W06](https://github.com/user-attachments/assets/33c4f1ed-f209-4c77-8a3d-9d38fc8cf3d4) |
+| W07 | Property Detail | Detalle de hotel | ![W07](https://github.com/user-attachments/assets/432086a8-3e67-4b31-9b19-7b83012b07ad) |
+| W08 | Property Detail + Notifications | Detalle de hotel con notificaciones | ![W08](https://github.com/user-attachments/assets/8d602ce0-3d84-48c7-9fd5-a8a8421554ec) |
+| W09 | My Bookings | Mis reservaciones | ![W09](https://github.com/user-attachments/assets/fd2bb5cb-a47d-4bf6-b29b-ad34aa9cfadd) |
+| W10 | Booking Detail | Detalle de reserva | ![W10](https://github.com/user-attachments/assets/8948c7ed-fce9-4023-90a0-0a8d86378bd4) |
+| W11 | Booking Cancel | Cancelación de reserva | ![W11](https://github.com/user-attachments/assets/416179d8-d4df-4f57-aa41-cbe6e545a86d) |
 
 ### 3.2 Aplicación Móvil — Viajero (11 pantallas)
 
