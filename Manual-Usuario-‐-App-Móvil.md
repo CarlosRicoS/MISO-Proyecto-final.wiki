@@ -19,20 +19,21 @@
 
 1. Introducción
 2. Requisitos Previos e Instalación
-3. Cómo Iniciar Sesión o Registrarte
-4. Cómo Buscar un Hotel
-5. Cómo Explorar el Detalle de un Hotel
-6. Cómo Seleccionar una Habitación
-7. Cómo Completar tu Reserva
-8. Cómo Realizar el Pago
-9. Cómo Verificar tu Confirmación de Reserva
-10. Cómo Consultar y Gestionar tus Reservas
+3. Cómo Navegar por la App
+4. Cómo Iniciar Sesión o Registrarte
+5. Cómo Buscar un Hotel
+6. Cómo Explorar los Resultados de Búsqueda
+7. Cómo Explorar el Detalle de un Hotel
+8. Cómo Reservar una Habitación
+9. Cómo Consultar y Gestionar tus Reservas
+10. Cómo Cancelar una Reserva
 11. Cómo Usar el Check-in con Código QR
-12. Notificaciones Push
-13. Uso Offline (Sin Conexión)
-14. Preguntas Frecuentes (FAQ)
-15. Glosario
-16. Soporte y Contacto
+12. Cómo Usar las Notificaciones
+13. Cómo Guardar Hoteles Favoritos
+14. Uso Offline (Sin Conexión)
+15. Preguntas Frecuentes (FAQ)
+16. Glosario
+17. Soporte y Contacto
 
 ---
 
@@ -40,7 +41,7 @@
 
 ### 1.1. ¿Qué es TravelHub Móvil?
 
-TravelHub Móvil es la aplicación para dispositivos iOS y Android que te permite buscar hospedaje, reservar habitaciones y gestionar tus viajes desde cualquier lugar. La app ofrece la misma funcionalidad que el portal web, con funcionalidades adicionales pensadas para la movilidad: notificaciones push en tiempo real, check-in mediante código QR y capacidad de búsqueda offline.
+TravelHub Móvil es la aplicación para dispositivos iOS y Android que te permite buscar hospedaje, reservar habitaciones y gestionar tus viajes desde cualquier lugar. La app ofrece la misma funcionalidad que el portal web, con funcionalidades adicionales pensadas para la movilidad: notificaciones push en tiempo real, check-in mediante código QR, sección de favoritos y capacidad de búsqueda offline.
 
 ### 1.2. ¿Para quién es este manual?
 
@@ -48,12 +49,12 @@ Este manual está dirigido a **viajeros y usuarios finales** que utilizan la apl
 
 ### 1.3. ¿Qué puedes hacer con la app?
 
-- Buscar hoteles en 6 países de Latinoamérica.
-- Explorar detalles, fotos, amenidades y reseñas de cada hotel.
-- Seleccionar habitaciones y completar reservas.
-- Pagar con tarjeta, PayPal o transferencia bancaria.
-- Consultar y gestionar tus reservas activas.
-- Recibir notificaciones sobre el estado de tus reservas.
+- Buscar hoteles por destino, fechas y categorías (Popular, Budget, Luxury, Beach).
+- Explorar detalles, galerías de fotos, amenidades y reseñas de cada hotel.
+- Reservar habitaciones con desglose de costos y política de cancelación flexible.
+- Guardar hoteles como favoritos para acceso rápido.
+- Consultar y gestionar tus reservas con filtros por estado.
+- Recibir notificaciones push sobre confirmaciones, ofertas, recordatorios y pagos.
 - Realizar check-in con código QR al llegar al hotel.
 - Buscar hoteles incluso sin conexión a internet (modo offline).
 
@@ -68,412 +69,497 @@ Este manual está dirigido a **viajeros y usuarios finales** que utilizan la apl
 | **iOS** | iPhone con iOS 14 o superior |
 | **Android** | Dispositivo con Android 10 (API 29) o superior |
 | **Almacenamiento** | Mínimo 100 MB de espacio disponible |
-| **Conectividad** | Conexión Wi-Fi o datos móviles (funcionalidad offline disponible para búsquedas guardadas) |
+| **Conectividad** | Conexión Wi-Fi o datos móviles |
 
 ### 2.2. Instalación
 
-1. Abre la tienda de aplicaciones de tu dispositivo: **App Store** (iOS) o **Google Play Store** (Android).
-2. En la barra de búsqueda, escribe **"TravelHub"**.
-3. Localiza la aplicación oficial con el logo de TravelHub.
-4. Toca el botón **"Instalar"** (Android) o **"Obtener"** (iOS).
-5. Espera a que se complete la descarga e instalación.
-6. Una vez instalada, toca **"Abrir"** o busca el ícono de TravelHub en la pantalla de inicio de tu dispositivo.
+1. Abre la tienda de aplicaciones: **App Store** (iOS) o **Google Play Store** (Android).
+2. Busca **"TravelHub"**.
+3. Localiza la app con el logo oficial (ícono azul con símbolo ✦).
+4. Toca **"Instalar"** (Android) o **"Obtener"** (iOS).
+5. Una vez instalada, toca **"Abrir"** o busca el ícono de TravelHub en tu pantalla de inicio.
 
 ### 2.3. Permisos requeridos
 
-Al abrir la app por primera vez, se te solicitarán los siguientes permisos:
-
 | Permiso | Para qué se usa |
 |---------|-----------------|
-| **Notificaciones** | Recibir alertas sobre el estado de tus reservas, recordatorios de check-in y ofertas. |
+| **Notificaciones** | Recibir alertas sobre reservas, ofertas y recordatorios. |
 | **Cámara** | Escanear el código QR para el check-in en el hotel. |
 | **Ubicación** (opcional) | Mostrar hoteles cercanos a tu ubicación actual. |
 
-Se recomienda aceptar todos los permisos para aprovechar al máximo las funcionalidades de la aplicación.
+---
+
+## 3. Cómo Navegar por la App
+
+### 3.1. Pantalla de carga (Splash Screen)
+
+Al abrir la app, verás brevemente la pantalla de carga con el logo de **TravelHub** sobre fondo azul y el lema *"Your journey starts here"*, junto con un indicador de carga animado.
+
+### 3.2. Barra de navegación inferior
+
+La barra de navegación inferior es el menú principal de la app y está presente en todas las pantallas. Contiene **cuatro íconos**:
+
+| Ícono | Nombre | Función |
+|-------|--------|---------|
+| 🔍 | **Search** | Pantalla principal de búsqueda de hoteles. Es la vista por defecto al iniciar la app. |
+| ♡ | **Favorites** | Listado de hoteles que has guardado como favoritos. |
+| 📅 | **Bookings** | Listado de tus reservas con filtros por estado. |
+| 👤 | **Profile** | Tu perfil de usuario, configuración y opciones de cuenta. |
+
+El ícono de la sección activa se resalta en azul.
+
+### 3.3. Barra superior
+
+En la pantalla principal, la barra superior muestra:
+
+- Logo **✦ TravelHub** a la izquierda.
+- Ícono de **campana** (🔔) para acceder a las notificaciones.
+- Ícono de **perfil** (avatar circular) a la derecha.
+
+### 3.4. Navegación hacia atrás
+
+En las pantallas de detalle, resultados de búsqueda y submenús, encontrarás una **flecha de retroceso (←)** en la esquina superior izquierda para regresar a la pantalla anterior.
 
 ---
 
-## 3. Cómo Iniciar Sesión o Registrarte
+## 4. Cómo Iniciar Sesión o Registrarte
 
-### 3.1. Pantalla de inicio de sesión
+### 4.1. Pantalla de inicio de sesión ("Welcome Back")
 
-Al abrir la aplicación, verás la pantalla de **"Iniciar sesión"** con la barra de navegación superior mostrando el logo de **TravelHub** y un ícono de perfil.
+Al abrir la app sin sesión activa, verás la pantalla con el título **"Welcome Back"** y el subtítulo *"Sign in to your TravelHub account"*.
 
-La pantalla presenta dos pestañas en la parte superior: **"Iniciar sesión"** (seleccionada por defecto, resaltada en azul) y **"Registrarse"**.
+**Formulario de inicio de sesión:**
 
-### 3.2. Iniciar sesión con cuenta existente
+| Campo | Placeholder | Ícono |
+|-------|-------------|-------|
+| **Email** | "Enter your email" | ✉ |
+| **Password** | "Enter your password" | 🔒 |
 
-1. Ingresa tu **Email** en el campo correspondiente (ícono de correo a la izquierda del campo).
-2. Ingresa tu **Contraseña** en el campo correspondiente (ícono de candado a la izquierda). Puedes tocar el ícono del ojo para mostrar/ocultar la contraseña.
-3. (Opcional) Activa el interruptor **"Recordar mis credenciales"** para no tener que ingresar tus datos cada vez.
-4. Si olvidaste tu contraseña, toca el enlace **"¿Olvidaste tu contraseña?"** para recibir instrucciones de recuperación por email.
-5. Toca el botón azul **"Iniciar sesión"**.
+1. Ingresa tu email y contraseña.
+2. Toca el botón azul **"Sign In"**.
 
-### 3.3. Iniciar sesión con redes sociales
+Si olvidaste tu contraseña, toca **"Forgot Password?"** ubicado debajo del botón.
 
-Debajo del botón de inicio de sesión encontrarás la opción **"O inicia sesión con"** seguida de dos botones:
+En la parte inferior: *"Don't have an account? **Sign Up**"*.
 
-- **Google**: Toca para autenticarte con tu cuenta de Gmail.
-- **Facebook**: Toca para autenticarte con tu cuenta de Facebook.
+### 4.2. Pantalla de registro ("Create Account")
 
-La app se conectará con el servicio seleccionado y, si es tu primera vez, creará tu cuenta automáticamente.
+Al tocar **"Sign Up"**, verás la pantalla con el título **"Create Account"** y el subtítulo *"Welcome to TravelHub — Create your account to start booking amazing hotels worldwide"*.
 
-### 3.4. Registrarse como nuevo usuario
+En la parte superior se muestra un **ícono azul circular con "+"**.
 
-1. Toca la pestaña **"Registrarse"** en la parte superior.
-2. Completa los campos: Email, Contraseña.
-3. Acepta los términos y condiciones.
-4. Toca el botón **"Crear cuenta"**.
-5. Serás redirigido a la pantalla principal de búsqueda.
+**Formulario de registro:**
 
----
+| Campo | Placeholder | Ícono |
+|-------|-------------|-------|
+| **Full Name** | "Enter your full name" | 👤 |
+| **Email Address** | "Enter your email" | ✉ |
+| **Password** | "Create a password" | 🔒 (con ojo 👁 para mostrar/ocultar) |
+| **Confirm Password** | "Confirm your password" | 🔒 (con ojo 👁) |
 
-## 4. Cómo Buscar un Hotel
+1. Completa todos los campos.
+2. Marca la casilla **"I agree to the Terms of Service and Privacy Policy"** (ambos textos son enlaces que puedes consultar).
+3. Toca el botón azul **"Create Account"**.
 
-### 4.1. La pantalla de búsqueda
+**Registro con redes sociales:** Debajo del botón, la sección *"Or continue with"* muestra botones de **Google** y **Facebook**.
 
-Después de iniciar sesión, llegarás a la pantalla principal que muestra:
-
-- Un banner con el texto **"Encuentra tu hotel"** y el subtítulo *"Miles de opciones en Colombia"* (o el país según tu ubicación).
-- Una **barra de búsqueda** con los filtros necesarios.
-- Debajo, los resultados bajo el título **"Hoteles disponibles"** con un contador de resultados y un botón de **"Filtros"**.
-
-### 4.2. Configurar la búsqueda
-
-Los filtros de búsqueda están organizados de forma vertical para adaptarse a la pantalla del dispositivo:
-
-| Campo | Cómo interactuar |
-|-------|-------------------|
-| **Ciudad/Destino** | Toca el campo y escribe o selecciona la ciudad. |
-| **Fecha de entrada** | Toca para abrir un selector de fecha tipo calendario. Desliza para navegar entre meses. |
-| **Fecha de salida** | Igual que la fecha de entrada. |
-| **Huéspedes** | Toca los botones + y – para ajustar el número de personas. |
-
-### 4.3. Ejecutar la búsqueda
-
-1. Una vez configurados los filtros, toca el botón azul con ícono de lupa **"Buscar hoteles"**.
-2. Los resultados se cargarán debajo mostrando tarjetas verticales de hoteles.
-
-### 4.4. Interpretar los resultados
-
-Cada tarjeta de hotel en los resultados muestra:
-
-- **Imagen del hotel** ocupando la parte superior de la tarjeta.
-- **Nombre del hotel** debajo de la imagen (ejemplo: "Hotel Charleston Cartagena").
-- **Ubicación** con ícono de pin (ejemplo: "Cartagena, Colombia").
-- **Calificación** con estrella y puntaje (ejemplo: ★ 4.5).
-- **Etiquetas rápidas** de amenidades principales (Wifi, Piscina, Parking, Desayuno).
-- **Precio por noche** destacado con tipografía más grande (ejemplo: "$280,000").
-- Leyenda *"Por noche desde"* debajo del precio.
-
-### 4.5. Usar filtros avanzados
-
-Toca el botón **"Filtros"** junto al contador de resultados para acceder a opciones adicionales como rango de precio, calificación mínima y amenidades específicas.
+En la parte inferior: *"Already have an account? **Sign In**"*.
 
 ---
 
-## 5. Cómo Explorar el Detalle de un Hotel
+## 5. Cómo Buscar un Hotel
 
-### 5.1. Acceder al detalle
+### 5.1. La pantalla de búsqueda (Home)
 
-Toca la tarjeta de cualquier hotel en los resultados de búsqueda. Se abrirá la pantalla de detalle del hotel.
+La pantalla principal muestra un banner azul con:
 
-### 5.2. Navegación en el detalle
+- Título: **"Find Your Perfect Stay"**
+- Subtítulo: *"Discover amazing hotels worldwide"*
 
-La pantalla de detalle presenta la información de forma vertical, optimizada para desplazamiento (scroll) en el dispositivo:
+### 5.2. Campos de búsqueda
 
-**Parte superior:** Imagen principal del hotel a pantalla completa con posibilidad de deslizar horizontalmente para ver más fotos.
+Debajo del banner, los filtros se organizan de forma vertical adaptada al dispositivo:
 
-**Información del hotel:**
+| Campo | Ícono | Placeholder | Interacción |
+|-------|-------|-------------|-------------|
+| **Destination** | 📍 | "Where are you going?" | Toca para escribir o seleccionar ciudad. Incluye ícono de lupa (🔍). |
+| **Check-in** | 📅 | "Select date" | Toca para abrir calendario desplegable. |
+| **Check-out** | 📅 | "Select date" | Igual que Check-in. |
+| **Guests & Rooms** | 👥 | "2 Adults • 1 Room" | Toca para ajustar cantidad de huéspedes y habitaciones con dropdown. |
 
-- Nombre completo (ejemplo: "Hotel Charleston Cartagena").
-- Calificación con ícono de estrella (ejemplo: ★ 4.5).
-- Dirección con ícono de ubicación (ejemplo: "Carrera 3 #19-25, Cartagena").
-- Número de reseñas (ejemplo: "120 reseñas").
+**Calendario desplegable:** Al tocar Check-in o Check-out, se despliega un calendario con encabezado del mes (ejemplo: "June 2022") y flechas ◀ ▶ para navegar. Los días se muestran en cuadrícula S-M-T-W-T-F-S. El día seleccionado se resalta con un **círculo azul sólido** y el día actual con un **círculo con borde azul**.
 
-**Pestañas de información:** La pantalla incluye pestañas o secciones desplazables con:
+### 5.3. Ejecutar la búsqueda
 
-- **Info**: Descripción general del hotel.
-- **Amenidades**: Listado visual con íconos de los servicios disponibles.
-- **Reseñas**: Opiniones y puntuaciones de otros huéspedes.
+Toca el botón azul **"🔍 Search Hotels"** para ejecutar la búsqueda.
 
-### 5.3. Ver habitaciones disponibles
+### 5.4. Categorías de filtrado rápido
 
-Debajo de las pestañas informativas, encontrarás la sección **"Habitaciones disponibles"** con tarjetas para cada tipo de habitación.
+Debajo del botón de búsqueda encontrarás **etiquetas horizontales desplazables** para filtrar por categoría:
 
----
+| Categoría | Estilo |
+|-----------|--------|
+| **Popular** | Badge azul sólido (con ícono ★) — seleccionada por defecto. |
+| **Budget** | Badge con ícono $ — hoteles económicos. |
+| **Luxury** | Badge con ícono ♛ — hoteles de lujo. |
+| **Beach** | Badge — hoteles de playa. |
 
-## 6. Cómo Seleccionar una Habitación
+Toca una categoría para filtrar los resultados. La categoría activa se muestra con fondo azul.
 
-### 6.1. Tarjetas de habitación en la app
+### 5.5. Sección "Recommended for You"
 
-Cada tarjeta de habitación en la versión móvil muestra:
+Debajo de las categorías, la sección **"Recommended for You"** con un enlace **"See All"** a la derecha muestra tarjetas horizontales desplazables de hoteles recomendados.
 
-- **Imagen de la habitación** en la parte superior.
-- **Nombre del tipo** (ejemplo: "Habitación Standard").
-- **Especificaciones**: número de huéspedes, tamaño en m², tipo de cama.
-- **Amenidades de la habitación**: listado con íconos pequeños (Wifi, aire acondicionado, TV, caja fuerte, etc.).
-- **Precio por noche** destacado (ejemplo: "$280,000 COP/noche").
-- Botón azul **"Reservar ahora"**.
-
-### 6.2. Comparar y seleccionar
-
-1. Desplázate verticalmente entre las opciones de habitación.
-2. Revisa las especificaciones y precios de cada una.
-3. Toca el botón **"Reservar ahora"** en la habitación que prefieras.
-4. Serás dirigido a la pantalla de **"Completar reserva"**.
+Cada tarjeta incluye: imagen del hotel con badge de rating (ejemplo: "4.8"), badge de oferta si aplica (ejemplo: "20% Off"), nombre, ubicación, precio ("Starting from $189 /night") y botón **"View"**.
 
 ---
 
-## 7. Cómo Completar tu Reserva
+## 6. Cómo Explorar los Resultados de Búsqueda
 
-### 7.1. Formulario de reserva
+### 6.1. Pantalla de resultados
 
-La pantalla **"Completar reserva"** (accesible mediante el botón de retroceso **"←"** en la barra superior) presenta un formulario vertical con las siguientes secciones:
+Al ejecutar la búsqueda, verás la pantalla **"Search Results"** con:
 
-**Sección: Fechas de tu estadía**
+**Encabezado:** Fondo morado/azul con:
 
-| Campo | Descripción |
-|-------|-------------|
-| Check-in | Fecha de llegada (precargada, editable tocando el campo). |
-| Check-out | Fecha de salida (precargada, editable tocando el campo). |
-| Huéspedes | Número de huéspedes seleccionado. |
+- Flecha de retroceso (←) e ícono de corazón (♡) para guardar la búsqueda.
+- Título **"Search Results"**.
+- Barra de resumen con los parámetros: *"📍 Paris • 2 guests • Dec 20-25"*.
 
-**Sección: Información del huésped**
+**Controles de filtrado:** Cuatro botones horizontales:
 
-| Campo | Descripción |
-|-------|-------------|
-| **Nombre** | Nombre del huésped principal. |
-| **Apellidos** | Apellidos del huésped principal. |
-| **Email** | Correo electrónico para la confirmación. |
-| **Teléfono** | Número de contacto. |
+| Botón | Función |
+|-------|---------|
+| **Filters** (azul, activo) | Abre opciones de filtrado avanzado. |
+| **Sort** | Ordena resultados por relevancia, precio, etc. |
+| **Price** | Filtra por rango de precio. |
+| **Rating** | Filtra por calificación mínima. |
 
-### 7.2. Continuar al pago
+**Contador de resultados:** Texto indicando la cantidad (ejemplo: *"124 hotels found"*).
 
-1. Completa o verifica todos los campos del formulario.
-2. Toca el botón azul **"Continuar al pago"** en la parte inferior de la pantalla (el botón incluye un ícono de tarjeta de crédito).
+### 6.2. Tarjetas de resultado
 
----
+Los resultados se muestran como **tarjetas verticales de ancho completo** (una debajo de otra, optimizadas para scroll en el dispositivo):
 
-## 8. Cómo Realizar el Pago
+- **Imagen del hotel** ocupando la parte superior, con badge de calificación (ejemplo: ★ 4.8) en la esquina y ícono de favorito (♡).
+- **Nombre del hotel** (ejemplo: "Le Grand Hotel Paris").
+- **Ubicación** con ícono (ejemplo: "📍 Champs-Élysées, Paris").
+- **Etiquetas de amenidades** (ejemplo: "Free WiFi", "Breakfast").
+- **Precio** "Per night" a la izquierda (ejemplo: **$289**).
+- **Botón azul "View Details"** a la derecha.
 
-### 8.1. Selección de método de pago
-
-La pantalla **"Método de pago"** presenta tres opciones como tarjetas seleccionables:
-
-| Método | Indicador Visual |
-|--------|-----------------|
-| **Tarjeta crédito/débito** | Ícono de tarjeta con texto descriptivo. Seleccionado por defecto. |
-| **PayPal** | Logo de PayPal con texto "Pagar con PayPal". |
-| **Transferencia bancaria** | Ícono de banco con texto descriptivo. |
-
-Toca la opción que prefieras. La seleccionada se resalta con un borde azul.
-
-### 8.2. Completar el pago (ejemplo con PayPal)
-
-Si seleccionas **PayPal**:
-
-1. Debajo de las opciones de pago, se muestra una sección **"Pagar con PayPal"** con instrucciones: *"Serás redirigido a PayPal para completar el pago."*
-2. Se muestra el resumen de costos:
-   - Subtotal: monto de la habitación.
-   - Impuestos: cálculo automático.
-   - **Total a pagar:** monto final (ejemplo: "$554,860.00").
-3. Toca el botón azul **"Confirmar y pagar"** en la parte inferior.
-
-### 8.3. Completar el pago (con tarjeta)
-
-Si seleccionas **Tarjeta de crédito/débito**, se mostrarán campos para ingresar: número de tarjeta, fecha de vencimiento, CVC/CVV y nombre del titular. Completa los campos y toca **"Confirmar y pagar"**.
-
-### 8.4. Procesamiento
-
-El sistema procesará el pago de forma segura. Espera unos segundos sin cerrar la aplicación. Una vez completado, serás redirigido automáticamente a la pantalla de confirmación.
+La barra de navegación inferior (Search, Favorites, Bookings, Profile) permanece visible.
 
 ---
 
-## 9. Cómo Verificar tu Confirmación de Reserva
+## 7. Cómo Explorar el Detalle de un Hotel
 
-### 9.1. Pantalla de confirmación
+### 7.1. Acceder al detalle
 
-Tras el pago exitoso, verás la pantalla de **"¡Reserva confirmada!"** que incluye el mensaje *"Tu reserva ha sido procesada exitosamente"*.
+Toca **"View Details"** o **"View"** en cualquier tarjeta de hotel.
 
-**Elementos de la pantalla de confirmación:**
+### 7.2. Galería de imágenes
 
-**Número de reserva:** Código único (ejemplo: **TH-2024-00123**) con un botón de copiar para guardarlo fácilmente.
+La parte superior de la pantalla muestra una **galería de fotos a pantalla completa**. En la esquina inferior derecha, un indicador muestra tu posición en la galería (ejemplo: "📷 1/24"). Desliza horizontalmente para ver más fotos. Debajo de la imagen principal, se muestran **miniaturas** de las fotos adicionales.
 
-**Información del hotel reservado:**
+**Botones de la galería (esquina superior derecha):**
 
-- Nombre del hotel y categoría de la habitación.
-- Dirección completa con ícono de ubicación.
+- **←** Flecha de retroceso para volver.
+- **♡** Guardar como favorito.
+- **↗** Compartir.
 
-**Detalles de la estadía:**
+### 7.3. Información del hotel
 
-- Check-in con fecha y hora.
-- Check-out con fecha y hora.
-- Número de huéspedes.
-- Número de noches.
+- **Nombre del hotel** (ejemplo: "Grand Luxury Resort & Spa").
+- **Ubicación** (ejemplo: "📍 Bali, Indonesia").
+- **Calificación** con badge dorado y etiqueta (ejemplo: ★ **4.8** Exceptional — 2,847 reviews).
 
-### 9.2. Acciones disponibles en la confirmación
+### 7.4. Amenidades populares (Popular Amenities)
 
-Desde la pantalla de confirmación puedes:
+La sección **"Popular Amenities"** muestra las amenidades con íconos grandes y texto debajo:
 
-- **Copiar el número de reserva** tocando el ícono de copia junto al código.
-- **Compartir los detalles** de la reserva a través de las opciones de compartir del dispositivo.
-- **Volver al inicio** para continuar usando la app.
+| Amenidad | Ícono |
+|----------|-------|
+| Free WiFi | 📶 |
+| Pool | 🏊 |
+| Restaurant | 🍽️ |
+| Gym | 🏋️ |
+| Parking | 🅿️ |
+| Spa | 💆 |
 
-### 9.3. Notificación por email
+### 7.5. Precio y botón de reserva
 
-Al igual que en la versión web, recibirás un correo electrónico con todos los detalles de tu reserva en la dirección registrada.
+En la parte inferior de la pantalla, de forma fija (sticky):
+
+- **Precio por noche** a la izquierda (ejemplo: **$299** /night) con texto "Taxes and fees included".
+- **Botón azul "Book Now"** a la derecha para iniciar la reserva.
 
 ---
 
-## 10. Cómo Consultar y Gestionar tus Reservas
+## 8. Cómo Reservar una Habitación
 
-### 10.1. Acceder a tus reservas
+### 8.1. Desde el detalle del hotel
 
-1. En la barra de navegación inferior (o en el menú), toca el ícono de **"Mis reservas"** o accede desde el perfil de usuario.
-2. Verás un listado de todas tus reservas ordenadas por fecha.
+1. En la pantalla de detalle, toca el botón azul **"Book Now"** en la barra inferior.
+2. Se mostrará el panel de reserva con los siguientes campos (que puedes editar):
 
-### 10.2. Estado de las reservas
+| Campo | Valor de ejemplo |
+|-------|-----------------|
+| **Check-in** | 2024-12-20 |
+| **Check-out** | 2024-12-23 |
+| **Guests** | 1 Adult |
+| **Room Type** | Standard Room |
 
-Cada reserva muestra su estado con un indicador visual de color:
+3. Revisa el **desglose de costos**:
 
-| Estado | Color | Significado |
-|--------|-------|-------------|
-| **Confirmada** | Verde | La reserva fue procesada y confirmada por el hotel. |
-| **Pendiente** | Amarillo | La reserva está en proceso de confirmación por parte del hotel. |
-| **Cancelada** | Rojo | La reserva fue cancelada por el usuario o el hotel. |
-| **Completada** | Gris | La estadía ya finalizó. |
+| Concepto | Monto |
+|----------|-------|
+| Tarifa ($299 × 3 nights) | $897 |
+| Service fee | $45 |
+| Taxes | $67 |
+| **Total** | **$1,009** |
 
-### 10.3. Ver detalle de una reserva
+4. Lee la sección **"Flexible Cancellation"**: *"Free cancellation until 24 hours before check-in. After that, cancel before check-in and get a 50% refund."*
 
-Toca cualquier reserva del listado para ver su información completa: datos del hotel, fechas, monto pagado, y las opciones disponibles (cancelar, modificar o hacer check-in).
+5. Los mensajes **"Secure booking"** y **"Free cancellation"** confirman la seguridad del proceso.
 
-### 10.4. Cancelar una reserva desde la app
+6. Toca el botón azul **"Book Now"** para confirmar.
 
-1. Accede al detalle de la reserva que deseas cancelar.
-2. Toca el botón **"Cancelar reserva"**.
-3. Lee la política de cancelación que se muestra en pantalla.
-4. Confirma la cancelación.
-5. El reembolso se procesará automáticamente según las políticas del hotel (generalmente 5-10 días hábiles).
+### 8.2. Confirmación
+
+Tras el procesamiento exitoso, recibirás:
+
+- Una pantalla de confirmación con tu número de reserva (formato: #TH-XXXXX).
+- Un email de confirmación.
+- Una notificación push en la app.
+
+---
+
+## 9. Cómo Consultar y Gestionar tus Reservas
+
+### 9.1. Acceder a tus reservas
+
+Toca el ícono **"Bookings"** (📅) en la barra de navegación inferior.
+
+### 9.2. Filtrar por estado con pestañas
+
+En la parte superior de la pantalla **"My Reservations"** encontrarás **cuatro pestañas**:
+
+| Pestaña | Significado |
+|---------|-------------|
+| **All (4)** | Todas las reservas. Pestaña activa con fondo azul. |
+| **Upcoming (2)** | Reservas futuras. |
+| **Completed (1)** | Estadías finalizadas. |
+| **Cancelled (1)** | Reservas canceladas. |
+
+### 9.3. Tarjetas de reserva
+
+Cada reserva se muestra como una tarjeta con:
+
+- **Imagen del hotel** en la parte superior.
+- **Nombre del hotel** y **ubicación** con ícono de pin.
+- **Badge de estado** en color:
+  - **Confirmed** (verde)
+  - **Upcoming** (azul)
+  - **Completed** (gris)
+  - **Cancelled** (rojo)
+- **Fechas** con ícono de calendario (ejemplo: "📅 Dec 20 – 25") y **duración** con ícono de luna (ejemplo: "🌙 5 nights").
+- **Total Price** (ejemplo: "$1,250").
+- **Botón "View Details"** azul.
+
+### 9.4. Ver detalle de una reserva
+
+Toca **"View Details"** para ver la información completa: galería de fotos, amenidades del hotel, estado de la reserva (badge "Upcoming"), desglose de costos, política de cancelación y opciones disponibles.
+
+---
+
+## 10. Cómo Cancelar una Reserva
+
+### 10.1. Acceder a la cancelación
+
+1. Dirígete a **"Bookings"** en la barra inferior.
+2. Selecciona la pestaña **"Upcoming"**.
+3. Toca **"View Details"** en la reserva que deseas cancelar.
+
+### 10.2. Pantalla de detalle con botón de cancelación
+
+En la vista de detalle de la reserva, verás:
+
+- La galería de fotos del hotel con indicador "1/24".
+- El nombre del hotel con badge **"Upcoming"** (azul).
+- Las fechas de la estadía (ejemplo: "Dec 20 – 25 — 5 nights").
+- Un botón **"Check in"** con ícono QR (si aplica).
+- La sección de amenidades populares.
+- El desglose de costos con Total.
+- La sección **"Flexible Cancellation"**.
+- Un botón rojo **"Cancel"** en la parte inferior.
+
+### 10.3. Confirmar la cancelación
+
+1. Toca el botón rojo **"Cancel"**.
+2. Aparecerá un **modal emergente (popup)** superpuesto con:
+   - Título: **"Cancel booking"**
+   - Mensaje: *"No refund after cancellation. Would you continue?"* (varía según la política).
+   - Dos botones:
+     - **"ACCEPT"** (botón con borde): Confirma la cancelación.
+     - **"CANCEL"** (botón azul sólido): Cierra el popup y mantiene la reserva.
+
+3. Si tocas **"ACCEPT"**, la reserva se cancelará y su estado cambiará a "Cancelled" en tu listado.
+4. Recibirás un email y una notificación push confirmando la cancelación.
 
 ---
 
 ## 11. Cómo Usar el Check-in con Código QR
 
-El check-in con código QR es una funcionalidad exclusiva de la aplicación móvil que te permite registrar tu llegada al hotel sin pasar por recepción. Es como tener tu tarjeta de embarque digital, pero para tu hotel.
+El check-in con código QR es una funcionalidad exclusiva de la aplicación móvil. Es como tener tu tarjeta de embarque digital pero para tu hotel: presentas tu código al llegar y listo.
 
-### 11.1. ¿Cuándo está disponible el check-in QR?
+### 11.1. ¿Cuándo está disponible?
 
-El check-in QR se habilita automáticamente cuando tu reserva cumple las siguientes condiciones:
+El botón de check-in QR aparece en el detalle de la reserva cuando:
 
-- La reserva está en estado **"Confirmada"**.
-- Estás dentro del rango de fecha del check-in (generalmente desde 24 horas antes de la hora de llegada).
+- La reserva tiene estado **"Upcoming"** o **"Confirmed"**.
+- Estás dentro del rango de fecha del check-in (generalmente 24 horas antes).
 - El hotel tiene habilitada la funcionalidad de check-in digital.
 
-### 11.2. Pasos para hacer check-in con QR
+### 11.2. Cómo hacer check-in
 
-1. Abre la app y dirígete a **"Mis reservas"**.
-2. Toca la reserva correspondiente al hotel donde llegarás.
-3. En el detalle de la reserva, busca el botón **"Check-in QR"** o **"Hacer check-in"**.
-4. Se generará un código QR único en tu pantalla.
-5. Al llegar al hotel, presenta el código QR en el escáner ubicado en el lobby o en la recepción.
-6. El sistema del hotel verificará tu identidad y reserva automáticamente.
-7. Recibirás una notificación confirmando tu check-in exitoso.
+1. Dirígete a **"Bookings"** y toca **"View Details"** en tu reserva.
+2. En la pantalla de detalle, localiza el botón **"Check in"** con ícono de código QR (visible debajo de las fechas de la estadía, a la derecha).
+3. Toca el botón. Se generará un código QR único en tu pantalla.
+4. Al llegar al hotel, presenta el código en el escáner del lobby.
+5. Recibirás una notificación confirmando tu check-in exitoso.
 
 ### 11.3. Consideraciones
 
-- Asegúrate de que la pantalla de tu dispositivo esté en máximo brillo para facilitar la lectura del código QR.
-- Si el escáner no lee el código, puedes mostrar el número de reserva al personal de recepción como alternativa.
-- El check-in QR no reemplaza la necesidad de presentar documentación de identidad si el hotel lo requiere.
+- Aumenta el brillo de la pantalla para facilitar la lectura del escáner.
+- Si el escáner no lee el código, muestra el número de reserva al personal de recepción.
+- El código QR funciona offline si fue generado previamente con conexión.
 
 ---
 
-## 12. Notificaciones Push
+## 12. Cómo Usar las Notificaciones
 
-### 12.1. ¿Qué notificaciones recibirás?
+### 12.1. Acceder a las notificaciones
 
-La aplicación envía notificaciones en tiempo real para mantenerte informado sobre:
+Toca el **ícono de campana** (🔔) en la barra superior de la pantalla principal. Se abrirá la pantalla **"Notifications"** con un ícono de menú (⋮) en la esquina superior derecha.
 
-| Tipo de Notificación | Cuándo se envía |
-|----------------------|----------------|
-| **Confirmación de reserva** | Inmediatamente después de que el hotel confirma tu reserva. |
-| **Recordatorio de viaje** | 24-48 horas antes de tu fecha de check-in. |
-| **Check-in disponible** | Cuando se habilita el check-in QR para tu reserva. |
-| **Proximidad al hotel** | Cuando estás cerca del hotel (si activaste la ubicación). |
-| **Cambio de estado** | Si el hotel modifica o cancela tu reserva. |
-| **Ofertas y promociones** | Descuentos y ofertas especiales (opcional). |
+### 12.2. Tipos de notificaciones
 
-### 12.2. Configurar notificaciones
+Las notificaciones se agrupan cronológicamente en tres secciones:
 
-1. Dirígete al menú de **Configuración** o **Perfil** dentro de la app.
-2. Busca la sección **"Notificaciones"**.
-3. Activa o desactiva cada tipo de notificación según tu preferencia.
+**Today:**
+
+| Tipo | Ícono | Ejemplo |
+|------|-------|---------|
+| **Flight Booking Confirmed** | ✈️ (azul) | "Your flight to Paris has been confirmed. Check-in opens 24 hours before." — 2 hours ago |
+| **Special Offer: 20% Off** | 🏷️ (verde) | "Book your next hotel stay and get 20% off. Limited time offer!" — 5 hours ago |
+
+**Yesterday:**
+
+| Tipo | Ícono | Ejemplo |
+|------|-------|---------|
+| **Reminder: Check-in Available** | 🔔 (azul) | "Your hotel check-in is now available. Reservation #TH-12345" — Yesterday at 3:45 PM |
+| **Rate Your Recent Stay** | ⭐ (rojo) | "How was your stay at Grand Hotel? Share your experience." — Yesterday at 10:20 AM |
+
+**This Week:**
+
+| Tipo | Ícono | Ejemplo |
+|------|-------|---------|
+| **Payment Reminder** | ⚠️ (rojo) | "Your payment for booking #TH-12340 is due in 2 days." — 3 days ago |
+| **Boarding Pass Ready** | 🎫 (naranja) | "Your boarding pass for flight TH-789 is ready to download." — 5 days ago |
+
+Cada notificación se muestra como una tarjeta con ícono de color a la izquierda, título en negrita, mensaje descriptivo y tiempo transcurrido.
 
 ---
 
-## 13. Uso Offline (Sin Conexión)
+## 13. Cómo Guardar Hoteles Favoritos
 
-### 13.1. ¿Qué funciona sin internet?
+### 13.1. Guardar un hotel como favorito
 
-TravelHub Móvil cuenta con una base de datos caché local que permite acceder a cierta información incluso sin conexión a internet:
+Puedes guardar hoteles como favoritos de dos formas:
+
+- **Desde los resultados de búsqueda:** Toca el **ícono de corazón** (♡) en la esquina de la tarjeta del hotel.
+- **Desde el detalle del hotel:** Toca el **ícono de corazón** (♡) en la barra superior de la galería de fotos.
+
+Cuando un hotel está guardado como favorito, el corazón se rellena de color.
+
+### 13.2. Consultar tus favoritos
+
+Toca el ícono **"Favorites"** (♡) en la barra de navegación inferior. Verás un listado de todos los hoteles que has guardado, con su imagen, nombre, ubicación y precio.
+
+### 13.3. Remover un favorito
+
+Toca nuevamente el ícono de corazón en cualquier hotel guardado para removerlo de tu lista de favoritos.
+
+---
+
+## 14. Uso Offline (Sin Conexión)
+
+### 14.1. ¿Qué funciona sin internet?
 
 | Funcionalidad | Disponible Offline |
 |---------------|-------------------|
 | Ver tus reservas guardadas | ✓ Sí |
 | Ver detalles de hoteles previamente visitados | ✓ Sí |
-| Buscar nuevos hoteles | ✗ No (requiere conexión) |
-| Hacer nuevas reservas | ✗ No (requiere conexión) |
-| Mostrar código QR de check-in | ✓ Sí (si fue generado previamente) |
+| Mostrar código QR de check-in (generado previamente) | ✓ Sí |
+| Buscar nuevos hoteles | ✗ No |
+| Hacer nuevas reservas | ✗ No |
+| Ver notificaciones nuevas | ✗ No |
 
-### 13.2. Sincronización automática
+### 14.2. Sincronización automática
 
-Cuando el dispositivo recupera la conexión a internet, la app se sincroniza automáticamente en segundo plano: actualiza el estado de tus reservas, descarga nuevas notificaciones y envía cualquier acción pendiente.
+Cuando el dispositivo recupera la conexión, la app se sincroniza automáticamente: actualiza estados de reservas, descarga notificaciones nuevas y envía acciones pendientes.
 
 ---
 
-## 14. Preguntas Frecuentes (FAQ)
+## 15. Preguntas Frecuentes (FAQ)
 
 **¿La app es gratuita?**
-Sí. TravelHub Móvil se descarga e instala gratuitamente. Solo pagas por las reservas que realices.
+Sí. TravelHub Móvil se descarga gratuitamente. Solo pagas por las reservas que realices.
 
 **¿Necesito crear una cuenta nueva si ya uso el portal web?**
 No. Tu cuenta de TravelHub es la misma para web y móvil. Usa las mismas credenciales o inicia sesión con Google/Facebook.
 
-**¿Cuánto espacio ocupa la app?**
-La app pesa aproximadamente 80-100 MB. Los datos en caché pueden ocupar espacio adicional según el uso.
+**¿Qué significan las categorías Popular, Budget, Luxury y Beach?**
+Son filtros rápidos que te permiten ver hoteles agrupados por tipo: populares entre viajeros, económicos, de lujo o ubicados en playa. Toca una categoría para aplicar el filtro.
 
 **¿Puedo tener la app en dos dispositivos?**
-Sí, puedes iniciar sesión en múltiples dispositivos con la misma cuenta. Tus reservas se sincronizan automáticamente.
+Sí, puedes iniciar sesión en múltiples dispositivos con la misma cuenta. Tus reservas y favoritos se sincronizan automáticamente.
 
-**¿Qué pasa si pierdo la conexión mientras reservo?**
-Si pierdes conexión durante el proceso de pago, no se realizará ningún cobro. El carrito provisional se mantiene por 15 minutos; al recuperar la conexión, puedes retomar desde donde quedaste.
+**¿Qué es "Flexible Cancellation"?**
+Es la política de cancelación estándar: cancela gratis hasta 24 horas antes del check-in; después, obtén un reembolso del 50%.
+
+**¿Qué significan los botones "ACCEPT" y "CANCEL" en el modal de cancelación?**
+Puede parecer contraintuitivo: **"ACCEPT"** confirma que SÍ deseas cancelar la reserva, mientras que **"CANCEL"** cierra el popup y NO cancela tu reserva (la mantiene activa).
 
 **¿Por qué no puedo hacer check-in con QR en ciertos hoteles?**
-No todos los hoteles tienen habilitado el check-in digital. Esto depende de la integración del hotel con el sistema de TravelHub. En esos casos, realiza el check-in tradicional en recepción con tu número de reserva.
+No todos los hoteles tienen habilitado el check-in digital. Depende de la integración del hotel con TravelHub. En esos casos, usa el check-in tradicional con tu número de reserva.
 
 ---
 
-## 15. Glosario
+## 16. Glosario
 
 | Término | Definición |
 |---------|------------|
-| **Push Notification** | Mensaje que la app envía directamente a tu dispositivo, incluso cuando la app está cerrada, para informarte de eventos relevantes. |
-| **Código QR** | Código de barras bidimensional que almacena información (en este caso, los datos de tu reserva). Se escanea con la cámara del dispositivo. |
-| **Caché / Modo Offline** | Almacenamiento local temporal en tu dispositivo que permite acceder a cierta información sin conexión a internet. |
-| **Cross-platform** | Tecnología que permite que la misma aplicación funcione tanto en iOS como en Android, compartiendo una base de código común (en este caso, Ionic + Angular). |
-| **Check-in digital** | Proceso de registro de llegada al hotel realizado electrónicamente desde la app, sin necesidad de acudir a la recepción. |
-| **Sincronización** | Proceso automático por el cual la app actualiza la información local con los datos más recientes del servidor cuando hay conexión. |
+| **Push Notification** | Mensaje que la app envía directamente a tu dispositivo, incluso cuando está cerrada, para informarte de eventos relevantes. |
+| **Código QR** | Código de barras bidimensional que almacena los datos de tu reserva. Se escanea con la cámara del dispositivo o un lector. |
+| **Splash Screen** | Pantalla de carga que aparece brevemente al abrir la app, mostrando el logo y lema de TravelHub. |
+| **Badge** | Etiqueta visual con color que indica el estado de una reserva, la calificación de un hotel o una categoría. |
+| **Sticky Bar** | Barra fija en la parte inferior de la pantalla de detalle que muestra el precio y el botón "Book Now", visible sin importar cuánto hagas scroll. |
+| **Flexible Cancellation** | Política que permite cancelar gratis hasta 24 horas antes del check-in, con reembolso parcial del 50% después de ese plazo. |
+| **Cross-platform** | Tecnología que permite que la app funcione en iOS y Android con código compartido (Ionic + Angular). |
+| **Modo Offline** | Capacidad de acceder a información previamente cargada sin conexión a internet. |
 
 ---
 
-## 16. Soporte y Contacto
+## 17. Soporte y Contacto
 
 Si experimentas problemas con la aplicación móvil:
 
-- **Dentro de la app:** Accede a **Perfil → Ayuda y soporte** para reportar un problema o enviar comentarios.
+- **Dentro de la app:** Accede a **Profile → Ayuda y soporte**.
 - **Correo electrónico:** soporte@travelhub.com
 - **Horario de atención:** Lunes a viernes de 8:00 a.m. a 6:00 p.m. (hora local).
-- **Para problemas técnicos de la app:** Incluye en tu reporte el modelo de tu dispositivo, versión del sistema operativo y una descripción del error.
+- **Para problemas técnicos:** Incluye en tu reporte el modelo de tu dispositivo, versión del sistema operativo y descripción del error.
 
 ---
 
