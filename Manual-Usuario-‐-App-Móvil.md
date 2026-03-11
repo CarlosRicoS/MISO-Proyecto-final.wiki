@@ -452,7 +452,6 @@ Las notificaciones se agrupan cronológicamente en tres secciones:
 
 | Tipo | Ícono | Ejemplo |
 |------|-------|---------|
-| **Flight Booking Confirmed** | ✈️ (azul) | "Your flight to Paris has been confirmed. Check-in opens 24 hours before." — 2 hours ago |
 | **Special Offer: 20% Off** | 🏷️ (verde) | "Book your next hotel stay and get 20% off. Limited time offer!" — 5 hours ago |
 
 **Yesterday:**
@@ -467,7 +466,6 @@ Las notificaciones se agrupan cronológicamente en tres secciones:
 | Tipo | Ícono | Ejemplo |
 |------|-------|---------|
 | **Payment Reminder** | ⚠️ (rojo) | "Your payment for booking #TH-12340 is due in 2 days." — 3 days ago |
-| **Boarding Pass Ready** | 🎫 (naranja) | "Your boarding pass for flight TH-789 is ready to download." — 5 days ago |
 
 Cada notificación se muestra como una tarjeta con ícono de color a la izquierda, título en negrita, mensaje descriptivo y tiempo transcurrido.
 
