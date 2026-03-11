@@ -43,7 +43,7 @@
 
 ### 1.1. ¿Qué es el Portal de Hoteles de TravelHub?
 
-El Portal de Hoteles es la interfaz administrativa de TravelHub diseñada exclusivamente para los propietarios, gerentes y personal administrativo de los hoteles y hospedajes asociados a la plataforma. Piensa en él como el "centro de control" de tu operación dentro de TravelHub: así como un piloto tiene su cabina con todos los instrumentos para monitorear el vuelo, tú tienes este portal para monitorear y gestionar todo lo que sucede con tu hotel en la plataforma.
+El Portal de Hoteles es la interfaz administrativa de TravelHub diseñada exclusivamente para los propietarios, gerentes y personal administrativo de los hoteles y hospedajes asociados a la plataforma.
 
 ### 1.2. ¿Para quién es este manual?
 
