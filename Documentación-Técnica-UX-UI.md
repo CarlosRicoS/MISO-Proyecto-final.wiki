@@ -1,6 +1,8 @@
 # Documentación Técnica UX/UI — TravelHub
 
 **Fuente de diseño:** [Figma – Proyecto Final](https://www.figma.com/design/aiZz5Fw4SG7TISpxRbyRJn/Proyecto-Final)  
+**Sistema de diseño:** [Design System - Accesibilidad](https://www.figma.com/design/Z0f87HZ5Ozcs36rYDZQeNM/Design-System?node-id=0-1&t=qZdFFyYTgou0vE8j-1)  
+**Accesibilidad, Localización e Internacionalización:** [Accesibilidad, Localización e Internacionalización](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Accesibilidad)   
 **Audiencia:** Equipo completo (Diseño + Desarrollo + Stakeholders)  
 **Stack:** Angular (Web/Portal Hoteles) + Ionic (Móvil)
 
@@ -262,11 +264,11 @@ Componente lateral fijo en la pantalla de detalle (web). Contiene:
 
 | # | ID | Nombre | Descripción funcional |
 |---|-----|--------|-----------------------|
-| W01 | Splash | Pantalla de carga | Logo TravelHub centrado + tagline "Your journey starts here" + spinner. |
-| W02 | Login | Inicio de sesión | Centrado en pantalla. Email + Password + "Sign In" + "Forgot Password?" + "Don't have an account? Sign Up". |
-| W03 | Register | Registro | Full Name, Email, Password (con toggle), Confirm Password. Checkbox T&C. "Create Account". Login social (Google, Facebook). Link "Already have an account? Sign In". |
-| W04 | Home | Página principal | Navbar (TravelHub, Search, Bookings, Sign In, Sign Up). Hero azul "Find Your Perfect Stay". SearchForm horizontal. Sección "Recommended Hotels" con grid de 8 HotelCards (4×2) con rating, precio, "Book Now". Link "View All Hotels". |
-| W05 | Home + DatePicker | Home con calendario | Misma pantalla con DatePicker overlay sobre el campo Check-in. |
+| W01 | Splash | Pantalla de carga | ![W01](https://github.com/user-attachments/assets/9bb4c77e-f6bb-4617-84d1-5cda9771136b)|
+| W02 | Login | Inicio de sesión | ![W02](https://github.com/user-attachments/assets/b66f00ee-b678-4a57-8b46-49be2b0dfeb2) |
+| W03 | Register | Registro | ![W03](https://github.com/user-attachments/assets/081df4e0-8044-4727-a7f8-0c8396109a20)|
+| W04 | Home | Página principal | ![W04](https://github.com/user-attachments/assets/a819f728-6e31-461d-a7b0-2e38573be224) |
+| W05 | Home + DatePicker | ![W05](https://github.com/user-attachments/assets/403e86dd-8926-4233-a8f2-7ff7b01ea816) |
 | W06 | Search Results | Resultados | Navbar con filtros (Filter, Sort). Grid de 6 HotelCards (3×2) con rating, ubicación, precio "From $X/night", "View Details". Título: "127 hotels found in Paris". |
 | W07 | Property Detail | Detalle de hotel | Layout 2 columnas. Izquierda: ImageGallery + nombre + dirección + rating "9.2 Exceptional" + saves/share + Amenities grid (9) + "About This Hotel" + Guest Reviews (ratings por categoría + ReviewCards). Derecha: Booking Sidebar ($299/night, fechas, guests, room type, desglose, "Book Now", cancellation policy). |
 | W08 | Property Detail + Notifications | Detalle + panel notificaciones | Misma pantalla con slideout de notificaciones a la derecha (Today, Yesterday, This Week). |
