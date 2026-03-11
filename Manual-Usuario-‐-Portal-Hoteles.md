@@ -13,18 +13,29 @@
 
 ## Tabla de Contenidos
 
-1. Introducción
-2. Requisitos Previos
-3. Cómo Iniciar Sesión en el Portal de Hoteles
-4. Cómo Navegar por el Dashboard Principal
-5. Cómo Cambiar entre Propiedades (Multi-Hotel)
-6. Cómo Gestionar las Reservas de tu Hotel
-7. Cómo Filtrar y Buscar Reservas
-8. Cómo Ver el Detalle de una Reserva
-9. Cómo Aceptar o Rechazar una Reserva
-10. Cómo Consultar Reportes de Ingresos
-11. Cómo Gestionar Tarifas y Precios (Pricing Management)
-12. Cómo Configurar Reglas de Precios por Temporada
+[1. Introducción](#1-introducci%C3%B3n)
+
+[2. Requisitos Previos](#2-requisitos-previos)
+
+[3. Cómo Iniciar Sesión en el Portal de Hoteles](#3-c%C3%B3mo-iniciar-sesi%C3%B3n-en-el-portal-de-hoteles)
+
+[4. Cómo Navegar por el Dashboard Principal](#4-c%C3%B3mo-navegar-por-el-dashboard-principal)
+
+[5. Cómo Cambiar entre Propiedades (Multi-Hotel)](#5-c%C3%B3mo-cambiar-entre-propiedades-multi-hotel)
+
+[6. Cómo Gestionar las Reservas de tu Hotel](#6-c%C3%B3mo-gestionar-las-reservas-de-tu-hotel)
+
+[7. Cómo Filtrar y Buscar Reservas](#7-c%C3%B3mo-filtrar-y-buscar-reservas)
+
+[8. Cómo Ver el Detalle de una Reserva](#8-c%C3%B3mo-ver-el-detalle-de-una-reserva)
+
+[9. Cómo Aceptar o Rechazar una Reserva](#9-c%C3%B3mo-aceptar-o-rechazar-una-reserva)
+
+[10. Cómo Consultar Reportes de Ingresos](#10-c%C3%B3mo-consultar-reportes-de-ingresos)
+
+[11. Cómo Gestionar Tarifas y Precios (Pricing Management)](#11-c%C3%B3mo-gestionar-tarifas-y-precios-pricing-management)
+
+[12. Cómo Configurar Reglas de Precios por Temporada](#12-c%C3%B3mo-configurar-reglas-de-precios-por-temporada)
 
 ---
 
