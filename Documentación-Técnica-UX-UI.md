@@ -1,8 +1,5 @@
 # Documentación Técnica UX/UI — TravelHub v2.0
 
-**Proyecto:** Transformación Digital de la Plataforma de Reservas Hoteleras  
-**Versión del documento:** 2.0  
-**Fecha:** Marzo 2026  
 **Fuente de diseño:** [Figma – Proyecto Final](https://www.figma.com/design/aiZz5Fw4SG7TISpxRbyRJn/Proyecto-Final)  
 **Audiencia:** Equipo completo (Diseño + Desarrollo + Stakeholders)  
 **Restricción tecnológica:** Angular (Web) + Ionic (Móvil) — desarrollo cross-platform
@@ -303,75 +300,9 @@ Basado en los requerimientos del proyecto (no se encontró diseño Figma especí
 
 ---
 
-## 4. Mapeo: Pantallas → Historias de Usuario → Endpoints API
+## 4. Flujos de Navegación Principales
 
-### 4.1 Módulo: Autenticación y Autorización
-
-| Pantalla | Historia de Usuario | Endpoint(s) API | Módulo Backend |
-|----------|---------------------|-----------------|----------------|
-| W01 / M02 — Login | **HU-AUTH-01:** Como viajero registrado, quiero iniciar sesión con email y contraseña, para acceder a mis reservas y datos personales. | `POST /api/v1/auth/login` | AuthN / AuthZ |
-| W01 / M03 — Register | **HU-AUTH-02:** Como viajero nuevo, quiero crear una cuenta con nombre, email y contraseña, para poder realizar reservas. | `POST /api/v1/auth/register` | AuthN / AuthZ |
-| W01 / M02 — Login Social | **HU-AUTH-03:** Como viajero, quiero registrarme con Google o Facebook, para un proceso más rápido. | `POST /api/v1/auth/social/{provider}` | AuthN / AuthZ |
-| H01 — Login Hotel | **HU-AUTH-04:** Como administrador de hotel, quiero iniciar sesión en el portal de hoteles, para gestionar mis reservas y tarifas. | `POST /api/v1/auth/hotel/login` | AuthN / AuthZ (RBAC) |
-
-### 4.2 Módulo: Catálogo de Oferta (Motor de Búsqueda)
-
-| Pantalla | Historia de Usuario | Endpoint(s) API | Módulo Backend |
-|----------|---------------------|-----------------|----------------|
-| W02 / M04 — Home | **HU-CAT-01:** Como viajero, quiero ver hoteles destacados al ingresar, para descubrir opciones sin buscar. | `GET /api/v1/catalog/featured` | Catálogo |
-| W02 / M04 — Search | **HU-CAT-02:** Como viajero, quiero buscar hospedajes por destino, fechas, huéspedes y habitaciones, para ver opciones disponibles. | `GET /api/v1/catalog/search?city={}&checkIn={}&checkOut={}&guests={}&rooms={}` | Catálogo |
-| W02 / M10 — Filters | **HU-CAT-03:** Como viajero, quiero filtrar y ordenar resultados por precio, rating y amenidades, para encontrar el hotel ideal. | `GET /api/v1/catalog/search?sort={}&minPrice={}&maxPrice={}&amenities={}` | Catálogo |
-| W03 / M05 — Property Detail | **HU-CAT-04:** Como viajero interesado, quiero ver el detalle del hotel (fotos, ubicación, amenidades, rating), para evaluar si me conviene. | `GET /api/v1/catalog/properties/{propertyId}` | Catálogo |
-| W03-W04 / M05-M06 — Rooms | **HU-CAT-05:** Como viajero, quiero ver las habitaciones disponibles con sus características, capacidad y precio, para elegir la mejor opción. | `GET /api/v1/catalog/properties/{propertyId}/rooms?checkIn={}&checkOut={}` | Catálogo + Tarifa |
-
-### 4.3 Módulo: Gestión de Reservas
-
-| Pantalla | Historia de Usuario | Endpoint(s) API | Módulo Backend |
-|----------|---------------------|-----------------|----------------|
-| W04 / M06 — Reservar ahora | **HU05 (existente):** Como viajero que encontró un hospedaje disponible, quiero crear una reserva seleccionando habitación, fechas y huéspedes, para asegurar mi estancia y proceder al pago en menos de 3 segundos. | `POST /api/v1/reservations` (carrito temporal 15 min) | Reservas |
-| W05 / M07 — Checkout | **HU-RES-02:** Como viajero, quiero completar mis datos personales y confirmar la reserva, para proceder al pago. | `PUT /api/v1/reservations/{reservationId}/guest-info` | Reservas |
-| M11 — My Bookings | **HU-RES-03:** Como viajero, quiero consultar la lista de mis reservas filtrando por estado, para hacer seguimiento de mis viajes. | `GET /api/v1/reservations?status={}&page={}` | Reservas |
-| M12 — Booking Detail | **HU-RES-04:** Como viajero, quiero ver el detalle de una reserva (hotel, fechas, precio, estado), para revisar mi viaje. | `GET /api/v1/reservations/{reservationId}` | Reservas |
-| M13 — Cancel | **HU-RES-05:** Como viajero, quiero cancelar mi reservación, para recibir reembolso según la política del hotel. | `PATCH /api/v1/reservations/{reservationId}/cancel` | Reservas |
-| H02-H03 — Dashboard Hotel | **HU-RES-06:** Como administrador de hotel, quiero ver y gestionar las reservas de mi propiedad (confirmar/rechazar), para mantener mi operación organizada. | `GET /api/v1/hotel/reservations` + `PATCH /api/v1/hotel/reservations/{id}/status` | Reservas |
-
-### 4.4 Módulo: Gestión de Tarifa
-
-| Pantalla | Historia de Usuario | Endpoint(s) API | Módulo Backend |
-|----------|---------------------|-----------------|----------------|
-| W03-W04 / M05-M06 — Precio | **HU-TAR-01:** Como viajero, quiero ver el precio por noche en mi moneda local con impuestos, para conocer el costo real. | `GET /api/v1/pricing/calculate?propertyId={}&roomId={}&checkIn={}&checkOut={}&currency={}` | Tarifa |
-| H05 — Rate Management | **HU-TAR-02:** Como administrador de hotel, quiero crear y editar tarifas por tipo de habitación con descuentos, para optimizar mis ingresos. | `POST/PUT /api/v1/hotel/rates` + `POST /api/v1/hotel/rates/{id}/discounts` | Tarifa |
-
-### 4.5 Módulo: Gestión de Medios de Pago
-
-| Pantalla | Historia de Usuario | Endpoint(s) API | Módulo Backend |
-|----------|---------------------|-----------------|----------------|
-| W06 / M08 — Payment | **HU-PAG-01:** Como viajero, quiero seleccionar un método de pago (tarjeta, PayPal, transferencia) y completar el pago de forma segura, para confirmar mi reservación. | `POST /api/v1/payments` (evento asíncrono) | Facturación / Pagos (desacoplado) |
-| W07 / M09 — Confirmation | **HU-PAG-02:** Como viajero, quiero recibir la confirmación de mi reserva con código de referencia y detalles, para tener un comprobante. | `GET /api/v1/reservations/{id}/confirmation` | Reservas + Notificaciones |
-
-### 4.6 Módulo: Gestión Check-In
-
-| Pantalla | Historia de Usuario | Endpoint(s) API | Módulo Backend |
-|----------|---------------------|-----------------|----------------|
-| M12 / W07 — QR | **HU-CHK-01:** Como viajero con reserva confirmada, quiero generar un QR de check-in, para registrar mi llegada sin esperar en recepción. | `GET /api/v1/checkin/{reservationId}/qr` | Check-In |
-
-### 4.7 Módulo: Notificaciones (Solo Móvil)
-
-| Pantalla | Historia de Usuario | Endpoint(s) API | Módulo Backend |
-|----------|---------------------|-----------------|----------------|
-| M14 — Notifications | **HU-NOT-01:** Como viajero, quiero recibir notificaciones sobre mis reservas (confirmación, recordatorio check-in, ofertas), para estar informado. | `GET /api/v1/notifications` + Push notifications | Notificaciones |
-
-### 4.8 Módulo: Reportes (Solo Portal Hoteles)
-
-| Pantalla | Historia de Usuario | Endpoint(s) API | Módulo Backend |
-|----------|---------------------|-----------------|----------------|
-| H04 — Revenue Report | **HU-REP-01:** Como administrador de hotel, quiero ver reportes de ingresos por mes con gráficos y tabla, para analizar mi desempeño financiero. | `GET /api/v1/hotel/reports/revenue?from={}&to={}&format={}` | Análisis de datos |
-
----
-
-## 5. Flujos de Navegación Principales
-
-### 5.1 Flujo de Búsqueda y Reserva — Web (Happy Path)
+### 4.1 Flujo de Búsqueda y Reserva — Web (Happy Path)
 
 ```
 W01 Login → W02 Home/Search → [Buscar hoteles] → W02 Resultados
@@ -380,7 +311,7 @@ W01 Login → W02 Home/Search → [Buscar hoteles] → W02 Resultados
 → W07 Confirmation (¡Reserva confirmada!)
 ```
 
-### 5.2 Flujo de Búsqueda y Reserva — Móvil (Happy Path)
+### 4.2 Flujo de Búsqueda y Reserva — Móvil (Happy Path)
 
 ```
 M01 Start → M02 Login → M04 Home → [Buscar] → M10 Search Results
@@ -388,14 +319,14 @@ M01 Start → M02 Login → M04 Home → [Buscar] → M10 Search Results
 → M08 Payment → M09 Confirmation
 ```
 
-### 5.3 Flujo de Gestión de Reserva — Móvil
+### 4.3 Flujo de Gestión de Reserva — Móvil
 
 ```
 M04 Home → Bookings Tab → M11 My Bookings → [Tap reserva]
 → M12 Booking Detail → { QR Check-in | Cancelar → M13 AlertDialog }
 ```
 
-### 5.4 Flujo del Portal de Hoteles
+### 4.4 Flujo del Portal de Hoteles
 
 ```
 H01 Login → H02 Dashboard → [Seleccionar reserva] → H03 Reservation Detail
@@ -406,9 +337,9 @@ H02 Dashboard → H05 Rate Management → [Crear/Editar tarifa + Descuento]
 
 ---
 
-## 6. Consideraciones Técnicas para Implementación
+## 5. Consideraciones Técnicas para Implementación
 
-### 6.1 Internacionalización (i18n) — Hallazgo Clave
+### 5.1 Internacionalización (i18n) — Hallazgo Clave
 
 El diseño web está localizado en **español** con datos reales de Colombia (Hotel Charleston Cartagena, precios en COP). El diseño móvil tiene textos en **inglés**. Esto confirma la necesidad de i18n completa:
 
