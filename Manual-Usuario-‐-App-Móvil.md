@@ -14,20 +14,20 @@
 
 ## Tabla de Contenidos
 
-1. [Introducción](#1-introducci%C3%B3n)
-2. [Requisitos Previos e Instalación](#2-requisitos-previos-e-instalaci%C3%B3n)
-3. [Cómo Navegar por la App](#3-c%C3%B3mo-navegar-por-la-app)
-4. [Cómo Iniciar Sesión o Registrarte](#4-c%C3%B3mo-iniciar-sesi%C3%B3n-o-registrarte)
-5. [Cómo Buscar un Hotel](#5-c%C3%B3mo-buscar-un-hotel)
-6. [Cómo Explorar los Resultados de Búsqueda](#6-c%C3%B3mo-explorar-los-resultados-de-b%C3%BAsqueda)
-7. [Cómo Explorar el Detalle de un Hotel](#7-c%C3%B3mo-explorar-el-detalle-de-un-hotel)
-8. [Cómo Reservar una Habitación](#8-c%C3%B3mo-reservar-una-habitaci%C3%B3n)
-9. [Cómo Consultar y Gestionar tus Reservas](#9-c%C3%B3mo-consultar-y-gestionar-tus-reservas)
-10. [Cómo Cancelar una Reserva](#10-c%C3%B3mo-cancelar-una-reserva)
-11. [Cómo Usar el Check-in con Código QR](#11-c%C3%B3mo-usar-el-check-in-con-c%C3%B3digo-qr)
-12. [Cómo Usar las Notificaciones](#12-c%C3%B3mo-usar-las-notificaciones)
-13. [Cómo Guardar Hoteles Favoritos](#13-c%C3%B3mo-guardar-hoteles-favoritos)
-14. [Uso Offline (Sin Conexión)](#14-uso-offline-sin-conexi%C3%B3n)
+[1. Introducción](#1-introducci%C3%B3n)
+[2. Requisitos Previos e Instalación](#2-requisitos-previos-e-instalaci%C3%B3n)
+[3. Cómo Navegar por la App](#3-c%C3%B3mo-navegar-por-la-app)
+[4. Cómo Iniciar Sesión o Registrarte](#4-c%C3%B3mo-iniciar-sesi%C3%B3n-o-registrarte)
+[5. Cómo Buscar un Hotel](#5-c%C3%B3mo-buscar-un-hotel)
+[6. Cómo Explorar los Resultados de Búsqueda](#6-c%C3%B3mo-explorar-los-resultados-de-b%C3%BAsqueda)
+[7. Cómo Explorar el Detalle de un Hotel](#7-c%C3%B3mo-explorar-el-detalle-de-un-hotel)
+[8. Cómo Reservar una Habitación](#8-c%C3%B3mo-reservar-una-habitaci%C3%B3n)
+[9. Cómo Consultar y Gestionar tus Reservas](#9-c%C3%B3mo-consultar-y-gestionar-tus-reservas)
+[10. Cómo Cancelar una Reserva](#10-c%C3%B3mo-cancelar-una-reserva)
+[11. Cómo Usar el Check-in con Código QR](#11-c%C3%B3mo-usar-el-check-in-con-c%C3%B3digo-qr)
+[12. Cómo Usar las Notificaciones](#12-c%C3%B3mo-usar-las-notificaciones)
+[13. Cómo Guardar Hoteles Favoritos](#13-c%C3%B3mo-guardar-hoteles-favoritos)
+[14. Uso Offline (Sin Conexión)](#14-uso-offline-sin-conexi%C3%B3n)
 
 ---
 
