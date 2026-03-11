@@ -296,14 +296,14 @@ Componente lateral fijo en la pantalla de detalle (web). Contiene:
 
 | # | ID | Nombre | Descripción funcional |
 |---|-----|--------|-----------------------|
-| H01 | Login | Autenticación hotel | "Welcome Back — Sign in to your TravelHub Hotels account". Email + Password + "Sign In" + "Forgot Password?". Diseño sencillo centrado. |
-| H02 | Dashboard | Vista principal | Sidebar (hotel name + menú: Dashboard activo, Pricing, Reports + manager info). 4 KPIs en fila (Total Reservations, Monthly Revenue, Today Check-ins, Today Check-outs). ReservationsTable (búsqueda, filtros date/status, export, tabla con paginación). Panel Quick Stats (Occupancy 87%, Rating 4.8, Avg Stay 2.4 days, Return Rate 34%). Today's Highlights. |
-| H03 | Dashboard + Hotel Selector | Dashboard con dropdown | Misma pantalla con dropdown abierto mostrando lista de hoteles del usuario (Grand Plaza Hotel Manhattan, Maison Montmartre, Le Grand Hotel Paris). |
-| H04 | Dashboard + Status Filter | Dashboard con filtro | Dropdown de "Filter by status" abierto: Confirmed, Pending, Cancelled, Rejected. |
-| H05 | Dashboard + Date Filter | Dashboard con calendario | DatePicker overlay sobre "Filter by date". |
-| H06 | Reservation Detail | Detalle de reserva | Layout 2 columnas. Izquierda: nombre hotel + dirección + "Pending" badge + galería de fotos. Derecha: datos de reserva (Check-in/out, Guests, Room Type) + info del guest + desglose de precio ($1,009 total) + botones "Reject" / "Accept". |
-| H07 | Revenue Report | Reporte de ingresos | Menú: Reports activo. 2 KPIs (Avg Daily Revenue $2,975, Monthly Revenue $89,240). Gráfico de barras "Revenue Overview" (6 meses). Tabla "Daily Revenue Report" (Date, Bookings, Rooms Sold, Revenue, Avg Rate, Status). Exportación PDF/Excel. |
-| H08 | Pricing Management | Gestión de tarifas | Menú: Pricing activo. Filtros (búsqueda, USD, All Seasons). Tabla Room Types (tipo, capacidad, base rate, discount badge, final rate, status, actions) + botones "New Rate" y "Bulk Edit". Sección "Seasonal Pricing Rules" (Season, Date Range, Modifier %, Status, Actions). |
+| H01 | Login | Autenticación hotel | ![H01](https://github.com/user-attachments/assets/ed52fac7-dfca-44ff-b9df-0d97fade355e) |
+| H02 | Dashboard | Vista principal | ![H02](https://github.com/user-attachments/assets/a346a47e-b9a9-4941-9a99-52e899e3c0ed) |
+| H03 | Dashboard + Hotel Selector | Dashboard con dropdown | ![H03](https://github.com/user-attachments/assets/e4e1fb30-9247-4c02-8d3f-679313a5c469) |
+| H04 | Dashboard + Status Filter | Dashboard con filtro | ![H04](https://github.com/user-attachments/assets/fedbb1f8-334e-4584-a7db-08290708d961) |
+| H05 | Dashboard + Date Filter | Dashboard con calendario | ![H05](https://github.com/user-attachments/assets/d565d386-efc0-4b04-b070-19b65caa1d5d) |
+| H06 | Reservation Detail | Detalle de reserva | ![H06](https://github.com/user-attachments/assets/81c7fc34-07dc-4f14-86f1-d4de624ea418) |
+| H07 | Revenue Report | Reporte de ingresos | ![H07](https://github.com/user-attachments/assets/4952b6c9-e9a9-452c-a0d4-516b270f686c) |
+| H08 | Pricing Management | Gestión de tarifas | ![H08](https://github.com/user-attachments/assets/4faf4ae3-ce26-4579-a7c6-14baf76f242f) |
 
 ---
 
