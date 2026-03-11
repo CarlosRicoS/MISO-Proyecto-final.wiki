@@ -74,7 +74,7 @@ Para utilizar el portal web de TravelHub necesitas:
 ---
 
 ## 3. Cómo Navegar por el Portal Web
-
+![W04](https://github.com/user-attachments/assets/a819f728-6e31-461d-a7b0-2e38573be224)
 ### 3.1. Barra de navegación superior
 
 La barra de navegación está presente en todas las páginas del portal y contiene los siguientes elementos de izquierda a derecha:
@@ -95,6 +95,7 @@ Desde cualquier página puedes regresar a la página anterior usando la **flecha
 ---
 
 ## 4. Cómo Crear una Cuenta en TravelHub
+![W03](https://github.com/user-attachments/assets/081df4e0-8044-4727-a7f8-0c8396109a20)
 
 ### 4.1. Acceder a la pantalla de registro
 
@@ -131,7 +132,7 @@ En la parte inferior de la pantalla encontrarás el enlace: *"Already have an ac
 ---
 
 ## 5. Cómo Iniciar Sesión
-
+![W02](https://github.com/user-attachments/assets/b66f00ee-b678-4a57-8b46-49be2b0dfeb2)
 ### 5.1. Pantalla de inicio de sesión
 
 1. Desde la barra de navegación, haz clic en **"Sign In"**.
@@ -154,6 +155,7 @@ En la parte inferior verás: *"Don't have an account? **Sign Up**"*. Haz clic en
 ---
 
 ## 6. Cómo Buscar un Hotel para tu Viaje
+![W05](https://github.com/user-attachments/assets/403e86dd-8926-4233-a8f2-7ff7b01ea816)
 
 ### 6.1. La página principal
 
@@ -194,7 +196,7 @@ Al final de la sección, el enlace **"View All Hotels"** te permite explorar el 
 ---
 
 ## 7. Cómo Explorar los Resultados de Búsqueda
-
+![W06](https://github.com/user-attachments/assets/33c4f1ed-f209-4c77-8a3d-9d38fc8cf3d4)
 ### 7.1. Pantalla de resultados
 
 Después de ejecutar una búsqueda, serás dirigido a la pantalla de resultados que muestra:
@@ -226,6 +228,7 @@ Puedes desplazarte verticalmente (scroll) para ver más resultados. La barra de 
 ---
 
 ## 8. Cómo Explorar el Detalle de un Hotel
+![W07](https://github.com/user-attachments/assets/432086a8-3e67-4b31-9b19-7b83012b07ad)
 
 Al hacer clic en **"View Details"** o **"Book Now"** en una tarjeta de hotel, accederás a la vista de detalle completa.
 
@@ -328,7 +331,7 @@ En el costado derecho de la pantalla encontrarás un panel fijo con la informaci
 ---
 
 ## 9. Cómo Reservar una Habitación
-
+![W10](https://github.com/user-attachments/assets/8948c7ed-fce9-4023-90a0-0a8d86378bd4)
 ### 9.1. Desde el panel lateral de detalle
 
 1. Estando en la pantalla de detalle del hotel, verifica los campos en el panel lateral derecho: fechas de check-in/check-out, número de huéspedes y tipo de habitación.
@@ -356,6 +359,7 @@ Una vez procesada la reserva exitosamente, recibirás:
 ---
 
 ## 10. Cómo Consultar tus Reservas
+![W09](https://github.com/user-attachments/assets/fd2bb5cb-a47d-4bf6-b29b-ad34aa9cfadd)
 
 ### 10.1. Acceder al listado de reservas
 
@@ -392,6 +396,7 @@ Cada reserva se muestra como una tarjeta que incluye:
 ---
 
 ## 11. Cómo Cancelar una Reserva
+![W11](https://github.com/user-attachments/assets/416179d8-d4df-4f57-aa41-cbe6e545a86d)
 
 ### 11.1. Acceder al detalle de la reserva
 
@@ -430,6 +435,7 @@ Si confirmaste la cancelación:
 ---
 
 ## 12. Cómo Usar las Notificaciones
+![W08](https://github.com/user-attachments/assets/8d602ce0-3d84-48c7-9fd5-a8a8421554ec)
 
 ### 12.1. Acceder al panel de notificaciones
 
@@ -463,58 +469,3 @@ Las notificaciones se agrupan cronológicamente en tres secciones:
 Cada notificación se muestra con un **ícono de color** a la izquierda que indica su tipo (confirmación, oferta, recordatorio, alerta de pago) y el tiempo transcurrido a la derecha.
 
 ---
-
-## 13. Preguntas Frecuentes (FAQ)
-
-**¿Puedo reservar sin crear una cuenta?**
-No. Es necesario crear una cuenta o iniciar sesión con Google/Facebook para gestionar tus reservas y recibir confirmaciones.
-
-**¿En qué moneda se muestran los precios?**
-Los precios se muestran en la moneda seleccionada en el dropdown "USD" de la barra de navegación. Puedes cambiar entre monedas disponibles (USD, COP, ARS, CLP, PEN, MXN).
-
-**¿Qué significa "You won't be charged yet"?**
-Este mensaje en el panel de reserva significa que al hacer clic en "Book Now" tu tarjeta no será cobrada inmediatamente; primero se valida la disponibilidad y podrás revisar los detalles finales antes del cobro.
-
-**¿Puedo guardar hoteles como favoritos?**
-Sí. Haz clic en el botón **"Save"** (ícono de corazón) en la página de detalle de un hotel. Tus favoritos estarán disponibles en la sección correspondiente.
-
-**¿Qué es la "Flexible Cancellation"?**
-Es la política de cancelación estándar de TravelHub: cancela gratuitamente hasta 24 horas antes del check-in. Si cancelas después de ese plazo pero antes del check-in, recibes un reembolso del 50%.
-
-**¿Qué significan los sub-ratings en las reseñas?**
-Las reseñas de huéspedes incluyen calificaciones específicas para Cleanliness (limpieza), Service (servicio), Location (ubicación) y Value (relación calidad-precio), cada una en escala de 1 a 10.
-
-**¿Es seguro pagar en TravelHub?**
-Sí. TravelHub utiliza encriptación TLS 1.2+, cumple con estándares PCI-DSS y los datos de pago se tokenizan. Los íconos "Secure booking" y "Free cancellation" en el panel de reserva lo confirman.
-
----
-
-## 14. Glosario
-
-| Término | Definición |
-|---------|------------|
-| **Check-in** | Fecha y proceso de registro de llegada al hotel. |
-| **Check-out** | Fecha y proceso de salida del hotel. |
-| **Amenidades** | Servicios y comodidades del hotel (WiFi, piscina, spa, restaurante, etc.). |
-| **Service fee** | Cargo por servicio de TravelHub incluido en el desglose de costos de la reserva. |
-| **Flexible Cancellation** | Política de cancelación que permite cancelar gratis hasta 24 horas antes del check-in, con reembolso parcial (50%) después de ese plazo. |
-| **Badge** | Etiqueta visual con color que indica el estado de una reserva o la calificación de un hotel. |
-| **Sub-rating** | Calificación parcial dentro de una reseña, desglosada por categorías como limpieza, servicio, ubicación y valor. |
-| **PCI-DSS** | Estándar de seguridad para la industria de pagos con tarjeta que garantiza el manejo seguro de datos financieros. |
-| **TLS** | Transport Layer Security. Protocolo de encriptación que protege la comunicación entre tu navegador y el servidor. |
-
----
-
-## 15. Soporte y Contacto
-
-Si necesitas ayuda adicional o tienes algún problema con la plataforma:
-
-- **Centro de ayuda:** Disponible a través del ícono de ayuda en la barra superior del portal.
-- **Correo electrónico de soporte:** soporte@travelhub.com
-- **Horario de atención:** Lunes a viernes de 8:00 a.m. a 6:00 p.m. (hora local de cada país).
-- **Tiempo estimado de respuesta:** Menos de 24 horas para consultas por email.
-
----
-
-*Manual de Usuario — TravelHub Portal Web v2.0.0*
-*Universidad de los Andes — MISW-4501 Proyecto Final — 2026*
