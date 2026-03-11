@@ -25,9 +25,6 @@
 10. Cómo Consultar Reportes de Ingresos
 11. Cómo Gestionar Tarifas y Precios (Pricing Management)
 12. Cómo Configurar Reglas de Precios por Temporada
-13. Preguntas Frecuentes (FAQ)
-14. Glosario
-15. Soporte y Contacto
 
 ---
 
