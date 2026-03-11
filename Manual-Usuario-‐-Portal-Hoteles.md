@@ -339,12 +339,6 @@ Las reservas con estado **"Pending"** (badge amarillo) requieren tu atención. P
 4. Confirma el rechazo.
 5. El estado cambiará a **"Rejected"** y el sistema procesará automáticamente el reembolso al huésped (si ya se había cobrado). El huésped será notificado con el motivo proporcionado.
 
-### 9.4. Consideraciones importantes
-
-- **Tiempo de respuesta:** Se recomienda confirmar o rechazar dentro de las primeras 2 horas para garantizar una buena experiencia al huésped.
-- **Auditoría:** Cada acción queda registrada en el historial de la reserva con tu nombre de usuario, fecha, hora e IP.
-- **Impacto en métricas:** Un alto porcentaje de rechazos puede afectar negativamente la visibilidad de tu hotel en los resultados de búsqueda de TravelHub y tu indicador de Avg. Rating en Quick Stats.
-
 ---
 
 ## 10. Cómo Consultar Reportes de Ingresos
