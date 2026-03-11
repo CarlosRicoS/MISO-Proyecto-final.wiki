@@ -18,16 +18,16 @@
 
 1. Introducción
 2. Requisitos Previos
-3. Cómo Crear una Cuenta en TravelHub
-4. Cómo Iniciar Sesión
-5. Cómo Buscar un Hotel para tu Viaje
-6. Cómo Explorar el Detalle de un Hotel
-7. Cómo Seleccionar una Habitación
-8. Cómo Completar tu Reserva
-9. Cómo Realizar el Pago
-10. Cómo Verificar tu Confirmación de Reserva
-11. Cómo Consultar tus Reservas
-12. Cómo Cancelar una Reserva
+3. Cómo Navegar por el Portal Web
+4. Cómo Crear una Cuenta en TravelHub
+5. Cómo Iniciar Sesión
+6. Cómo Buscar un Hotel para tu Viaje
+7. Cómo Explorar los Resultados de Búsqueda
+8. Cómo Explorar el Detalle de un Hotel
+9. Cómo Reservar una Habitación
+10. Cómo Consultar tus Reservas
+11. Cómo Cancelar una Reserva
+12. Cómo Usar las Notificaciones
 13. Preguntas Frecuentes (FAQ)
 14. Glosario
 15. Soporte y Contacto
@@ -38,7 +38,7 @@
 
 ### 1.1. ¿Qué es TravelHub?
 
-TravelHub es una plataforma digital de reservas de hospedaje que conecta a viajeros con más de 1,200 hoteles, hostales y hospedajes en 6 países de Latinoamérica: Colombia, Perú, Ecuador, México, Chile y Argentina.
+TravelHub es una plataforma digital de reservas de hospedaje que conecta a viajeros con más de 1,200 hoteles, hostales y hospedajes en 6 países de Latinoamérica: Colombia, Perú, Ecuador, México, Chile y Argentina, además de destinos internacionales como Nueva York, París, Bali, Dubái y más.
 
 ### 1.2. ¿Para quién es este manual?
 
@@ -48,14 +48,13 @@ Este manual está dirigido a **viajeros y usuarios finales** que desean utilizar
 
 A través del portal web podrás realizar las siguientes acciones principales:
 
-- Crear una cuenta y acceder a la plataforma.
-- Buscar hoteles filtrando por ciudad, fechas, capacidad y número de huéspedes.
-- Explorar el detalle de cada hotel: imágenes, amenidades, ubicación y reseñas de otros viajeros.
-- Seleccionar la habitación que mejor se ajuste a tus necesidades.
-- Completar tu reserva ingresando los datos del huésped.
-- Realizar el pago de forma segura con tarjeta de crédito/débito, PayPal o transferencia bancaria.
-- Recibir una confirmación de reserva con un número de referencia único.
-- Consultar el historial de tus reservas y cancelar si es necesario.
+- Crear una cuenta e iniciar sesión (con email, Google o Facebook).
+- Explorar hoteles recomendados en la página principal.
+- Buscar hoteles filtrando por destino, fechas, número de huéspedes y categorías (Popular, Budget, Luxury, Beach).
+- Explorar el detalle de cada hotel: galería de fotos, amenidades, reseñas con sub-ratings de huéspedes y descripción completa.
+- Reservar una habitación con desglose de costos, política de cancelación flexible y pago seguro.
+- Guardar hoteles como favoritos y recibir notificaciones sobre ofertas, recordatorios y estados de reserva.
+- Consultar tus reservas con filtros por estado (Upcoming, Completed, Cancelled) y cancelar si es necesario.
 
 ---
 
@@ -72,357 +71,399 @@ Para utilizar el portal web de TravelHub necesitas:
 ### 2.2. Requisitos del usuario
 
 - Una dirección de correo electrónico válida para el registro.
-- Una contraseña segura (mínimo 8 caracteres, combinando mayúsculas, minúsculas y números).
-- Un método de pago válido (tarjeta de crédito/débito, cuenta PayPal o datos para transferencia bancaria).
+- Una contraseña segura (mínimo 8 caracteres).
+- Un método de pago válido (tarjeta de crédito/débito).
 
 ---
 
-## 3. Cómo Crear una Cuenta en TravelHub
+## 3. Cómo Navegar por el Portal Web
 
-### 3.1. Acceder a la pantalla de registro
+### 3.1. Barra de navegación superior
 
-1. Abre tu navegador web y dirígete a la dirección del portal de TravelHub.
-2. En la página principal, observarás la barra de navegación superior con el logo de **TravelHub** a la izquierda y un botón **"Iniciar sesión"** a la derecha.
-3. Haz clic en el botón **"Iniciar sesión"**. Se abrirá un formulario con dos pestañas: **"Iniciar sesión"** y **"Registrarse"**.
-4. Selecciona la pestaña **"Registrarse"**.
+La barra de navegación está presente en todas las páginas del portal y contiene los siguientes elementos de izquierda a derecha:
 
-### 3.2. Completar el formulario de registro
+| Elemento | Ubicación | Función |
+|----------|-----------|---------|
+| **Logo TravelHub** (✦ TravelHub) | Extremo izquierdo | Haz clic para volver a la página principal desde cualquier sección. |
+| **Search** | Centro-izquierda | Enlace con ícono de lupa. Te lleva a la pantalla de búsqueda de hoteles. |
+| **Bookings** | Centro-izquierda | Enlace con ícono de calendario. Te lleva al listado de tus reservas. |
+| **Selector de moneda (USD)** | Centro-derecha | Dropdown para cambiar la moneda de visualización de precios. |
+| **Account** | Derecha | Acceso a tu perfil y configuración de cuenta. |
+| **Sign In / Sign Up** | Extremo derecho | Botones para iniciar sesión o registrarse (visibles cuando no has iniciado sesión). El botón "Sign Up" se muestra con fondo azul. |
 
-En la pantalla de registro titulada **"Bienvenido de nuevo"** (pestaña Registrarse), completa los siguientes campos:
+### 3.2. Navegación general
 
-| Campo | Descripción | Ejemplo |
-|-------|-------------|---------|
-| **Email** | Tu correo electrónico. Será tu identificador de acceso. | usuario@correo.com |
-| **Contraseña** | Crea una contraseña segura. Usa el icono del ojo para verificar lo que escribes. | MiClave2026! |
-| **Acepto términos** | Marca la casilla para aceptar los términos y condiciones de uso. | ✓ |
-
-5. Una vez completados todos los campos, haz clic en el botón azul **"Crear cuenta"**.
-
-### 3.3. Registro con redes sociales (alternativa rápida)
-
-Si prefieres un registro más ágil, puedes utilizar una cuenta existente:
-
-- Haz clic en el botón con el ícono de **Google** para registrarte con tu cuenta de Gmail.
-- Haz clic en el botón con el ícono de **Facebook** para registrarte con tu cuenta de Facebook.
-
-Al usar estas opciones, TravelHub tomará tu nombre y correo electrónico automáticamente de la red social seleccionada, sin necesidad de ingresar una contraseña adicional.
-
-### 3.4. ¿Qué sucede después del registro?
-
-Tras completar el registro exitosamente, serás redirigido automáticamente a la página principal de búsqueda. En la parte superior derecha de la pantalla aparecerá tu avatar o ícono de usuario, confirmando que la sesión está activa.
+Desde cualquier página puedes regresar a la página anterior usando la **flecha de retroceso (←)** que aparece en la esquina superior izquierda de las pantallas de detalle.
 
 ---
 
-## 4. Cómo Iniciar Sesión
+## 4. Cómo Crear una Cuenta en TravelHub
 
-Si ya tienes una cuenta creada en TravelHub:
+### 4.1. Acceder a la pantalla de registro
 
-1. Dirígete a la página principal y haz clic en **"Iniciar sesión"**.
-2. Asegúrate de que la pestaña **"Iniciar sesión"** esté seleccionada (aparecerá resaltada en azul).
-3. Ingresa tu **email** y **contraseña** registrados.
-4. (Opcional) Marca la casilla **"Recordarme"** si deseas que el portal mantenga tu sesión activa en ese navegador.
-5. Si olvidaste tu contraseña, haz clic en el enlace **"¿Olvidaste tu contraseña?"** ubicado debajo del campo de contraseña. Recibirás un correo electrónico con instrucciones para restablecerla.
-6. Haz clic en el botón azul **"Iniciar sesión"**.
+1. Desde la barra de navegación, haz clic en el botón azul **"Sign Up"**.
+2. Se abrirá la pantalla **"Create Account"** con el mensaje de bienvenida: *"Welcome to TravelHub — Create your account to start booking amazing hotels worldwide"*.
 
-También puedes acceder rápidamente usando los botones de **Google** o **Facebook** si vinculaste tu cuenta previamente.
+### 4.2. Completar el formulario de registro
 
----
+La pantalla muestra un ícono azul circular con el símbolo "+" en la parte superior, seguido del formulario:
 
-## 5. Cómo Buscar un Hotel para tu Viaje
+| Campo | Ícono | Descripción | Ejemplo |
+|-------|-------|-------------|---------|
+| **Full Name** | 👤 | Tu nombre completo. | Juan Pérez García |
+| **Email Address** | ✉ | Tu correo electrónico (será tu identificador). | juan@correo.com |
+| **Password** | 🔒 | Crea una contraseña segura. Usa el ícono del ojo (👁) para mostrar/ocultar. | MiClave2026! |
+| **Confirm Password** | 🔒 | Repite la contraseña para confirmarla. | MiClave2026! |
 
-Esta es la funcionalidad principal de TravelHub. La pantalla de búsqueda está diseñada para que encuentres el hospedaje ideal de forma rápida y sencilla.
+3. Marca la casilla **"I agree to the Terms of Service and Privacy Policy"**. Los textos "Terms of Service" y "Privacy Policy" son enlaces que puedes consultar antes de aceptar.
+4. Haz clic en el botón azul **"Create Account"**.
 
-### 5.1. La pantalla de búsqueda
+### 4.3. Registro con redes sociales (alternativa rápida)
 
-Al iniciar sesión, llegarás a la pantalla principal que muestra un banner azul con el título **"Encuentra tu hotel perfecto"** y el subtítulo *"Miles de opciones al mejor precio"*.
+Debajo del botón de crear cuenta, verás la sección **"Or continue with"** con dos botones:
 
-Debajo del banner encontrarás la **barra de búsqueda** con los siguientes campos:
+- **Google**: Regístrate con tu cuenta de Gmail.
+- **Facebook**: Regístrate con tu cuenta de Facebook.
 
-| Campo | Descripción | Ejemplo |
-|-------|-------------|---------|
-| **Ciudad** | Selecciona o escribe la ciudad de destino. | Cartagena |
-| **Fecha de entrada** | La fecha en que llegarás al hotel (formato: dd/mm/aaaa). | 15/03/2026 |
-| **Fecha de salida** | La fecha en que dejarás el hotel. | 20/03/2026 |
-| **Huéspedes** | Número de personas que se hospedarán. | 2 huéspedes |
+Al usar estas opciones, TravelHub tomará tu nombre y correo electrónico automáticamente sin necesidad de llenar el formulario.
 
-### 5.2. Realizar la búsqueda
+### 4.4. ¿Ya tienes cuenta?
 
-1. Completa todos los campos de la barra de búsqueda.
-2. Haz clic en el botón azul **"Buscar hoteles"** ubicado debajo de los filtros.
-3. El sistema procesará tu búsqueda y mostrará los resultados disponibles.
-
-### 5.3. Interpretar los resultados de búsqueda
-
-Los resultados se mostrarán debajo de la barra de búsqueda bajo el título **"Hoteles disponibles"** junto con la cantidad de resultados encontrados.
-
-Cada tarjeta de hotel muestra la siguiente información:
-
-- **Imagen principal** del hotel a la izquierda.
-- **Nombre del hotel** (ejemplo: "Hotel Charleston Cartagena").
-- **Ubicación** con ícono de mapa (ejemplo: "Cartagena, Colombia").
-- **Calificación** representada con una estrella y un puntaje (ejemplo: ★ 4.5).
-- **Etiquetas de amenidades** (ejemplo: "Wifi gratis", "Piscina", "Desayuno").
-- **Precio por noche** destacado en la parte derecha (ejemplo: "$780,000").
-- Debajo del precio, la leyenda *"Por noche desde"*.
-
-### 5.4. Navegar entre los resultados
-
-Si hay múltiples resultados, puedes desplazarte verticalmente (scroll) por la lista de hoteles disponibles. Cada tarjeta de hotel es interactiva: al hacer clic sobre ella, serás dirigido a la pantalla de **detalle del hotel**.
+En la parte inferior de la pantalla encontrarás el enlace: *"Already have an account? **Sign In**"*. Haz clic en "Sign In" para ir directamente al formulario de inicio de sesión.
 
 ---
 
-## 6. Cómo Explorar el Detalle de un Hotel
+## 5. Cómo Iniciar Sesión
 
-Al hacer clic en una tarjeta de hotel, accederás a una vista detallada con toda la información que necesitas para tomar tu decisión.
+### 5.1. Pantalla de inicio de sesión
 
-### 6.1. Información de cabecera
+1. Desde la barra de navegación, haz clic en **"Sign In"**.
+2. Verás la pantalla **"Welcome Back"** con el subtítulo *"Sign in to your TravelHub account"*.
 
-En la parte superior de la pantalla verás:
+### 5.2. Ingresar credenciales
 
-- El **nombre completo del hotel** (ejemplo: "Hotel Charleston Cartagena").
-- La **dirección exacta** con ícono de ubicación (ejemplo: "Carrera 3 #19-25, Cartagena, Colombia").
-- La **calificación general** con estrella y puntaje numérico (ejemplo: ★ 4.5), acompañada del número de reseñas (ejemplo: "120 reseñas").
+1. En el campo **"Email"** (con placeholder *"Enter your email"*), ingresa tu correo registrado.
+2. En el campo **"Password"** (con placeholder *"Enter your password"*), ingresa tu contraseña.
+3. Haz clic en el botón azul **"Sign In"**.
 
-### 6.2. Galería de imágenes
+### 5.3. Recuperar contraseña
 
-Debajo de la información de cabecera encontrarás una galería con múltiples fotografías del hotel. Puedes hacer clic en las miniaturas para ver cada imagen en mayor tamaño. Las imágenes muestran áreas comunes, habitaciones, piscina y otros espacios relevantes.
+Si olvidaste tu contraseña, haz clic en el enlace **"Forgot Password?"** ubicado debajo del botón de inicio de sesión. Recibirás un correo con instrucciones para restablecerla.
 
-### 6.3. Sección de amenidades e información
+### 5.4. ¿No tienes cuenta?
 
-Debajo de la galería encontrarás pestañas o secciones con información adicional:
-
-- **Información general**: Descripción detallada del hotel, su historia y servicios destacados.
-- **Amenidades**: Listado de servicios disponibles como Wifi gratis, piscina, estacionamiento, restaurante, spa, entre otros. Cada amenidad se muestra con un ícono representativo.
-- **Reseñas y puntuaciones**: Opiniones de otros viajeros que se han hospedado. Cada reseña incluye nombre del huésped, calificación y comentario.
-
-### 6.4. Sección de habitaciones disponibles
-
-Más abajo en la página, bajo el título **"Habitaciones disponibles"**, verás las opciones de habitación del hotel. Cada habitación se presenta como una tarjeta horizontal con:
-
-- **Imagen de la habitación** a la izquierda.
-- **Nombre del tipo de habitación** (ejemplo: "Habitación Standard").
-- **Descripción breve** de la habitación.
-- **Precio por noche** destacado a la derecha (ejemplo: "$779,940 COP/noche").
-
-Desde esta sección puedes seleccionar directamente la habitación que desees reservar (continúa en la siguiente sección).
+En la parte inferior verás: *"Don't have an account? **Sign Up**"*. Haz clic en "Sign Up" para crear una cuenta nueva.
 
 ---
 
-## 7. Cómo Seleccionar una Habitación
+## 6. Cómo Buscar un Hotel para tu Viaje
 
-### 7.1. Comparar opciones de habitación
+### 6.1. La página principal
 
-En la sección **"Habitaciones disponibles"** del detalle del hotel, encontrarás varias opciones. Típicamente un hotel ofrece diferentes categorías como:
+Al acceder al portal (con o sin sesión iniciada), verás la página principal con un banner azul de fondo completo que muestra:
 
-| Tipo de Habitación | Características Típicas | Rango de Precio (Ejemplo) |
-|--------------------|------------------------|---------------------------|
-| **Habitación Standard** | Cama doble, baño privado, TV, Wifi | $779,940 COP/noche |
-| **Habitación Deluxe** | Cama king, vista al mar, minibar, balcón | $419,940 COP/noche |
-| **Suite** | Sala de estar separada, jacuzzi, servicio premium | Varía según hotel |
+- Título: **"Find Your Perfect Stay"**
+- Subtítulo: *"Discover amazing hotels worldwide with the best prices and instant booking"*
 
-Cada tarjeta de habitación muestra información relevante como capacidad (número de huéspedes), tamaño en metros cuadrados, amenidades específicas de la habitación (aire acondicionado, caja fuerte, secador de cabello) y políticas de cancelación.
+### 6.2. Barra de búsqueda
 
-### 7.2. Seleccionar la habitación
+Centrada sobre el banner azul, encontrarás la barra de búsqueda horizontal con cuatro campos:
 
-1. Revisa la información de cada tipo de habitación disponible.
-2. Compara precios, amenidades y capacidad.
-3. Una vez que hayas elegido, haz clic en el botón azul **"Reservar ahora"** ubicado en la tarjeta de la habitación seleccionada.
-4. Serás redirigido a la pantalla de **"Completar reserva"**.
+| Campo | Placeholder | Descripción |
+|-------|-------------|-------------|
+| **Destination** | "Where are you going?" | Escribe o selecciona tu ciudad de destino (ejemplo: Paris, France). |
+| **Check-in** | "mm/dd/yyyy" | Haz clic para abrir un calendario desplegable y seleccionar la fecha de llegada. |
+| **Check-out** | "mm/dd/yyyy" | Igual que Check-in, selecciona la fecha de salida. |
+| **Guests** | "1 Guest" | Selecciona el número de huéspedes. |
 
----
+**Calendario desplegable:** Al hacer clic en Check-in o Check-out, se despliega un calendario con formato mensual (ejemplo: "June 2022" con flechas ◀ ▶ para navegar entre meses). Los días se muestran en cuadrícula S-M-T-W-T-F-S. El día seleccionado se resalta con un círculo azul.
 
-## 8. Cómo Completar tu Reserva
+3. Una vez completados los campos, haz clic en el botón azul **"🔍 Search Hotels"**.
 
-Esta pantalla te permite confirmar los detalles de tu estadía y proporcionar la información del huésped principal.
+### 6.3. Hoteles recomendados
 
-### 8.1. Verificar los datos de tu estadía
+Debajo de la barra de búsqueda, la sección **"Recommended Hotels"** con el subtítulo *"Discover our hand-picked selection of exceptional hotels around the world"* muestra un **grid de 8 tarjetas de hotel** organizadas en dos filas de cuatro.
 
-En la parte superior del formulario, bajo el título **"Completar reserva"** y el subtítulo *"Ingresa los datos para confirmar tu reserva"*, encontrarás un formulario con la siguiente estructura:
+Cada tarjeta de hotel recomendado incluye:
 
-**Sección: Fechas de tu estadía**
+- **Imagen** del hotel con badge de calificación (ejemplo: 4.8, 4.9).
+- **Nombre del hotel** (ejemplo: "Grand Plaza Hotel").
+- **Ubicación** con ícono de pin (ejemplo: "📍 New York, USA").
+- **Precio por noche** (ejemplo: "$299 /night").
+- **Botón "Book Now"** azul para reservar directamente.
 
-| Campo | Descripción |
-|-------|-------------|
-| Check-in | La fecha de llegada (precargada desde la búsqueda). |
-| Check-out | La fecha de salida (precargada desde la búsqueda). |
-| Noches de estadía | Número de noches calculado automáticamente. |
-| Huéspedes | Número de personas seleccionado (precargado). |
-| Tipo de habitación | Categoría de habitación elegida. |
-
-Estos campos vienen precargados con la información que seleccionaste previamente. Si necesitas modificar algún dato, puedes editar directamente en los campos disponibles.
-
-### 8.2. Ingresar información del huésped
-
-**Sección: Información del huésped**
-
-| Campo | Descripción | Ejemplo |
-|-------|-------------|---------|
-| **Nombre** | Nombre del huésped principal. | Juan |
-| **Apellido** | Apellido del huésped principal. | Pérez |
-| **Número de documento** | Documento de identidad o pasaporte. | 1234567890 |
-| **Email** | Correo para recibir la confirmación. | juan@correo.com |
-| **Teléfono** | Número de contacto con código de país. | +57 310 555 1234 |
-
-### 8.3. Solicitudes especiales (opcional)
-
-Debajo de la información del huésped, encontrarás un campo de texto libre titulado **"Solicitudes especiales (opcional)"** donde podrás escribir requerimientos particulares, como:
-
-- Cama extra para niño.
-- Habitación en piso alto.
-- Llegada tardía (late check-in).
-- Alergias alimentarias para el servicio de desayuno.
-
-### 8.4. Resumen de costos
-
-En el costado derecho de la pantalla (o debajo en pantallas pequeñas), verás un panel de **resumen de la reserva** que incluye:
-
-| Concepto | Valor (Ejemplo) |
-|----------|----------------|
-| Habitación (X noches × $Y/noche) | $X,XXX,XXX |
-| Impuestos y tasas | $XXX,XXX |
-| **Total** | **$X,XXX,XXX** |
-
-Adicionalmente, se muestra una imagen en miniatura de la habitación seleccionada junto con el nombre del hotel y la categoría de habitación.
-
-### 8.5. Continuar al pago
-
-1. Verifica que toda la información sea correcta.
-2. Haz clic en el botón azul **"Continuar al pago"** ubicado en la parte inferior del formulario.
+Al final de la sección, el enlace **"View All Hotels"** te permite explorar el catálogo completo.
 
 ---
 
-## 9. Cómo Realizar el Pago
+## 7. Cómo Explorar los Resultados de Búsqueda
 
-La pantalla de **"Método de pago"** te permite elegir cómo deseas pagar tu reserva. TravelHub ofrece múltiples opciones de pago para tu comodidad.
+### 7.1. Pantalla de resultados
 
-### 9.1. Seleccionar un método de pago
+Después de ejecutar una búsqueda, serás dirigido a la pantalla de resultados que muestra:
 
-En la sección **"Selecciona método de pago"** encontrarás las siguientes opciones:
+**Barra de resumen (superior):** Fondo azul con los parámetros de tu búsqueda: *"Paris, France — Dec 15 – Dec 20 — 2 Guests"* y el total de resultados (ejemplo: *"127 hotels found in Paris"*).
 
-| Método | Descripción |
-|--------|-------------|
-| **Tarjeta de crédito/débito** | Paga con Visa, MasterCard u otras tarjetas. Es la opción seleccionada por defecto. |
-| **PayPal** | Paga a través de tu cuenta PayPal. Serás redirigido a PayPal para autorizar el pago. |
-| **Transferencia bancaria** | Realiza una transferencia desde tu banco. Se te proporcionarán los datos bancarios. |
+**Controles de filtrado y ordenamiento:** Debajo de la barra de resumen, encontrarás botones para refinar los resultados:
 
-Haz clic sobre la opción de pago que prefieras. La opción seleccionada se resaltará con un borde azul.
+| Control | Función |
+|---------|---------|
+| **Filter** | Abre opciones de filtrado avanzado (rango de precio, amenidades, tipo de hotel). |
+| **Sort** | Ordena los resultados por relevancia, precio u otros criterios. |
 
-### 9.2. Pago con tarjeta de crédito/débito
+### 7.2. Tarjetas de resultado
 
-Si seleccionaste tarjeta, completa los siguientes campos:
+Los resultados se muestran como un **grid de tarjetas** (2 columnas en pantallas grandes, 3 columnas en diseños más amplios). Cada tarjeta incluye:
 
-| Campo | Descripción | Ejemplo |
-|-------|-------------|---------|
-| **Número de tarjeta** | Los 16 dígitos de tu tarjeta. | 4532 XXXX XXXX 1234 |
-| **Fecha de vencimiento** | Mes y año de expiración. | 08/28 |
-| **CVC/CVV** | Código de seguridad de 3 o 4 dígitos ubicado en el reverso de la tarjeta. | 123 |
-| **Nombre del titular** | Nombre como aparece en la tarjeta. | JUAN A PEREZ |
+- **Imagen del hotel** ocupando la parte superior de la tarjeta.
+- **Badge de calificación** (ejemplo: ★ 4.8) en la esquina superior derecha de la imagen.
+- **Nombre del hotel** (ejemplo: "Le Grand Hotel Paris").
+- **Ubicación** (ejemplo: "📍 Champs-Élysées, Paris").
+- **Precio** con formato "From $XXX /night".
+- **Botón azul "View Details"** para acceder a la información completa.
 
-### 9.3. Resumen del pago
+### 7.3. Navegación en resultados
 
-En el costado derecho (o debajo) se muestra el **"Resumen del pago"** con:
+Puedes desplazarte verticalmente (scroll) para ver más resultados. La barra de navegación superior se mantiene fija, permitiéndote acceder a Search, Bookings o Account en cualquier momento.
 
-| Concepto | Valor |
+---
+
+## 8. Cómo Explorar el Detalle de un Hotel
+
+Al hacer clic en **"View Details"** o **"Book Now"** en una tarjeta de hotel, accederás a la vista de detalle completa.
+
+### 8.1. Galería de imágenes
+
+En la parte superior de la pantalla encontrarás una **galería de fotos grande** con una imagen principal y miniaturas adicionales debajo. En la esquina inferior derecha de la imagen principal, un enlace **"📷 View all X photos"** (ejemplo: "View all 24 photos") permite abrir la galería completa.
+
+### 8.2. Información del hotel
+
+Debajo de la galería:
+
+- **Nombre del hotel** en tipografía grande (ejemplo: "The Grand Plaza Hotel").
+- **Dirección completa** (ejemplo: "123 Fifth Avenue, Manhattan, New York, NY 10001").
+- **Calificación general** con badge numérico grande y etiqueta (ejemplo: **9.2** — "Exceptional").
+- **Número de reseñas** (ejemplo: "1,847 reviews").
+- **Botones de acción:** **"Save"** (ícono de corazón) para guardar como favorito y **"Share"** (ícono de compartir) para enviar el enlace.
+
+### 8.3. Amenidades populares
+
+La sección **"Popular Amenities"** muestra las amenidades principales del hotel con íconos representativos:
+
+| Amenidad | Ícono |
 |----------|-------|
-| Estancia (desglose por noches) | $X,XXX |
-| Impuestos | $XXX |
-| **Total a pagar** | **$X,XXX,XXX** |
-| Fecha de la reserva | dd/mm/aaaa |
+| Free WiFi | 📶 |
+| Free Parking | 🅿️ |
+| Pool | 🏊 |
+| Spa | 💆 |
+| Fitness Center | 🏋️ |
+| Restaurant | 🍽️ |
+| 24/7 Concierge | 🛎️ |
+| Air Conditioning | ❄️ |
+| Room Service | 🛏️ |
 
-### 9.4. Confirmar y pagar
+Debajo del listado, el enlace **"View all X amenities"** (ejemplo: "View all 32 amenities") te permite ver la lista completa.
 
-1. Revisa el resumen del pago una última vez.
-2. (Opcional) Marca la casilla **"Acepto los términos y condiciones de pago"** si se muestra.
-3. Haz clic en el botón azul **"Confirmar y pagar"**.
-4. Espera unos segundos mientras el sistema procesa tu transacción de forma segura.
+### 8.4. Sección "About This Hotel"
 
-> **Nota de seguridad:** Todos los datos de pago se transmiten de forma encriptada mediante protocolo TLS 1.2+. TravelHub cumple con los estándares PCI-DSS para proteger tu información financiera. Nunca se almacena tu número de tarjeta completo.
+Una descripción detallada del hotel redactada en prosa, que incluye información sobre la ubicación, servicios destacados, tipo de huésped ideal, y atractivos cercanos.
 
----
+### 8.5. Reseñas de huéspedes (Guest Reviews)
 
-## 10. Cómo Verificar tu Confirmación de Reserva
+La sección **"Guest Reviews"** es una de las más valiosas para tomar tu decisión. Incluye:
 
-### 10.1. Pantalla de confirmación
+**Sub-ratings por categoría:**
 
-Si el pago fue procesado exitosamente, serás redirigido automáticamente a la pantalla de **"¡Reserva confirmada!"** que muestra un mensaje de éxito con el texto *"Tu reserva ha sido procesada exitosamente"*.
+| Categoría | Puntaje (ejemplo) |
+|-----------|------------------|
+| **Cleanliness** | 9.4 |
+| **Service** | 9.1 |
+| **Location** | 9.3 |
+| **Value** | 9.0 |
 
-Los elementos principales de esta pantalla son:
+Estos puntajes se muestran con barras de progreso visuales y un enlace **"Write a review"** para dejar tu propia reseña.
 
-**Número de reserva:** Se muestra un código único de referencia (ejemplo: **TH-2024-00123**) acompañado de un botón para copiarlo al portapapeles. Este número es tu identificador para cualquier consulta o gestión futura.
+**Reseñas individuales:** Cada reseña incluye:
 
-**Información del hotel:**
+- Puntaje del huésped (ejemplo: 9.5).
+- Nombre y ubicación del huésped (ejemplo: "Sarah Johnson — New York, USA").
+- Fecha de la reseña (ejemplo: "December 2024").
+- Texto del comentario.
 
-- Nombre del hotel (ejemplo: "Hotel Charleston Cartagena").
-- Categoría de la habitación reservada (ejemplo: "Habitación Standard").
-- Dirección completa con ícono de ubicación.
+Al final, un botón **"Load more reviews"** permite cargar reseñas adicionales.
 
-**Detalles de la estadía:**
+### 8.6. Panel lateral de reserva
 
-| Detalle | Valor |
-|---------|-------|
-| Check-in | Fecha y hora de entrada |
-| Check-out | Fecha y hora de salida |
-| Huéspedes | Número de personas |
-| Noches | Cantidad de noches |
+En el costado derecho de la pantalla encontrarás un panel fijo con la información de reserva:
 
-**Información del pago:**
+**Encabezado del panel:**
 
-| Detalle | Valor |
-|---------|-------|
-| Método de pago | Tarjeta / PayPal / Transferencia |
-| Total pagado | Monto total con impuestos |
+- **Precio por noche** en tipografía grande (ejemplo: **$299** per night).
+- **Oferta especial** si aplica (ejemplo: "Save 15% with our winter special" en texto verde).
 
-### 10.2. Notificación por correo electrónico
+**Formulario de reserva:**
 
-En la parte inferior de la pantalla de confirmación, verás un aviso que indica: *"Te hemos enviado un email con los detalles de tu reserva."*. Revisa tu bandeja de entrada (y la carpeta de spam si no lo encuentras) para obtener el comprobante completo.
+| Campo | Valor de ejemplo |
+|-------|-----------------|
+| **Check-in** | 2024-12-20 |
+| **Check-out** | 2024-12-23 |
+| **Guests** | 1 Adult |
+| **Room Type** | Standard Room |
 
-### 10.3. Descargar comprobante
+**Desglose de costos:**
 
-Si está disponible, encontrarás un botón **"Descargar"** que te permite guardar un PDF con todos los detalles de tu reserva para tener a la mano durante tu viaje.
+| Concepto | Monto |
+|----------|-------|
+| Tarifa ($299 × 3 nights) | $897 |
+| Service fee | $45 |
+| Taxes | $67 |
+| **Total** | **$1,009** |
 
----
+**Botón de acción:** Botón azul grande **"Book Now"**.
 
-## 11. Cómo Consultar tus Reservas
+**Mensajes de confianza:** Debajo del botón se muestran dos textos importantes:
 
-### 11.1. Acceder al listado de reservas
+- *"You won't be charged yet"* — Indica que no se realizará el cobro hasta confirmar.
+- Íconos de **"Secure booking"** y **"Free cancellation"**.
 
-1. Inicia sesión en el portal web de TravelHub.
-2. Haz clic en tu avatar o ícono de perfil ubicado en la parte superior derecha de la pantalla.
-3. Selecciona la opción **"Mis reservas"** del menú desplegable.
-
-### 11.2. Interpretar el listado
-
-En la pantalla de **"Mis reservas"** verás un listado de todas tus reservas, cada una con:
-
-- Número de reserva (código TH-XXXX-XXXXX).
-- Nombre del hotel y ciudad.
-- Fechas de check-in y check-out.
-- Estado de la reserva: **Confirmada**, **Pendiente**, **Cancelada** o **Completada**.
-- Monto total pagado.
-
-Puedes hacer clic en cualquier reserva para ver su detalle completo.
+**Política de cancelación flexible:** Sección al pie del panel titulada **"Flexible Cancellation"** con el texto: *"Free cancellation until 24 hours before check-in. After that, cancel before check-in and get a 50% refund."*
 
 ---
 
-## 12. Cómo Cancelar una Reserva
+## 9. Cómo Reservar una Habitación
 
-### 12.1. Antes de cancelar
+### 9.1. Desde el panel lateral de detalle
 
-Antes de cancelar tu reserva, ten en cuenta que cada hotel tiene su propia política de cancelación. Las políticas más comunes son:
+1. Estando en la pantalla de detalle del hotel, verifica los campos en el panel lateral derecho: fechas de check-in/check-out, número de huéspedes y tipo de habitación.
+2. Si necesitas modificar algún dato, haz clic en el campo correspondiente para editarlo.
+3. Revisa el desglose de costos (tarifa, service fee, taxes y total).
+4. Lee la política de cancelación flexible en la parte inferior del panel.
+5. Haz clic en el botón azul **"Book Now"**.
 
-- **Cancelación gratuita:** Puedes cancelar sin cargos hasta una fecha determinada antes del check-in.
-- **Reembolso parcial:** Se te devuelve un porcentaje del monto pagado si cancelas dentro del plazo permitido.
-- **No reembolsable:** No se realizan devoluciones. La tarifa fue adquirida bajo condiciones especiales.
+### 9.2. Desde las tarjetas de hoteles recomendados
 
-### 12.2. Pasos para cancelar
+Alternativamente, puedes hacer clic directamente en el botón **"Book Now"** de cualquier tarjeta de hotel en la sección "Recommended Hotels" de la página principal, lo que te llevará al detalle del hotel con el panel de reserva.
 
-1. Dirígete a **"Mis reservas"** (sigue los pasos de la sección 11).
-2. Localiza la reserva que deseas cancelar.
-3. Haz clic en la reserva para ver el detalle.
-4. Ubica el botón **"Cancelar reserva"** (generalmente en color rojo o con un ícono de advertencia).
-5. El sistema te mostrará un resumen con la política de cancelación aplicable y el monto de reembolso (si corresponde).
-6. Confirma la cancelación.
-7. El reembolso se procesará automáticamente al método de pago original. El tiempo de procesamiento varía según el proveedor de pago (generalmente 5 a 10 días hábiles).
+### 9.3. Procesamiento del pago
+
+Tras hacer clic en "Book Now", se procesará tu reserva de forma segura. Recuerda que el mensaje *"You won't be charged yet"* garantiza que puedes revisar los detalles antes de que se realice el cobro final. Todos los datos se transmiten con encriptación TLS 1.2+ y cumplimiento PCI-DSS.
+
+### 9.4. Confirmación
+
+Una vez procesada la reserva exitosamente, recibirás:
+
+- Una pantalla de confirmación con tu número de reserva (formato: #TH-XXXXX).
+- Un email de confirmación en la dirección registrada.
+- Una notificación en tu panel de notificaciones del portal.
+
+---
+
+## 10. Cómo Consultar tus Reservas
+
+### 10.1. Acceder al listado de reservas
+
+1. En la barra de navegación superior, haz clic en **"Bookings"** (ícono de calendario).
+2. Se abrirá la pantalla **"My Reservations"** (en versión web) o la sección de reservas.
+
+### 10.2. Filtrar por estado con pestañas
+
+En la parte superior del listado encontrarás **cuatro pestañas** que te permiten filtrar las reservas:
+
+| Pestaña | Significado | Ejemplo |
+|---------|-------------|---------|
+| **All (4)** | Todas las reservas sin filtro. La pestaña activa se muestra con fondo azul. | Muestra las 4 reservas totales. |
+| **Upcoming (2)** | Reservas futuras confirmadas o pendientes. | Estadías que aún no han comenzado. |
+| **Completed (1)** | Estadías que ya finalizaron (check-out completado). | Hoteles donde ya te hospedaste. |
+| **Cancelled (1)** | Reservas que fueron canceladas. | Reservas anuladas por ti o por el hotel. |
+
+### 10.3. Tarjetas de reserva
+
+Cada reserva se muestra como una tarjeta que incluye:
+
+- **Imagen del hotel** en la parte superior.
+- **Nombre del hotel** y **ubicación** (ejemplo: "Le Grand Hotel Paris — Champs-Élysées, Paris").
+- **Calificación** con badge (ejemplo: ★ 4.8).
+- **Estado** como badge de color:
+  - **Confirmed** (verde): Reserva aceptada por el hotel.
+  - **Upcoming** (azul): Reserva próxima que aún no ha comenzado.
+  - **Completed** (gris): Estadía finalizada.
+  - **Cancelled** (rojo): Reserva cancelada.
+- **Fechas** con ícono de calendario (ejemplo: "📅 Dec 20 – 25") y **duración** con ícono de luna (ejemplo: "🌙 5 nights").
+- **Total Price** (ejemplo: "$975").
+- **Botón "View Details"** azul para ver el detalle completo.
+
+---
+
+## 11. Cómo Cancelar una Reserva
+
+### 11.1. Acceder al detalle de la reserva
+
+1. Dirígete a **"Bookings"** en la barra de navegación.
+2. Selecciona la pestaña **"Upcoming"** para ver tus reservas activas.
+3. Haz clic en **"View Details"** de la reserva que deseas cancelar.
+
+### 11.2. Pantalla de detalle con opción de cancelación
+
+En la vista de detalle de una reserva con estado **"Upcoming"**, verás:
+
+- La galería de fotos del hotel con el enlace "View all X photos".
+- El nombre del hotel, dirección y estado **"Upcoming"** como badge.
+- Las fechas de la estadía (ejemplo: "Dec 20 – 25 — 5 nights").
+- La sección de amenidades populares del hotel.
+- El panel lateral derecho con el desglose de costos.
+- La sección **"Flexible Cancellation"** con la política: *"Free cancellation until 24 hours before check-in. After that, cancel before check-in and get a 50% refund."*
+- Un botón rojo **"Cancel"** en la parte inferior del panel.
+
+### 11.3. Confirmar la cancelación
+
+1. Haz clic en el botón rojo **"Cancel"**.
+2. Aparecerá un **modal de confirmación** superpuesto con el título **"Cancel booking"** y el mensaje: *"No refund after cancellation. Would you continue?"* (el mensaje varía según la política de cancelación aplicable).
+3. Tienes dos opciones:
+   - **"ACCEPT"** (botón con borde): Confirma la cancelación. La reserva se marcará como "Cancelled" y se procesará el reembolso según la política.
+   - **"CANCEL"** (botón azul sólido): Cancela la operación y mantiene tu reserva activa.
+
+### 11.4. Después de cancelar
+
+Si confirmaste la cancelación:
+
+- El estado de la reserva cambiará a **"Cancelled"** en tu listado de reservas.
+- Recibirás un email de confirmación de cancelación.
+- El reembolso se procesará automáticamente según la política de cancelación del hotel (generalmente 5 a 10 días hábiles).
+
+---
+
+## 12. Cómo Usar las Notificaciones
+
+### 12.1. Acceder al panel de notificaciones
+
+En la barra de navegación superior, haz clic en el **ícono de campana** (🔔). Se abrirá un panel lateral o una pantalla dedicada con tus notificaciones.
+
+### 12.2. Organización de las notificaciones
+
+Las notificaciones se agrupan cronológicamente en tres secciones:
+
+**Today (Hoy):**
+
+| Tipo | Ejemplo | Tiempo |
+|------|---------|--------|
+| **Flight Booking Confirmed** | "Your flight to Paris has been confirmed. Check-in opens 24 hours before." | 2 hours ago |
+| **Special Offer: 20% Off** | "Book your next hotel stay and get 20% off. Limited time offer!" | 5 hours ago |
+
+**Yesterday (Ayer):**
+
+| Tipo | Ejemplo | Tiempo |
+|------|---------|--------|
+| **Reminder: Check-in Available** | "Your hotel check-in is now available. Reservation #TH-12345" | Yesterday at 3:45 PM |
+| **Rate Your Recent Stay** | "How was your stay at Grand Hotel? Share your experience." | Yesterday at 10:20 AM |
+
+**This Week (Esta semana):**
+
+| Tipo | Ejemplo | Tiempo |
+|------|---------|--------|
+| **Payment Reminder** | "Your payment for booking #TH-12340 is due in 2 days." | 3 days ago |
+| **Boarding Pass Ready** | "Your boarding pass for flight TH-789 is ready to download." | 5 days ago |
+
+Cada notificación se muestra con un **ícono de color** a la izquierda que indica su tipo (confirmación, oferta, recordatorio, alerta de pago) y el tiempo transcurrido a la derecha.
 
 ---
 
@@ -432,19 +473,22 @@ Antes de cancelar tu reserva, ten en cuenta que cada hotel tiene su propia polí
 No. Es necesario crear una cuenta o iniciar sesión con Google/Facebook para gestionar tus reservas y recibir confirmaciones.
 
 **¿En qué moneda se muestran los precios?**
-Los precios se muestran en la moneda local del país donde se encuentra el hotel. TravelHub opera con COP, USD, ARS, CLP, PEN y MXN.
+Los precios se muestran en la moneda seleccionada en el dropdown "USD" de la barra de navegación. Puedes cambiar entre monedas disponibles (USD, COP, ARS, CLP, PEN, MXN).
 
-**¿Cuánto tiempo se mantiene mi reserva provisional?**
-Al seleccionar una habitación, el sistema la reserva temporalmente por 15 minutos mientras completas el proceso de pago. Si no finalizas el pago en ese tiempo, la habitación vuelve a estar disponible para otros usuarios.
+**¿Qué significa "You won't be charged yet"?**
+Este mensaje en el panel de reserva significa que al hacer clic en "Book Now" tu tarjeta no será cobrada inmediatamente; primero se valida la disponibilidad y podrás revisar los detalles finales antes del cobro.
 
-**¿Puedo modificar las fechas de mi reserva después de confirmarla?**
-Sí, puedes solicitar cambios de fecha, ocupantes o tipo de habitación desde la sección "Mis reservas", sujeto a disponibilidad y las políticas del hotel.
+**¿Puedo guardar hoteles como favoritos?**
+Sí. Haz clic en el botón **"Save"** (ícono de corazón) en la página de detalle de un hotel. Tus favoritos estarán disponibles en la sección correspondiente.
 
-**¿Qué hago si no recibo el email de confirmación?**
-Revisa tu carpeta de spam o correo no deseado. Si después de 30 minutos no lo encuentras, puedes consultar tu reserva directamente desde "Mis reservas" en el portal, o contactar al equipo de soporte.
+**¿Qué es la "Flexible Cancellation"?**
+Es la política de cancelación estándar de TravelHub: cancela gratuitamente hasta 24 horas antes del check-in. Si cancelas después de ese plazo pero antes del check-in, recibes un reembolso del 50%.
+
+**¿Qué significan los sub-ratings en las reseñas?**
+Las reseñas de huéspedes incluyen calificaciones específicas para Cleanliness (limpieza), Service (servicio), Location (ubicación) y Value (relación calidad-precio), cada una en escala de 1 a 10.
 
 **¿Es seguro pagar en TravelHub?**
-Sí. TravelHub utiliza encriptación TLS 1.2+ para todas las comunicaciones y cumple con estándares PCI-DSS para la protección de datos de tarjetas de crédito. Los datos de pago se tokenizan y nunca se almacenan en texto plano.
+Sí. TravelHub utiliza encriptación TLS 1.2+, cumple con estándares PCI-DSS y los datos de pago se tokenizan. Los íconos "Secure booking" y "Free cancellation" en el panel de reserva lo confirman.
 
 ---
 
@@ -452,13 +496,15 @@ Sí. TravelHub utiliza encriptación TLS 1.2+ para todas las comunicaciones y cu
 
 | Término | Definición |
 |---------|------------|
-| **Check-in** | Proceso de registro de llegada al hotel. Momento en que el huésped se presenta en recepción para iniciar su estadía. |
-| **Check-out** | Proceso de salida del hotel. Momento en que el huésped libera la habitación y finaliza su estadía. |
-| **Amenidades** | Servicios y comodidades que ofrece el hotel (Wifi, piscina, gimnasio, estacionamiento, restaurante, spa, etc.). |
-| **Tarifa dinámica** | Precio de la habitación que varía según la demanda, temporada y disponibilidad. |
-| **CVC/CVV** | Código de verificación de la tarjeta (Card Verification Code/Value). Son los 3 o 4 dígitos ubicados en el reverso de la tarjeta. |
-| **PCI-DSS** | Estándar de seguridad para la industria de pagos con tarjeta. Garantiza que los datos financieros se manejan de forma segura. |
-| **TLS** | Transport Layer Security. Protocolo de encriptación que protege la comunicación entre tu navegador y el servidor de TravelHub. |
+| **Check-in** | Fecha y proceso de registro de llegada al hotel. |
+| **Check-out** | Fecha y proceso de salida del hotel. |
+| **Amenidades** | Servicios y comodidades del hotel (WiFi, piscina, spa, restaurante, etc.). |
+| **Service fee** | Cargo por servicio de TravelHub incluido en el desglose de costos de la reserva. |
+| **Flexible Cancellation** | Política de cancelación que permite cancelar gratis hasta 24 horas antes del check-in, con reembolso parcial (50%) después de ese plazo. |
+| **Badge** | Etiqueta visual con color que indica el estado de una reserva o la calificación de un hotel. |
+| **Sub-rating** | Calificación parcial dentro de una reseña, desglosada por categorías como limpieza, servicio, ubicación y valor. |
+| **PCI-DSS** | Estándar de seguridad para la industria de pagos con tarjeta que garantiza el manejo seguro de datos financieros. |
+| **TLS** | Transport Layer Security. Protocolo de encriptación que protege la comunicación entre tu navegador y el servidor. |
 
 ---
 
@@ -466,7 +512,7 @@ Sí. TravelHub utiliza encriptación TLS 1.2+ para todas las comunicaciones y cu
 
 Si necesitas ayuda adicional o tienes algún problema con la plataforma:
 
-- **Centro de ayuda:** Disponible a través del ícono de ayuda (?) en la barra superior del portal.
+- **Centro de ayuda:** Disponible a través del ícono de ayuda en la barra superior del portal.
 - **Correo electrónico de soporte:** soporte@travelhub.com
 - **Horario de atención:** Lunes a viernes de 8:00 a.m. a 6:00 p.m. (hora local de cada país).
 - **Tiempo estimado de respuesta:** Menos de 24 horas para consultas por email.
