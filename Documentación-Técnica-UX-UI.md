@@ -280,17 +280,17 @@ Componente lateral fijo en la pantalla de detalle (web). Contiene:
 
 | # | ID | Nombre | Descripción funcional |
 |---|-----|--------|-----------------------|
-| M01 | Splash | Pantalla de carga | Logo TravelHub + tagline "Your journey starts here" + spinner. |
-| M02 | Login | Inicio de sesión | "Welcome Back" + formulario (Email, Password) + "Sign In" + "Forgot Password?" + "Sign Up". |
-| M03 | Register | Crear cuenta | Ícono persona + "Welcome to TravelHub" + campos (Full Name, Email, Password con toggle, Confirm Password) + checkbox T&C + "Create Account" + login social + "Sign In". |
-| M04 | Home | Pantalla principal | Header (TravelHub + bell + avatar). Hero azul "Find Your Perfect Stay". SearchForm vertical. Chips de categoría (Popular, Budget, Luxury, Beach). "Recommended for You" con HotelCards verticales. BottomTabBar. |
-| M05 | Home + DatePicker | Home con calendario | Overlay de DatePicker (Jun 2022) sobre SearchForm. |
-| M06 | Notifications | Centro de notificaciones | Header "Notifications". Lista agrupada: Today, Yesterday, This Week. NotificationItems con dot de no leído. |
-| M07 | Search Results | Resultados | Header "Search Results" con resumen ("Paris • 2 guests • Dec 20-25"). Chips de filtro (Filters activo, Sort, Price, Rating). "124 hotels found". HotelCards con rating, amenity tags, precio, "View Details". BottomTabBar. |
-| M08 | Property Detail | Detalle de hotel | ImageGallery (1/24 + thumbnails). Nombre + ubicación + rating "4.8 Exceptional 2,847 reviews". Amenities grid (6: WiFi, Pool, Restaurant, Spa, Gym, Parking). Precio $299/night + "Taxes and fees included". Botón "Book Now". |
-| M09 | My Bookings | Mis reservaciones | Header "My Reservations". Tabs (All 4, Upcoming 2, Completed 1, Cancelled 1). HotelCards con StatusBadge + fechas + noches + precio total + "View Details". |
-| M10 | Booking Detail | Detalle de reserva | ImageGallery + nombre + ubicación + "Upcoming" badge + fechas + "5 nights" + QR code "Check in". Amenities. Precio total $1,250 + botón "Cancel". |
-| M11 | Booking Cancel | Modal cancelación | Overlay sobre M10: "Cancel booking — No refund after cancellation. Would you continue?" + "ACCEPT" / "CANCEL". |
+| M01 | Splash | Pantalla de carga | ![M01](https://github.com/user-attachments/assets/3ee643ae-90e5-4d63-a26a-27ff4cab1e32) |
+| M02 | Login | Inicio de sesión | ![M02](https://github.com/user-attachments/assets/669e9904-bc0a-426b-9165-977d8b292f65) |
+| M03 | Register | Crear cuenta | ![M03](https://github.com/user-attachments/assets/eb3117ec-4ac6-4384-a9ac-5e57edf2970c) |
+| M04 | Home | Pantalla principal | ![M04](https://github.com/user-attachments/assets/7aaecd34-3e94-4f65-9df5-4b56cf3bacaa) |
+| M05 | Home + DatePicker | Home con calendario | ![M05](https://github.com/user-attachments/assets/3f297063-8a2d-463c-a26f-f86ba0cd8ef3) |
+| M06 | Notifications | Centro de notificaciones | ![M06](https://github.com/user-attachments/assets/0ae7c43c-0c2a-4654-9a75-e425d652782b)|
+| M07 | Search Results | Resultados | ![M07](https://github.com/user-attachments/assets/b89d905b-4321-4614-af16-8b6ee860a06d)  |
+| M08 | Property Detail | Detalle de hotel | ![M08](https://github.com/user-attachments/assets/f6b0ef6d-4217-44d4-bfb6-5fb2891d9610) |
+| M09 | My Bookings | Mis reservaciones | ![M09](https://github.com/user-attachments/assets/be9c85d8-3461-4b37-9818-4a18c7e865b9) |
+| M10 | Booking Detail | Detalle de reserva | ![M10](https://github.com/user-attachments/assets/5fbf7fb4-840b-4b45-9b6e-c25c5503c168) |
+| M11 | Booking Cancel | Modal cancelación | ![M11](https://github.com/user-attachments/assets/3cd1027f-3238-4dab-ba82-4044b80b310a) |
 
 ### 3.3 Portal de Hoteles (8 pantallas + variantes)
 
