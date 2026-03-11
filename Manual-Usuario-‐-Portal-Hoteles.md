@@ -496,7 +496,7 @@ Esto es útil para bloquear temporalmente un tipo de habitación (por ejemplo, d
 
 ### 12.1. ¿Qué son las reglas de precios por temporada?
 
-Debajo de la tabla de tarifas, encontrarás la sección **"Seasonal Pricing Rules"**, que te permite configurar modificadores automáticos de precio según la temporada del año. Esto es como tener un termostato inteligente para tus precios: sube automáticamente cuando llega el calor (temporada alta) y baja cuando llega el frío (temporada baja), sin que tengas que ajustar manualmente cada tarifa.
+Debajo de la tabla de tarifas, encontrarás la sección **"Seasonal Pricing Rules"**, que te permite configurar modificadores automáticos de precio según la temporada del año. 
 
 ### 12.2. Controles de la sección
 
