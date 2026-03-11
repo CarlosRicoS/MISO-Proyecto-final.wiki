@@ -14,20 +14,20 @@
 
 ## Tabla de Contenidos
 
-1. Introducción
-2. Requisitos Previos e Instalación
-3. Cómo Navegar por la App
-4. Cómo Iniciar Sesión o Registrarte
-5. Cómo Buscar un Hotel
-6. Cómo Explorar los Resultados de Búsqueda
-7. Cómo Explorar el Detalle de un Hotel
-8. Cómo Reservar una Habitación
-9. Cómo Consultar y Gestionar tus Reservas
-10. Cómo Cancelar una Reserva
-11. Cómo Usar el Check-in con Código QR
-12. Cómo Usar las Notificaciones
-13. Cómo Guardar Hoteles Favoritos
-14. Uso Offline (Sin Conexión)
+1. [Introducción](#Introducción)
+2. [Requisitos Previos e Instalación]
+3. [Cómo Navegar por la App]
+4. [Cómo Iniciar Sesión o Registrarte]
+5. [Cómo Buscar un Hotel]
+6. [Cómo Explorar los Resultados de Búsqueda]
+7. [Cómo Explorar el Detalle de un Hotel]
+8. [Cómo Reservar una Habitación]
+9. [Cómo Consultar y Gestionar tus Reservas]
+10. [Cómo Cancelar una Reserva]
+11. [Cómo Usar el Check-in con Código QR]
+12. [Cómo Usar las Notificaciones]
+13. [Cómo Guardar Hoteles Favoritos]
+14. [Uso Offline (Sin Conexión)]
 
 ---
 
