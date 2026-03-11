@@ -13,21 +13,29 @@
 
 ## Tabla de Contenidos
 
-1. Introducción
-2. Requisitos Previos
-3. Cómo Navegar por el Portal Web
-4. Cómo Crear una Cuenta en TravelHub
-5. Cómo Iniciar Sesión
-6. Cómo Buscar un Hotel para tu Viaje
-7. Cómo Explorar los Resultados de Búsqueda
-8. Cómo Explorar el Detalle de un Hotel
-9. Cómo Reservar una Habitación
-10. Cómo Consultar tus Reservas
-11. Cómo Cancelar una Reserva
-12. Cómo Usar las Notificaciones
-13. Preguntas Frecuentes (FAQ)
-14. Glosario
-15. Soporte y Contacto
+[1. Introducción](#1-introducci%C3%B3n)
+
+[2. Requisitos Previos](#2-requisitos-previos)
+
+[3. Cómo Navegar por el Portal Web](#3-c%C3%B3mo-navegar-por-el-portal-web)
+
+[4. Cómo Crear una Cuenta en TravelHub](#4-c%C3%B3mo-crear-una-cuenta-en-travelhub)
+
+[5. Cómo Iniciar Sesión](#5-c%C3%B3mo-iniciar-sesi%C3%B3n)
+
+[6. Cómo Buscar un Hotel para tu Viaje](#6-c%C3%B3mo-buscar-un-hotel-para-tu-viaje)
+
+[7. Cómo Explorar los Resultados de Búsqueda](#7-c%C3%B3mo-explorar-los-resultados-de-b%C3%BAsqueda)
+
+[8. Cómo Explorar el Detalle de un Hotel](#8-c%C3%B3mo-explorar-el-detalle-de-un-hotel)
+
+[9. Cómo Reservar una Habitación](#9-c%C3%B3mo-reservar-una-habitaci%C3%B3n)
+
+[10. Cómo Consultar tus Reservas](#10-c%C3%B3mo-consultar-tus-reservas)
+
+[11. Cómo Cancelar una Reserva](#11-c%C3%B3mo-cancelar-una-reserva)
+
+[12. Cómo Usar las Notificaciones](#12-c%C3%B3mo-usar-las-notificaciones)
 
 ---
 
