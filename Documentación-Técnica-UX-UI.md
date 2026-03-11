@@ -308,98 +308,31 @@ Componente lateral fijo en la pantalla de detalle (web). Contiene:
 
 ---
 
-## 4. Mapeo: Pantallas → Historias de Usuario → Endpoints API
+## 4. Flujos de Navegación
 
-### 4.1 Módulo: Autenticación y Autorización
-
-| Pantallas | Historia de Usuario | Endpoint(s) API |
-|-----------|---------------------|-----------------|
-| W02/M02 Login | **HU-AUTH-01:** Como viajero, quiero iniciar sesión con email y contraseña, para acceder a mis reservas. | `POST /api/v1/auth/login` |
-| W03/M03 Register | **HU-AUTH-02:** Como viajero nuevo, quiero crear una cuenta, para realizar reservas. | `POST /api/v1/auth/register` |
-| W03/M03 Social | **HU-AUTH-03:** Como viajero, quiero registrarme con Google o Facebook, para un proceso más rápido. | `POST /api/v1/auth/social/{provider}` |
-| H01 Login Hotel | **HU-AUTH-04:** Como administrador de hotel, quiero iniciar sesión en el portal, para gestionar mis reservas y tarifas. | `POST /api/v1/auth/hotel/login` |
-
-### 4.2 Módulo: Catálogo de Oferta
-
-| Pantallas | Historia de Usuario | Endpoint(s) API |
-|-----------|---------------------|-----------------|
-| W04/M04 Home | **HU-CAT-01:** Como viajero, quiero ver hoteles recomendados al ingresar, para descubrir opciones. | `GET /api/v1/catalog/recommended` |
-| W04/M04 Search | **HU-CAT-02:** Como viajero, quiero buscar hospedajes por destino, fechas y huéspedes, para ver disponibilidad. | `GET /api/v1/catalog/search?city={}&checkIn={}&checkOut={}&guests={}` |
-| W06/M07 Filters | **HU-CAT-03:** Como viajero, quiero filtrar y ordenar resultados por precio y rating, para encontrar el ideal. | `GET /api/v1/catalog/search?sort={}&filter={}` |
-| W07/M08 Detail | **HU-CAT-04:** Como viajero, quiero ver el detalle completo del hotel (fotos, amenidades, ubicación, reseñas, reviews por categoría, política de cancelación), para decidir si reservar. | `GET /api/v1/catalog/properties/{id}` |
-| W07/M08 Reviews | **HU-CAT-05:** Como viajero, quiero leer reseñas de otros huéspedes con ratings por categoría (limpieza, servicio, ubicación, valor), para evaluar calidad. | `GET /api/v1/catalog/properties/{id}/reviews?page={}` |
-
-### 4.3 Módulo: Gestión de Reservas
-
-| Pantallas | Historia de Usuario | Endpoint(s) API |
-|-----------|---------------------|-----------------|
-| W07 Sidebar / M08 Book Now | **HU05 (existente):** Como viajero que encontró hospedaje, quiero crear una reserva seleccionando habitación, fechas y huéspedes, para asegurar mi estancia y proceder al pago en menos de 3 segundos. | `POST /api/v1/reservations` |
-| W09/M09 Bookings | **HU-RES-02:** Como viajero, quiero ver mis reservas filtradas por estado (All, Upcoming, Completed, Cancelled), para hacer seguimiento. | `GET /api/v1/reservations?status={}` |
-| W10/M10 Booking Detail | **HU-RES-03:** Como viajero, quiero ver el detalle de una reserva con desglose de precio y política de cancelación, para revisar mi viaje. | `GET /api/v1/reservations/{id}` |
-| W11/M11 Cancel | **HU-RES-04:** Como viajero, quiero cancelar mi reservación con confirmación explícita, para recibir reembolso según política. | `PATCH /api/v1/reservations/{id}/cancel` |
-| H02/H06 Dashboard Hotel | **HU-RES-05:** Como administrador de hotel, quiero ver y gestionar reservas (confirmar/rechazar) con búsqueda, filtros por fecha/estado, y exportación, para mantener mi operación. | `GET /api/v1/hotel/reservations` + `PATCH /api/v1/hotel/reservations/{id}/status` |
-
-### 4.4 Módulo: Gestión de Tarifa
-
-| Pantallas | Historia de Usuario | Endpoint(s) API |
-|-----------|---------------------|-----------------|
-| W07 Sidebar precio | **HU-TAR-01:** Como viajero, quiero ver el precio calculado con desglose (tarifa × noches, service fee, taxes, total), para saber el costo real. | `GET /api/v1/pricing/calculate?propertyId={}&roomType={}&checkIn={}&checkOut={}` |
-| H08 Pricing | **HU-TAR-02:** Como administrador, quiero gestionar tarifas por tipo de habitación con descuentos (% off), para optimizar ingresos. | `GET/POST/PUT /api/v1/hotel/rates` |
-| H08 Seasonal | **HU-TAR-03:** Como administrador, quiero configurar reglas de precios por temporada (alta +35%, baja -20%) con rangos de fechas y estados, para ajustar automáticamente. | `GET/POST/PUT /api/v1/hotel/rates/seasonal` |
-
-### 4.5 Módulo: Gestión Check-In
-
-| Pantallas | Historia de Usuario | Endpoint(s) API |
-|-----------|---------------------|-----------------|
-| M10 QR Check-in | **HU-CHK-01:** Como viajero con reserva confirmada, quiero generar un QR de check-in, para registrar mi llegada sin esperar. | `GET /api/v1/checkin/{reservationId}/qr` |
-
-### 4.6 Módulo: Análisis de Datos / Reportes
-
-| Pantallas | Historia de Usuario | Endpoint(s) API |
-|-----------|---------------------|-----------------|
-| H07 Revenue Report | **HU-REP-01:** Como administrador, quiero ver reportes de ingresos diarios y mensuales con gráficos de tendencia, para analizar desempeño. | `GET /api/v1/hotel/reports/revenue?period={}&currency={}` |
-| H07 Export | **HU-REP-02:** Como administrador, quiero exportar reportes en PDF y Excel, para compartir con mi equipo. | `GET /api/v1/hotel/reports/revenue/export?format={pdf|excel}` |
-| H02 Quick Stats | **HU-REP-03:** Como administrador, quiero ver KPIs en tiempo real (ocupación, rating, estadía promedio, tasa de retorno), para monitorear mi hotel. | `GET /api/v1/hotel/stats/quick` |
-
-### 4.7 Módulo: Notificaciones
-
-| Pantallas | Historia de Usuario | Endpoint(s) API |
-|-----------|---------------------|-----------------|
-| M06 / W08 Notifications | **HU-NOT-01:** Como viajero, quiero recibir notificaciones sobre reservas, ofertas y recordatorios, para estar informado. | `GET /api/v1/notifications` + Push |
-
-### 4.8 Módulo: Favoritos
-
-| Pantallas | Historia de Usuario | Endpoint(s) API |
-|-----------|---------------------|-----------------|
-| M04/M07/W07 Heart/Save | **HU-FAV-01:** Como viajero, quiero guardar hoteles como favoritos, para compararlos después. | `POST/DELETE /api/v1/favorites/{propertyId}` |
-
----
-
-## 5. Flujos de Navegación
-
-### 5.1 Web — Búsqueda y Reserva
+### 4.1 Web — Búsqueda y Reserva
 ```
 W01 Splash → W02 Login → W04 Home → [Search] → W06 Results
 → W07 Property Detail → [Book Now via sidebar] → Pago → Confirmación
 ```
 
-### 5.2 Web — Gestión de Reservas
+### 4.2 Web — Gestión de Reservas
 ```
 W09 My Bookings → W10 Booking Detail → { W11 Cancel Modal }
 ```
 
-### 5.3 Móvil — Búsqueda y Reserva
+### 4.3 Móvil — Búsqueda y Reserva
 ```
 M01 Splash → M02 Login → M04 Home → M07 Search Results
 → M08 Property Detail → [Book Now] → Confirmación
 ```
 
-### 5.4 Móvil — Gestión de Reservas
+### 4.4 Móvil — Gestión de Reservas
 ```
 M09 My Bookings → M10 Booking Detail → { M11 Cancel | QR Check-in }
 ```
 
-### 5.5 Portal Hoteles — Operaciones
+### 4.5 Portal Hoteles — Operaciones
 ```
 H01 Login → H02 Dashboard → { H06 Reservation Detail → Accept/Reject }
                             → { H07 Revenue Report → Export PDF/Excel }
@@ -408,9 +341,9 @@ H01 Login → H02 Dashboard → { H06 Reservation Detail → Accept/Reject }
 
 ---
 
-## 6. Consideraciones Técnicas
+## 5. Consideraciones Técnicas
 
-### 6.1 Diferencias clave entre plataformas
+### 5.1 Diferencias clave entre plataformas
 
 | Aspecto | Móvil | Web | Portal Hoteles |
 |---------|-------|-----|----------------|
@@ -422,7 +355,7 @@ H01 Login → H02 Dashboard → { H06 Reservation Detail → Accept/Reject }
 | **Multi-hotel** | N/A | N/A | Sí (selector de hotel en sidebar) |
 | **Exportación** | No | No | PDF + Excel (reportes) |
 
-### 6.2 Angular + Ionic — Módulos compartidos
+### 5.2 Angular + Ionic — Módulos compartidos
 
 ```
 SharedModule: HotelCard, Button, StatusBadge, RatingBadge, AmenityTag,
@@ -434,12 +367,10 @@ HotelPortalModule (lazy-loaded): Dashboard, ReservationDetail, RevenueReport,
                                   PricingManagement, SidebarNav, KPICard, ReservationsTable
 ```
 
-### 6.3 Relación con Arquitectura Backend
+### 5.3 Relación con Arquitectura Backend
 
 Según el diagrama de arquitectura, las 3 plataformas (Portal Web/App Móvil + Portal Hoteles) están en el "Nivel Cliente" y se comunican con el API Gateway → AuthN/AuthZ → Módulos de negocio (Catálogo, Tarifa, Check-In, Análisis de datos, Reservas, Facturación) → Base de datos + sistemas externos (PMS, Pagos).
 
 El Portal de Hoteles requiere **RBAC** (Role-Based Access Control) diferenciado: el rol "hotel_admin" tiene acceso a endpoints `/api/v1/hotel/*` que el rol "traveler" no tiene.
 
 ---
-
-*Documento generado con base en los 3 diseños Figma exportados: DiseñoMovilExportdeFigma.pdf (11 pantallas), DiseñoWebExportdeFigma.pdf (13 pantallas), DiseñoHotelExportdeFigma.pdf (8 pantallas + variantes). Total: 32 pantallas documentadas.*
