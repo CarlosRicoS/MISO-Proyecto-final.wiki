@@ -75,6 +75,7 @@ El portal se organiza en **tres módulos principales** accesibles desde el menú
 ---
 
 ## 3. Cómo Iniciar Sesión en el Portal de Hoteles
+![H01](https://github.com/user-attachments/assets/ed52fac7-dfca-44ff-b9df-0d97fade355e)
 
 ### 3.1. Pantalla de inicio de sesión ("Welcome Back")
 
@@ -97,6 +98,7 @@ Una vez autenticado, serás redirigido al **Dashboard Overview**. En la esquina 
 ---
 
 ## 4. Cómo Navegar por el Dashboard Principal
+![H02](https://github.com/user-attachments/assets/a346a47e-b9a9-4941-9a99-52e899e3c0ed)
 
 ### 4.1. Estructura general de la interfaz
 
@@ -159,7 +161,7 @@ Esta sección te ayuda a tener presente las situaciones que requieren atención 
 ---
 
 ## 5. Cómo Cambiar entre Propiedades (Multi-Hotel)
-
+![H03](https://github.com/user-attachments/assets/e4e1fb30-9247-4c02-8d3f-679313a5c469)
 ### 5.1. ¿Para quién es esta funcionalidad?
 
 Si gestionas más de un hotel dentro de TravelHub, el portal te permite cambiar entre propiedades sin cerrar sesión. Es como tener un control remoto con varios canales: puedes saltar entre tus hoteles para ver el estado de cada uno.
@@ -217,6 +219,7 @@ En la parte inferior de la tabla verás el indicador de paginación (ejemplo: *"
 ---
 
 ## 7. Cómo Filtrar y Buscar Reservas
+![H04](https://github.com/user-attachments/assets/fedbb1f8-334e-4584-a7db-08290708d961)
 
 El portal ofrece varias herramientas para encontrar reservas específicas rápidamente.
 
@@ -255,7 +258,7 @@ Junto a los filtros encontrarás un botón **"Export"** que te permite descargar
 ---
 
 ## 8. Cómo Ver el Detalle de una Reserva
-
+![H06](https://github.com/user-attachments/assets/81c7fc34-07dc-4f14-86f1-d4de624ea418)
 ### 8.1. Acceder al detalle
 
 Haz clic en cualquier fila de la tabla de reservas para abrir la **vista de detalle** de esa reserva.
@@ -337,6 +340,7 @@ Las reservas con estado **"Pending"** (badge amarillo) requieren tu atención. P
 ---
 
 ## 10. Cómo Consultar Reportes de Ingresos
+![H07](https://github.com/user-attachments/assets/4952b6c9-e9a9-452c-a0d4-516b270f686c)
 
 ### 10.1. Acceder a los reportes
 
@@ -399,6 +403,7 @@ Haz clic en el botón correspondiente y el archivo se descargará automáticamen
 ---
 
 ## 11. Cómo Gestionar Tarifas y Precios (Pricing Management)
+![H08](https://github.com/user-attachments/assets/4faf4ae3-ce26-4579-a7c6-14baf76f242f)
 
 ### 11.1. Acceder a la gestión de precios
 
@@ -544,67 +549,3 @@ Los descuentos por tipo de habitación (sección 11) se aplican **sobre la tarif
 4. La regla entrará en vigencia automáticamente cuando llegue la fecha de inicio configurada.
 
 ---
-
-## 13. Preguntas Frecuentes (FAQ)
-
-**¿Puedo gestionar varios hoteles desde una misma cuenta?**
-Sí. Si administras múltiples propiedades, puedes cambiar entre ellas usando el dropdown en la esquina superior izquierda del portal (ver sección 5). Cada propiedad tiene sus propias métricas, reservas y tarifas independientes.
-
-**¿Cómo se calcula la comisión de TravelHub?**
-La comisión se pacta durante el proceso de asociación y se aplica sobre cada reserva completada. El porcentaje exacto depende del acuerdo comercial. Puedes ver el impacto en la sección de Reports.
-
-**¿Qué pasa si necesito bloquear habitaciones por mantenimiento?**
-Puedes cambiar el estado de una tarifa a "Inactive" en la sección de Pricing (ver sección 11.7). Esto evitará que los viajeros reserven ese tipo de habitación sin necesidad de eliminar la configuración.
-
-**¿Cada cuánto se actualiza la sincronización con mi PMS?**
-La integración con PMS se realiza en tiempo real a través de webhooks. Cuando marcas una habitación como ocupada en tu sistema, TravelHub lo refleja en segundos.
-
-**¿En qué formatos puedo exportar los reportes?**
-Los reportes están disponibles en **PDF** y **Excel**, accesibles desde los botones de exportación en la sección Reports (ver sección 10.5).
-
-**¿Cómo afecta el rechazo de reservas a mi hotel?**
-Un alto índice de rechazos puede impactar negativamente la visibilidad de tu hotel en los resultados de búsqueda y afectar indicadores como tu Avg. Rating y Return Rate visibles en las Quick Stats del Dashboard.
-
-**¿Las reglas de temporada se aplican automáticamente?**
-Sí. Una vez configurada una regla estacional con estado "Active", el modificador de precio se aplica automáticamente a todas las tarifas de los tipos de habitación seleccionados dentro del rango de fechas definido.
-
-**¿Qué significa "Bulk Edit" en Pricing?**
-El botón "Bulk Edit" permite modificar múltiples tarifas simultáneamente. Es útil cuando necesitas actualizar precios de todas las habitaciones (por ejemplo, un incremento general del 5% por inflación).
-
----
-
-## 14. Glosario
-
-| Término | Definición |
-|---------|------------|
-| **Dashboard** | Panel de control principal que muestra un resumen visual de las métricas e indicadores clave de tu hotel en la plataforma. |
-| **Booking ID** | Código único de identificación de cada reserva (formato: #BK-XXXX). |
-| **PMS (Property Management System)** | Sistema de gestión hotelera que utilizas internamente para administrar habitaciones, huéspedes y operaciones. TravelHub se integra con tu PMS para sincronizar disponibilidad en tiempo real. |
-| **Webhook** | Mecanismo de comunicación en tiempo real entre sistemas. Cuando ocurre un evento en tu PMS, el webhook notifica automáticamente a TravelHub. |
-| **MFA (Multi-Factor Authentication)** | Método de seguridad que requiere dos formas de verificación de identidad para acceder al portal (contraseña + código temporal). |
-| **Base Rate** | Tarifa base por noche de una habitación antes de aplicar descuentos o modificadores de temporada. |
-| **Final Rate** | Precio final que verá el viajero, después de aplicar descuentos y reglas de temporada sobre la tarifa base. |
-| **Seasonal Modifier** | Porcentaje de ajuste (+/-) que se aplica automáticamente a las tarifas durante períodos específicos del año (temporada alta, baja). |
-| **Occupancy Rate** | Porcentaje de habitaciones vendidas respecto al total disponible en un período determinado. |
-| **Avg. Stay Duration** | Duración promedio de las estadías de los huéspedes en tu hotel, medida en días. |
-| **Return Rate** | Porcentaje de huéspedes que reservan más de una vez en tu hotel (repeat guests). |
-| **Bulk Edit** | Funcionalidad que permite modificar múltiples tarifas o configuraciones simultáneamente. |
-| **Overbooking** | Situación en la que se venden más habitaciones de las disponibles. El sistema de TravelHub incluye mecanismos para prevenir esto. |
-| **Onboarding** | Proceso de incorporación de un nuevo hotel a la plataforma TravelHub. |
-
----
-
-## 15. Soporte y Contacto
-
-Para soporte técnico y operativo del Portal de Hoteles:
-
-- **Equipo de Partners:** Contacto principal para hoteles asociados. Disponible para consultas sobre onboarding, comisiones y acuerdos comerciales.
-- **Soporte técnico:** Para problemas de acceso, integraciones PMS y errores del sistema.
-- **Correo electrónico:** partners@travelhub.com
-- **Horario de atención:** Lunes a viernes de 8:00 a.m. a 6:00 p.m. (hora local de cada país).
-- **Soporte de emergencia:** Para situaciones críticas (caída del sistema, problemas de pago en tiempo real), disponible 24/7 a través de la línea de emergencia proporcionada durante el onboarding.
-
----
-
-*Manual de Usuario — TravelHub Portal de Hoteles v2.0.0*
-*Universidad de los Andes — MISW-4501 Proyecto Final — 2026*
