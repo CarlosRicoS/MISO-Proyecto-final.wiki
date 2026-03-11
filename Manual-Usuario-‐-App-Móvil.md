@@ -89,10 +89,12 @@ Este manual está dirigido a **viajeros y usuarios finales** que utilizan la apl
 ## 3. Cómo Navegar por la App
 
 ### 3.1. Pantalla de carga (Splash Screen)
+![M01](https://github.com/user-attachments/assets/3ee643ae-90e5-4d63-a26a-27ff4cab1e32)
 
 Al abrir la app, verás brevemente la pantalla de carga con el logo de **TravelHub** sobre fondo azul y el lema *"Your journey starts here"*, junto con un indicador de carga animado.
 
 ### 3.2. Barra de navegación inferior
+![M04](https://github.com/user-attachments/assets/7aaecd34-3e94-4f65-9df5-4b56cf3bacaa)
 
 La barra de navegación inferior es el menú principal de la app y está presente en todas las pantallas. Contiene **cuatro íconos**:
 
@@ -106,6 +108,7 @@ La barra de navegación inferior es el menú principal de la app y está present
 El ícono de la sección activa se resalta en azul.
 
 ### 3.3. Barra superior
+![M04](https://github.com/user-attachments/assets/7aaecd34-3e94-4f65-9df5-4b56cf3bacaa)
 
 En la pantalla principal, la barra superior muestra:
 
@@ -114,6 +117,7 @@ En la pantalla principal, la barra superior muestra:
 - Ícono de **perfil** (avatar circular) a la derecha.
 
 ### 3.4. Navegación hacia atrás
+![M08](https://github.com/user-attachments/assets/f6b0ef6d-4217-44d4-bfb6-5fb2891d9610) 
 
 En las pantallas de detalle, resultados de búsqueda y submenús, encontrarás una **flecha de retroceso (←)** en la esquina superior izquierda para regresar a la pantalla anterior.
 
@@ -122,6 +126,7 @@ En las pantallas de detalle, resultados de búsqueda y submenús, encontrarás u
 ## 4. Cómo Iniciar Sesión o Registrarte
 
 ### 4.1. Pantalla de inicio de sesión ("Welcome Back")
+![M02](https://github.com/user-attachments/assets/669e9904-bc0a-426b-9165-977d8b292f65)
 
 Al abrir la app sin sesión activa, verás la pantalla con el título **"Welcome Back"** y el subtítulo *"Sign in to your TravelHub account"*.
 
@@ -140,6 +145,7 @@ Si olvidaste tu contraseña, toca **"Forgot Password?"** ubicado debajo del bot�
 En la parte inferior: *"Don't have an account? **Sign Up**"*.
 
 ### 4.2. Pantalla de registro ("Create Account")
+![M03](https://github.com/user-attachments/assets/eb3117ec-4ac6-4384-a9ac-5e57edf2970c)
 
 Al tocar **"Sign Up"**, verás la pantalla con el título **"Create Account"** y el subtítulo *"Welcome to TravelHub — Create your account to start booking amazing hotels worldwide"*.
 
@@ -167,6 +173,7 @@ En la parte inferior: *"Already have an account? **Sign In**"*.
 ## 5. Cómo Buscar un Hotel
 
 ### 5.1. La pantalla de búsqueda (Home)
+![M05](https://github.com/user-attachments/assets/3f297063-8a2d-463c-a26f-f86ba0cd8ef3)
 
 La pantalla principal muestra un banner azul con:
 
@@ -214,6 +221,7 @@ Cada tarjeta incluye: imagen del hotel con badge de rating (ejemplo: "4.8"), bad
 ## 6. Cómo Explorar los Resultados de Búsqueda
 
 ### 6.1. Pantalla de resultados
+![M07](https://github.com/user-attachments/assets/b89d905b-4321-4614-af16-8b6ee860a06d)
 
 Al ejecutar la búsqueda, verás la pantalla **"Search Results"** con:
 
@@ -266,6 +274,7 @@ La parte superior de la pantalla muestra una **galería de fotos a pantalla comp
 - **↗** Compartir.
 
 ### 7.3. Información del hotel
+![M08](https://github.com/user-attachments/assets/f6b0ef6d-4217-44d4-bfb6-5fb2891d9610)
 
 - **Nombre del hotel** (ejemplo: "Grand Luxury Resort & Spa").
 - **Ubicación** (ejemplo: "📍 Bali, Indonesia").
@@ -333,6 +342,7 @@ Tras el procesamiento exitoso, recibirás:
 ---
 
 ## 9. Cómo Consultar y Gestionar tus Reservas
+![M10](https://github.com/user-attachments/assets/5fbf7fb4-840b-4b45-9b6e-c25c5503c168)
 
 ### 9.1. Acceder a tus reservas
 
@@ -371,6 +381,7 @@ Toca **"View Details"** para ver la información completa: galería de fotos, am
 ---
 
 ## 10. Cómo Cancelar una Reserva
+![M11](https://github.com/user-attachments/assets/3cd1027f-3238-4dab-ba82-4044b80b310a)
 
 ### 10.1. Acceder a la cancelación
 
@@ -508,57 +519,3 @@ Toca nuevamente el ícono de corazón en cualquier hotel guardado para removerlo
 Cuando el dispositivo recupera la conexión, la app se sincroniza automáticamente: actualiza estados de reservas, descarga notificaciones nuevas y envía acciones pendientes.
 
 ---
-
-## 15. Preguntas Frecuentes (FAQ)
-
-**¿La app es gratuita?**
-Sí. TravelHub Móvil se descarga gratuitamente. Solo pagas por las reservas que realices.
-
-**¿Necesito crear una cuenta nueva si ya uso el portal web?**
-No. Tu cuenta de TravelHub es la misma para web y móvil. Usa las mismas credenciales o inicia sesión con Google/Facebook.
-
-**¿Qué significan las categorías Popular, Budget, Luxury y Beach?**
-Son filtros rápidos que te permiten ver hoteles agrupados por tipo: populares entre viajeros, económicos, de lujo o ubicados en playa. Toca una categoría para aplicar el filtro.
-
-**¿Puedo tener la app en dos dispositivos?**
-Sí, puedes iniciar sesión en múltiples dispositivos con la misma cuenta. Tus reservas y favoritos se sincronizan automáticamente.
-
-**¿Qué es "Flexible Cancellation"?**
-Es la política de cancelación estándar: cancela gratis hasta 24 horas antes del check-in; después, obtén un reembolso del 50%.
-
-**¿Qué significan los botones "ACCEPT" y "CANCEL" en el modal de cancelación?**
-Puede parecer contraintuitivo: **"ACCEPT"** confirma que SÍ deseas cancelar la reserva, mientras que **"CANCEL"** cierra el popup y NO cancela tu reserva (la mantiene activa).
-
-**¿Por qué no puedo hacer check-in con QR en ciertos hoteles?**
-No todos los hoteles tienen habilitado el check-in digital. Depende de la integración del hotel con TravelHub. En esos casos, usa el check-in tradicional con tu número de reserva.
-
----
-
-## 16. Glosario
-
-| Término | Definición |
-|---------|------------|
-| **Push Notification** | Mensaje que la app envía directamente a tu dispositivo, incluso cuando está cerrada, para informarte de eventos relevantes. |
-| **Código QR** | Código de barras bidimensional que almacena los datos de tu reserva. Se escanea con la cámara del dispositivo o un lector. |
-| **Splash Screen** | Pantalla de carga que aparece brevemente al abrir la app, mostrando el logo y lema de TravelHub. |
-| **Badge** | Etiqueta visual con color que indica el estado de una reserva, la calificación de un hotel o una categoría. |
-| **Sticky Bar** | Barra fija en la parte inferior de la pantalla de detalle que muestra el precio y el botón "Book Now", visible sin importar cuánto hagas scroll. |
-| **Flexible Cancellation** | Política que permite cancelar gratis hasta 24 horas antes del check-in, con reembolso parcial del 50% después de ese plazo. |
-| **Cross-platform** | Tecnología que permite que la app funcione en iOS y Android con código compartido (Ionic + Angular). |
-| **Modo Offline** | Capacidad de acceder a información previamente cargada sin conexión a internet. |
-
----
-
-## 17. Soporte y Contacto
-
-Si experimentas problemas con la aplicación móvil:
-
-- **Dentro de la app:** Accede a **Profile → Ayuda y soporte**.
-- **Correo electrónico:** soporte@travelhub.com
-- **Horario de atención:** Lunes a viernes de 8:00 a.m. a 6:00 p.m. (hora local).
-- **Para problemas técnicos:** Incluye en tu reporte el modelo de tu dispositivo, versión del sistema operativo y descripción del error.
-
----
-
-*Manual de Usuario — TravelHub Aplicación Móvil v2.0.0*
-*Universidad de los Andes — MISW-4501 Proyecto Final — 2026*
