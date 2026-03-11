@@ -28,9 +28,6 @@
 12. Cómo Usar las Notificaciones
 13. Cómo Guardar Hoteles Favoritos
 14. Uso Offline (Sin Conexión)
-15. Preguntas Frecuentes (FAQ)
-16. Glosario
-17. Soporte y Contacto
 
 ---
 
