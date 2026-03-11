@@ -433,8 +433,7 @@ El botón de check-in QR aparece en el detalle de la reserva cuando:
 
 1. Dirígete a **"Bookings"** y toca **"View Details"** en tu reserva.
 2. En la pantalla de detalle, localiza el botón **"Check in"** con ícono de código QR (visible debajo de las fechas de la estadía, a la derecha).
-3. Toca el botón. Se generará un código QR único en tu pantalla.
-4. Al llegar al hotel, presenta el código en el escáner del lobby.
+3. Toca el botón. Se abrirá la cámara para hacer la lectura del codigo QR presente en el lobby del hotel.
 5. Recibirás una notificación confirmando tu check-in exitoso.
 
 ### 11.3. Consideraciones
