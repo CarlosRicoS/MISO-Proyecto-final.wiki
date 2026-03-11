@@ -457,7 +457,6 @@ Las notificaciones se agrupan cronológicamente en tres secciones:
 
 | Tipo | Ejemplo | Tiempo |
 |------|---------|--------|
-| **Flight Booking Confirmed** | "Your flight to Paris has been confirmed. Check-in opens 24 hours before." | 2 hours ago |
 | **Special Offer: 20% Off** | "Book your next hotel stay and get 20% off. Limited time offer!" | 5 hours ago |
 
 **Yesterday (Ayer):**
@@ -472,7 +471,6 @@ Las notificaciones se agrupan cronológicamente en tres secciones:
 | Tipo | Ejemplo | Tiempo |
 |------|---------|--------|
 | **Payment Reminder** | "Your payment for booking #TH-12340 is due in 2 days." | 3 days ago |
-| **Boarding Pass Ready** | "Your boarding pass for flight TH-789 is ready to download." | 5 days ago |
 
 Cada notificación se muestra con un **ícono de color** a la izquierda que indica su tipo (confirmación, oferta, recordatorio, alerta de pago) y el tiempo transcurrido a la derecha.
 
