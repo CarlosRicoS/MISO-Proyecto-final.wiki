@@ -60,6 +60,7 @@
 * [Documentación Técnica UX UI](wiki/Documentaci%C3%B3n-T%C3%A9cnica-UX-UI)
 * [Manual Usuario ‐ App Móvil](wiki/Manual-Usuario-%E2%80%90-App-M%C3%B3vil)
 * [Manual Usuario ‐ Portal Web](wiki/Manual-Usuario-%E2%80%90-Portal-Web)
+* [Manual Usuario ‐ Portal Hoteles](wiki/Manual-Usuario-%E2%80%90-Portal-Hoteles)
 * [Lecciones Aprendidas](wiki/Lecciones-Aprendidas)
 * [Plan de trabajo](https://proyecto-final-g3.atlassian.net/jira/software/projects/PFG3/boards/1/backlog?epics=visible)
 * [Tablero del proyecto](https://github.com/users/CarlosRicoS/projects/5)
