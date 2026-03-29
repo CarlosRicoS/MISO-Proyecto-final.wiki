@@ -1,5 +1,3 @@
-# Estrategia de Versionamiento de Código — TravelHub
-
 El proyecto TravelHub utiliza **GitHub Flow** como estrategia de versionamiento. Es un flujo simple, lineal y orientado al despliegue continuo, donde `main` siempre representa el estado desplegable del sistema.
 
 ---
