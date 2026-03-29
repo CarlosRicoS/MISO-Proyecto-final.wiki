@@ -3,6 +3,7 @@
 ## Semana 1
 * [Buenas Prácticas DevOps —TravelHub](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Buenas-Prácticas-DevOps-—-TravelHub)
 * [Video demostración DevOps y CI/CD](https://youtu.be/HnljYMMXi4E)
+* [Flujo de trabajo y estrategia de versionamiento](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Flujo-de-trabajo-y-estrategia-de-versionamiento)
 
 # Proyecto Final I
 
