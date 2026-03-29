@@ -5,6 +5,8 @@
 * [Video demostración DevOps y CI/CD](https://youtu.be/HnljYMMXi4E)
 * [Flujo de trabajo y estrategia de versionamiento](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Flujo-de-trabajo-y-estrategia-de-versionamiento)
 * [Avance Semana 1](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Avance-Semana-1)
+* [Commits](https://github.com/CarlosRicoS/MISO-Proyecto-final/commits/main/)
+* [Pull requests](https://github.com/CarlosRicoS/MISO-Proyecto-final/pulls?q=is%3Apr+is%3Aclosed)
 
 # Proyecto Final I
 
