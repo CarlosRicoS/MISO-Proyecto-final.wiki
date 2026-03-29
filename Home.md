@@ -8,6 +8,7 @@
 * [Commits](https://github.com/CarlosRicoS/MISO-Proyecto-final/commits/main/)
 * [Pull requests](https://github.com/CarlosRicoS/MISO-Proyecto-final/pulls?q=is%3Apr+is%3Aclosed)
 * [Ejecución de pruebas](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/runs/23718685384)
+* [Tablero del proyecto](https://github.com/users/CarlosRicoS/projects/5)
 
 # Proyecto Final I
 
