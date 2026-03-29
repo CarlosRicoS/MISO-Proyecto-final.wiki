@@ -21,7 +21,7 @@ Este documento describe cómo el proyecto TravelHub aplica las prácticas y prin
 
 ## 1. Visión General
 
-TravelHub es una plataforma multi-microservicio desplegada sobre **AWS ECS (EC2-backed)** y fronteada por un **API Gateway**. La infraestructura, los pipelines y las configuraciones de todos los entornos están completamente codificadas en el repositorio, siguiendo el principio de **"todo como código"**.
+La aplicación esta siguiendo Infrastrcuture as Code en todos sus aspectos como buena práctica de Devops
 
 ```
 GitHub (fuente de verdad)
