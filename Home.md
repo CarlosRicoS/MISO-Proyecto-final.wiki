@@ -10,6 +10,16 @@
 * [Ejecución de pruebas](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/runs/23718685384)
 * [Tablero del proyecto](https://github.com/users/CarlosRicoS/projects/5)
 
+## Semana 2
+* [Buenas Prácticas DevOps —TravelHub](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Buenas-Prácticas-DevOps-—-TravelHub)
+* [Video demostración DevOps y CI/CD](https://youtu.be/HnljYMMXi4E)
+* [Flujo de trabajo y estrategia de versionamiento](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Flujo-de-trabajo-y-estrategia-de-versionamiento)
+* [Cierre Sprint 1](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Cierre-Sprint-1)
+* [Commits](https://github.com/CarlosRicoS/MISO-Proyecto-final/commits/main/)
+* [Pull requests](https://github.com/CarlosRicoS/MISO-Proyecto-final/pulls?q=is%3Apr+is%3Aclosed)
+* [Ejecución de pruebas](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/runs/23718685384)
+* [Tablero del proyecto](https://github.com/users/CarlosRicoS/projects/5)
+
 # Proyecto Final I
 
 ## Semana 1
