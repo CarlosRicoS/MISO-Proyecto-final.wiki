@@ -19,6 +19,7 @@
 * [Pull requests](https://github.com/CarlosRicoS/MISO-Proyecto-final/pulls?q=is%3Apr+is%3Aclosed)
 * [Ejecución de pruebas](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/runs/23718685384)
 * [Tablero del proyecto](https://github.com/users/CarlosRicoS/projects/5)
+* [Historias de usuario detalladas para sprint 2](https://proyecto-final-g3.atlassian.net/jira/software/projects/PFG3/boards/1/backlog?epics=visible)
 
 # Proyecto Final I
 
