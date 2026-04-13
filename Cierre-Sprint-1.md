@@ -7,10 +7,12 @@
 - Se está realizando el incremento del coverage progresivamente para alcanzar el umbral deseado del 85%
 - El proyecto PricingOrchestrator está en proceso de configuración, por tal motivo, presenta un mensaje de error. Al finalizar el sprint 2, podremos ver sus resultados.
 
+[Evidencia ejecución unit test](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/runs/23718685384)
+
 ## E2E test result
 <img width="692" height="120" alt="image" src="https://github.com/user-attachments/assets/4e1df6c8-a741-41e4-9c41-0bc709567221" />  
 
-[Tests E2E](https://github.com/CarlosRicoS/MISO-Proyecto-final/tree/main/user_interface/e2e)
+[Evidencia ejecución tests E2E](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/workflows/e2e_android_espresso.yml)
 
 # Burndown Chart
 <img width="1610" height="418" alt="image" src="https://github.com/user-attachments/assets/abe3086f-5f8b-4e13-9e64-26c4bedc9dc0" />
