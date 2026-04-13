@@ -12,6 +12,7 @@
 <img width="645" height="389" alt="image" src="https://github.com/user-attachments/assets/cfa8edf8-f152-4fe0-ac66-f0c31df78ec2" />
 
 # Releaseburndown chart
+<img width="813" height="471" alt="image" src="https://github.com/user-attachments/assets/84be2e4c-89cf-4f2e-bd28-7ae984d9fbf0" />
 
 
 # Codecoverage chart
