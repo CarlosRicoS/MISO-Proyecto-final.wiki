@@ -7,7 +7,7 @@
 - Se está realizando el incremento del coverage progresivamente para alcanzar el umbral deseado del 85%
 - El proyecto PricingOrchestrator está en proceso de configuración, por tal motivo, presenta un mensaje de error. Al finalizar el sprint 2, podremos ver sus resultados.
 
-[Evidencia ejecución unit test](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/runs/23718685384)
+[Evidencia ejecución unit test](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/runs/24318999275)
 
 ## E2E test result
 <img width="692" height="120" alt="image" src="https://github.com/user-attachments/assets/4e1df6c8-a741-41e4-9c41-0bc709567221" />  
