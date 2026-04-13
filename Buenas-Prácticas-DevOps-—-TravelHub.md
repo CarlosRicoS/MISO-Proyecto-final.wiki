@@ -204,6 +204,8 @@ Esto garantiza que ningún cambio de código o infraestructura rompa silenciosam
 
 Elegimos Github flow como la estrategia de versionamiento porque nos facilita el estar desplegando continuamente cada incremento de código de los diferentes componentes de la solución. Ademas, al centralizar todos los cambios en main y crear features branches a partir de este, logramos simplificar nuestro flujo de trabajo al no requerir tantos branches intermedios y así agilizar los desarrollos.
 
+La rama principal en este caso sería **main** y de aquí creamos los feature branches para agregar nuevas funcionalidades.
+
 <img width="700" height="394" alt="image" src="https://github.com/user-attachments/assets/4c7dd1ba-c241-4188-b6cb-a7ff0c7c5973" />
 
 
