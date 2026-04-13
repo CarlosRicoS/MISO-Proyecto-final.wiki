@@ -9,6 +9,7 @@
 
 ## E2E test result
 <img width="692" height="120" alt="image" src="https://github.com/user-attachments/assets/4e1df6c8-a741-41e4-9c41-0bc709567221" />  
+
 [Tests E2E](https://github.com/CarlosRicoS/MISO-Proyecto-final/tree/main/user_interface/e2e)
 
 # Burndown Chart
