@@ -31,6 +31,7 @@
 * [Ejecución de pruebas - Unit Tests](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/runs/24642618635)
 * [Ejecución de pruebas - E2E](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/workflows/e2e_android_espresso.yml)
 * [Tablero del proyecto](https://github.com/users/CarlosRicoS/projects/5)
+* [Tablero implementación](https://proyecto-final-g3.atlassian.net/jira/software/projects/PFG3/boards/1/backlog)
 
 # Proyecto Final I
 
