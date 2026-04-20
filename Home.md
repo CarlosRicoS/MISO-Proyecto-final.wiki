@@ -7,7 +7,7 @@
 * [Avance Semana 1](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Avance-Semana-1)
 * [Commits](https://github.com/CarlosRicoS/MISO-Proyecto-final/commits/main/)
 * [Pull requests](https://github.com/CarlosRicoS/MISO-Proyecto-final/pulls?q=is%3Apr+is%3Aclosed)
-* [Ejecución de pruebas](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/runs/23718685384)
+* [Ejecución de pruebas - Unit Tests](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/runs/23718685384)
 * [Tablero del proyecto](https://github.com/users/CarlosRicoS/projects/5)
 
 ## Semana 2
@@ -28,7 +28,8 @@
 * [Avance Semana 3](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Avance-Semana-3)
 * [Commits](https://github.com/CarlosRicoS/MISO-Proyecto-final/commits/main/)
 * [Pull requests](https://github.com/CarlosRicoS/MISO-Proyecto-final/pulls?q=is%3Apr+is%3Aclosed)
-* [Ejecución de pruebas](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/runs/23718685384)
+* [Ejecución de pruebas - Unit Tests](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/runs/24642618635)
+* [Ejecución de pruebas - E2E](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/workflows/e2e_android_espresso.yml)
 * [Tablero del proyecto](https://github.com/users/CarlosRicoS/projects/5)
 
 # Proyecto Final I
