@@ -21,6 +21,16 @@
 * [Historias de usuario detalladas para sprint 2](https://proyecto-final-g3.atlassian.net/jira/software/projects/PFG3/boards/1/backlog?epics=visible)
 * [Retrospectiva Sprint 1](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Retrospectiva-Sprint-1)
 
+## Semana 3
+* [Buenas Prácticas DevOps —TravelHub](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Buenas-Prácticas-DevOps-—-TravelHub)
+* [Video demostración DevOps y CI/CD](https://youtu.be/HnljYMMXi4E)
+* [Flujo de trabajo y estrategia de versionamiento](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Flujo-de-trabajo-y-estrategia-de-versionamiento)
+* [Avance Semana 3](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Avance-Semana-3)
+* [Commits](https://github.com/CarlosRicoS/MISO-Proyecto-final/commits/main/)
+* [Pull requests](https://github.com/CarlosRicoS/MISO-Proyecto-final/pulls?q=is%3Apr+is%3Aclosed)
+* [Ejecución de pruebas](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/runs/23718685384)
+* [Tablero del proyecto](https://github.com/users/CarlosRicoS/projects/5)
+
 # Proyecto Final I
 
 ## Semana 1
