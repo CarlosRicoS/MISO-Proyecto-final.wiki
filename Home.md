@@ -43,8 +43,10 @@
 * [Ejecución pruebas E2E Portal Web](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/runs/24962964275/job/73092707931)
 * [Ejecución pruebas E2E Portal Hoteles](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/runs/24962964275/job/73092707930)
 * [Ejecución pruebas E2E Android](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/runs/24942552183/job/73038868348)
+* [Implementación de Accesibilidad]()
 * [Tablero del proyecto](https://github.com/users/CarlosRicoS/projects/5)
 * [Tablero implementación](https://proyecto-final-g3.atlassian.net/jira/software/projects/PFG3/boards/1/backlog)
+* [Retrospectiva Sprint 2](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Retrospectiva-Sprint-2)
 
 # Proyecto Final I
 
