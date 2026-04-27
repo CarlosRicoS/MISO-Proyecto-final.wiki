@@ -40,8 +40,9 @@
 * [Cierre Sprint 2](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Cierre-Sprint-2)
 * [Commits](https://github.com/CarlosRicoS/MISO-Proyecto-final/commits/main/)
 * [Pull requests](https://github.com/CarlosRicoS/MISO-Proyecto-final/pulls?q=is%3Apr+is%3Aclosed)
-* [Ejecución de pruebas - Unit Tests](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/runs/24642618635)
-* [Ejecución de pruebas - E2E](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/workflows/e2e_android_espresso.yml)
+* [Ejecución pruebas E2E Portal Web](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/runs/24962964275/job/73092707931)
+* [Ejecución pruebas E2E Portal Hoteles](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/runs/24962964275/job/73092707930)
+* [Ejecución pruebas E2E Android](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/runs/24942552183/job/73038868348)
 * [Tablero del proyecto](https://github.com/users/CarlosRicoS/projects/5)
 * [Tablero implementación](https://proyecto-final-g3.atlassian.net/jira/software/projects/PFG3/boards/1/backlog)
 
