@@ -1,7 +1,9 @@
 # Ejecución de pruebas
 
 ## Unit test coverage
-<img width="740" height="262" alt="image" src="https://github.com/user-attachments/assets/2b45c62a-79ca-476e-b7a1-695e7568615b" />
+En pipeline se confira uumbral de cobertura de 80% en cada microservicio, se observa que todos los microservicios pasan las pruebas y cumplen con el umbral de cobertura. 
+
+<img width="468" height="545" alt="image" src="https://github.com/user-attachments/assets/759071f7-72c5-4ce3-8493-d995c8604064" />
 
 
 [Evidencia ejecución unit test](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/runs/24962964275)
