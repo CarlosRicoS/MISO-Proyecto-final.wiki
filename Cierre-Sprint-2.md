@@ -3,9 +3,6 @@
 ## Unit test coverage
 <img width="740" height="262" alt="image" src="https://github.com/user-attachments/assets/2b45c62a-79ca-476e-b7a1-695e7568615b" />
 
-**Nota:**  
-- Se está realizando el incremento del coverage progresivamente para alcanzar el umbral deseado del 85%
-- El proyecto PricingOrchestrator está en proceso de configuración, por tal motivo, presenta un mensaje de error. Al finalizar el sprint 2, podremos ver sus resultados.
 
 [Evidencia ejecución unit test](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/runs/24962964275)
 
@@ -27,7 +24,6 @@
 
 # Releaseburndown chart
 <img width="706" height="418" alt="image" src="https://github.com/user-attachments/assets/6abdf074-5507-4598-a456-185718463504" />
-
 
 
 # Codecoverage chart
