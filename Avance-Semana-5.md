@@ -1,5 +1,6 @@
 # Burndown Chart  
-<img width="2497" height="1165" alt="image" src="https://github.com/user-attachments/assets/4166ee3b-6981-49c0-b6d5-e490beb4dd47" />=
+<img width="1087" height="806" alt="image" src="https://github.com/user-attachments/assets/956b7709-d85b-4b97-8ddf-aa088c104f23" />
+
 
 
 # Velocity Chart  
