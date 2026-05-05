@@ -60,6 +60,15 @@
 * [Ejecución Pruebas Unitarias y E2E](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/runs/25286685950)
 * [Ejecución pruebas E2E Android](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/runs/25294423289/job/74150871799)
 
+## Semana 6
+* [Buenas Prácticas DevOps —TravelHub](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Buenas-Prácticas-DevOps-—-TravelHub)
+* [Video demostración DevOps y CI/CD](https://youtu.be/HnljYMMXi4E)
+* [Flujo de trabajo y estrategia de versionamiento](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Flujo-de-trabajo-y-estrategia-de-versionamiento)
+* [Commits](https://github.com/CarlosRicoS/MISO-Proyecto-final/commits/main/)
+* [Pull requests](https://github.com/CarlosRicoS/MISO-Proyecto-final/pulls?q=is%3Aclosed)
+* [Tablero del proyecto](https://github.com/users/CarlosRicoS/projects/5)
+* [Tablero implementación](https://proyecto-final-g3.atlassian.net/jira/software/projects/PFG3/boards/1/backlog)
+* [Reporte de pruebas E2E]()
 
 # Proyecto Final I
 
