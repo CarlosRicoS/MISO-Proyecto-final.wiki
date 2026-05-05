@@ -68,7 +68,7 @@
 * [Pull requests](https://github.com/CarlosRicoS/MISO-Proyecto-final/pulls?q=is%3Aclosed)
 * [Tablero del proyecto](https://github.com/users/CarlosRicoS/projects/5)
 * [Tablero implementación](https://proyecto-final-g3.atlassian.net/jira/software/projects/PFG3/boards/1/backlog)
-* [Reporte de pruebas E2E]()
+* [Reporte de pruebas E2E](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Reporte-de-Pruebas-E2E)
 
 # Proyecto Final I
 
