@@ -1,5 +1,8 @@
 # Internacionalización (i18n) — Cambio de idioma en tiempo de ejecución
 
+<img width="1459" height="1123" alt="image" src="https://github.com/user-attachments/assets/30860240-a5c8-4453-a70a-dd0438ead5d0" />
+<img width="1459" height="1123" alt="image" src="https://github.com/user-attachments/assets/466ac8f4-0b81-4216-ae7b-f6feea36ef37" />
+
 
 ## 1. Resumen
 
