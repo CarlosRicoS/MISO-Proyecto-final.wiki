@@ -59,7 +59,6 @@
 * [Avance Semana 5](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Avance-Semana-5)
 * [Ejecución Pruebas Unitarias y E2E](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/runs/25286685950)
 * [Ejecución pruebas E2E Android](https://github.com/CarlosRicoS/MISO-Proyecto-final/actions/runs/25294423289/job/74150871799)
-* [Implementación Internacionalización](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Implementaci%C3%B3n-Internacionalizaci%C3%B3n)
 
 ## Semana 6
 * [Buenas Prácticas DevOps —TravelHub](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Buenas-Prácticas-DevOps-—-TravelHub)
@@ -70,6 +69,7 @@
 * [Tablero del proyecto](https://github.com/users/CarlosRicoS/projects/5)
 * [Tablero implementación](https://proyecto-final-g3.atlassian.net/jira/software/projects/PFG3/boards/1/backlog)
 * [Reporte de pruebas E2E](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Reporte-de-Pruebas-E2E)
+* [Implementación Internacionalización](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Implementaci%C3%B3n-Internacionalizaci%C3%B3n)
 
 # Proyecto Final I
 
