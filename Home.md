@@ -69,6 +69,7 @@
 * [Tablero del proyecto](https://github.com/users/CarlosRicoS/projects/5)
 * [Tablero implementación](https://proyecto-final-g3.atlassian.net/jira/software/projects/PFG3/boards/1/backlog)
 * [Reporte de pruebas E2E](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Reporte-de-Pruebas-E2E)
+* [Avance Semana 6](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Avance-Semana-6)
 * [Implementación Internacionalización](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Implementaci%C3%B3n-Internacionalizaci%C3%B3n)
 * [Implementación de Accesibilidad](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Implementaci%C3%B3n-Accesibilidad)
 
