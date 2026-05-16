@@ -84,7 +84,7 @@
 * [Reporte de pruebas E2E](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Reporte-de-Pruebas-E2E)
 * [Implementación Internacionalización](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Implementaci%C3%B3n-Internacionalizaci%C3%B3n)
 * [Implementación de Accesibilidad](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Implementaci%C3%B3n-Accesibilidad)
-* [Cierre Sprint 3]()
+* [Cierre Sprint 3](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Cierre-Sprint-3)
 
 
 # Proyecto Final I
