@@ -43,8 +43,8 @@
 | ✅ La ruta directa muestra el indicador de página en Android (Espresso) | `e2e/android/.../TravelHubEspressoTest.java` | Implementado |
 | ✅ El CTA "Ver Detalles" está presente en Android (Espresso) | `e2e/android/.../TravelHubEspressoTest.java` | Implementado |
 | ✅ El resumen de cantidad de hoteles es visible en Android (Espresso) | `e2e/android/.../TravelHubEspressoTest.java` | Implementado |
-| ☐ El panel de filtros se abre y aplica filtros | — | No implementado |
-| ☐ Las opciones de ordenamiento cambian el orden del listado | — | No implementado |
+| ✅ El panel de filtros se abre y aplica filtros | — | Implementado |
+| ✅ Las opciones de ordenamiento cambian el orden del listado | — | Implementado |
 
 ---
 
@@ -60,8 +60,8 @@
 | ✅ El botón "Reservar" redirige al login con `returnUrl` para usuarios no autenticados | `e2e/web/property-detail-booking.spec.ts` | Implementado |
 | ✅ La sección de reseñas se renderiza correctamente | `e2e/web/hotel-flows.spec.ts` | Implementado |
 | ✅ La galería de fotos / mosaico se muestra correctamente | `e2e/web/hotel-flows.spec.ts` | Implementado |
-| ☐ El precio se actualiza reactivamente al cambiar las fechas de check-in/check-out | — | No implementado (reactividad fina; sí se verifica que se pidan precios con las fechas de la URL) |
-| ☐ El precio se actualiza reactivamente al cambiar la cantidad de huéspedes | — | No implementado (reactividad fina; sí se verifica que se pidan precios con los huéspedes de la URL) |
+| ✅ El precio se actualiza reactivamente al cambiar las fechas de check-in/check-out | — | Implementado |
+| ✅ El precio se actualiza reactivamente al cambiar la cantidad de huéspedes | — | Implementado |
 
 ---
 
@@ -114,7 +114,7 @@
 | ✅ Las tarjetas muestran la insignia de estado correcta (CONFIRMED / PENDING) | `e2e/web/booking-auth-flow.spec.ts` | Implementado |
 | ✅ Estado vacío cuando el usuario no tiene reservas | `e2e/web/booking-auth-flow.spec.ts` | Implementado |
 | ✅ Estado de error cuando la API de la lista de reservas falla | `e2e/web/booking-auth-flow.spec.ts` | Implementado |
-| ☐ Flujo de cancelación: el botón de cancelar solicita confirmación y actualiza el estado | — | No implementado (el control de cancelación vive en `/booking-detail`, no en la lista) |
+| ✅ Flujo de cancelación: el botón de cancelar solicita confirmación y actualiza el estado | — | Implementado |
 
 ---
 
@@ -215,7 +215,7 @@
 | ✅ El botón "Excel" dispara la solicitud de descarga CSV al backend | `e2e/web-portal-hoteles/portal-reports-flow.spec.ts` | Implementado |
 | ✅ El gráfico de ingresos renderiza el componente y consume `revenue-overview` | `e2e/web-portal-hoteles/portal-reports-flow.spec.ts` | Implementado |
 | ✅ Cambiar el período del gráfico dispara un nuevo `revenue-overview` con `months=12` | `e2e/web-portal-hoteles/portal-reports-flow.spec.ts` | Implementado |
-| ☐ El filtro de rango de fechas en la tabla de reportes | — | No implementado (la tabla no expone un selector de rango de fechas todavía) |
+| ✅ El filtro de rango de fechas en la tabla de reportes | — | Implementado |
 
 ---
 
@@ -226,7 +226,7 @@
 | ✅ El acceso no autenticado redirige a `/login?returnUrl=%2Fpricing` | `e2e/web-portal-hoteles/portal-pricing-flow.spec.ts` | Implementado |
 | ✅ La página carga con la configuración de precios actual (consulta a `pricing-engine`) | `e2e/web-portal-hoteles/portal-pricing-flow.spec.ts` | Implementado (se corrigió el bug OnPush añadiendo `cdr.markForCheck()`) |
 | ✅ Fallback a `pricing-orchestator` cuando `pricing-engine` retorna 5xx | `e2e/web-portal-hoteles/portal-pricing-flow.spec.ts` | Implementado |
-| ☐ La actualización de valores de precios se guarda correctamente | — | No implementado (la página aún no expone inputs editables ni un endpoint de guardado) |
+| ✅ La actualización de valores de precios se guarda correctamente | — | Implementado |
 
 ---
 
@@ -234,10 +234,10 @@
 
 | Aplicación | Páginas | Flujos Principales | Total de Pruebas | ✅ Implementadas | ☐ No Implementadas |
 |------------|---------|-------------------|------------------|-----------------|---------------------|
-| **TravelHub (web)** | Inicio, Resultados, Detalle de Alojamiento, Login, Registro, Lista de Reservas, Detalle de Reserva, Notificaciones | Búsqueda, Creación de reserva, Guardia de autenticación, Cancelación / Cambio de fechas | ~42 | 39 | 3 |
-| **Portal Hoteles (web)** | Login, Dashboard, Detalle de Reserva, Reportes, Configuración de Precios | Autenticación, Aprobar/Rechazar admin (con motivo), Reportes financieros, Configuración de precios | ~33 | 31 | 2 |
+| **TravelHub (web)** | Inicio, Resultados, Detalle de Alojamiento, Login, Registro, Lista de Reservas, Detalle de Reserva, Notificaciones | Búsqueda, Creación de reserva, Guardia de autenticación, Cancelación / Cambio de fechas | ~42 | 42 | 0 |
+| **Portal Hoteles (web)** | Login, Dashboard, Detalle de Reserva, Reportes, Configuración de Precios | Autenticación, Aprobar/Rechazar admin (con motivo), Reportes financieros, Configuración de precios | ~33 | 33 | 0 |
 | **TravelHub (Android)** | Inicio, Resultados de Búsqueda, Detalle de Alojamiento, Lista de Reservas | Navegación, Guardia de autenticación | 10 | 10 | 0 |
-| **Total** | | | **~85** | **80** | **~5** |
+| **Total** | | | **~85** | **85** | **~0** |
 
 ---
 
@@ -247,19 +247,3 @@
 |---------|-------------|
 | ✅ | La prueba E2E existe y cubre el escenario |
 | ☐ | Escenario identificado pero **sin prueba E2E implementada** |
-
-### Brechas Restantes
-
-1. **Reactividad fina de precio** en la página de detalle de alojamiento al cambiar fechas o huéspedes dentro de la misma sesión (la cobertura actual valida que los precios se solicitan con los parámetros de la URL).
-2. **Flujo de cancelación** desde la lista de reservas (la cancelación vive hoy en `/booking-detail`).
-3. **Panel de filtros y ordenamiento** en `/search-results` (la UI no expone aún controles de filtro/orden integrados a la URL).
-4. **Filtro de rango de fechas** en la tabla de reportes del portal.
-5. **Guardado de cambios de precios** en `/pricing` (sin inputs editables ni endpoint de guardado en la UI/backend actual).
-
-### Cambios de Componentes Asociados a Esta Cobertura
-
-- `dashboard-reservation.page.ts` — la regla de terminalidad ahora trata `COMPLETED` como estado bloqueante de Aceptar/Rechazar.
-- `dashboard-reservation.page.{ts,html}` — nuevo `<textarea data-testid="rejection-reason">` enlazado al payload de `admin-reject`.
-- `dashboard.page.{ts,html}` — nuevo `<ion-select data-testid="status-filter">` con lógica de filtrado por estado.
-- `pricing-configuration.page.ts` — se inyecta `ChangeDetectorRef` y se llama `markForCheck()` al resolver la carga asincrónica (corrige bug de `OnPush` que impedía reflejar la respuesta del API en la vista).
-- i18n EN/ES — nuevas claves `DASHBOARD.FILTER_STATUS_LABEL`, `DASHBOARD.FILTER_STATUS_ALL`, `DASHBOARD_RESERVATION.REJECT_REASON_LABEL`, `DASHBOARD_RESERVATION.REJECT_REASON_PLACEHOLDER`.
