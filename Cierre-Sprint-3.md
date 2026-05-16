@@ -20,7 +20,7 @@ En pipeline se confira umbral de cobertura de 80% en cada microservicio, se obse
 
 
 # Velocity Chart
-<img width="500" height="296" alt="image" src="https://github.com/user-attachments/assets/82f11d15-1924-490b-bed4-ec2544a01e12" />
+<img width="692" height="403" alt="image" src="https://github.com/user-attachments/assets/b53dec3d-67d8-46fd-b3ef-a20526643c56" />
 
 
 # Value Chart
@@ -29,6 +29,9 @@ En pipeline se confira umbral de cobertura de 80% en cada microservicio, se obse
 
 # Releaseburndown chart
 <img width="690" height="403" alt="image" src="https://github.com/user-attachments/assets/311e5495-693d-4702-9f4c-8964b7a9d978" />
+
+# Coverage Chart
+<img width="630" height="379" alt="image" src="https://github.com/user-attachments/assets/e8970aa9-40bf-4ad7-8da9-ba76833e5eef" />
 
 
 
