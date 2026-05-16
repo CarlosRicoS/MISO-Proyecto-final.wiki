@@ -34,5 +34,7 @@ En pipeline se confira umbral de cobertura de 80% en cada microservicio, se obse
 <img width="630" height="379" alt="image" src="https://github.com/user-attachments/assets/e8970aa9-40bf-4ad7-8da9-ba76833e5eef" />
 
 
+# Code Coverage chart
+<img width="1486" height="646" alt="image" src="https://github.com/user-attachments/assets/1c8906e7-a6dd-4488-9e1d-32181989cee5" />
 
 
