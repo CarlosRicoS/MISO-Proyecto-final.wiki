@@ -85,6 +85,10 @@
 * [Implementación Internacionalización](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Implementaci%C3%B3n-Internacionalizaci%C3%B3n)
 * [Implementación de Accesibilidad](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Implementaci%C3%B3n-Accesibilidad)
 * [Cierre Sprint 3](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Cierre-Sprint-3)
+* [Documentación Técnica UX UI](wiki/Documentaci%C3%B3n-T%C3%A9cnica-UX-UI)
+* [Manual Usuario ‐ App Móvil](wiki/Manual-Usuario-%E2%80%90-App-M%C3%B3vil)
+* [Manual Usuario ‐ Portal Web](wiki/Manual-Usuario-%E2%80%90-Portal-Web)
+* [Manual Usuario ‐ Portal Hoteles](wiki/Manual-Usuario-%E2%80%90-Portal-Hoteles)
 
 
 # Proyecto Final I
