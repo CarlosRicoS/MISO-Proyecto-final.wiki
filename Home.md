@@ -91,6 +91,10 @@
 * [Manual Usuario ‐ Portal Hoteles](wiki/Manual-Usuario-%E2%80%90-Portal-Hoteles)
 * [Retrospectiva Sprint 3](https://github.com/CarlosRicoS/MISO-Proyecto-final/wiki/Retrospectiva-Sprint-3)
 
+## Semana 8
+* [Tablero del proyecto](https://github.com/users/CarlosRicoS/projects/5)
+* [Tablero implementación](https://proyecto-final-g3.atlassian.net/jira/software/projects/PFG3/boards/1/backlog)
+
 
 # Proyecto Final I
 
